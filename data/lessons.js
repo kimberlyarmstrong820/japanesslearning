@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-11-30",
+    "weekday": "一",
+    "title": "まだ始まりにすぎない",
+    "intro": "學日文差唔多兩個月、劍道考到初段…其實只係啱啱開始！學 N3 #122「〜にすぎない」（只不過係…而已）。",
+    "vocab": [
+      [
+        "漢字",
+        "かんじ",
+        "漢字"
+      ],
+      [
+        "挿絵",
+        "さしえ",
+        "插圖"
+      ],
+      [
+        "初段",
+        "しょだん",
+        "初段（劍道第一段）"
+      ],
+      [
+        "始まり",
+        "はじまり",
+        "開始"
+      ],
+      [
+        "入り口",
+        "いりぐち",
+        "入口"
+      ],
+      [
+        "続ける",
+        "つづける",
+        "繼續、堅持"
+      ],
+      [
+        "信じる",
+        "しんじる",
+        "相信"
+      ],
+      [
+        "きっと",
+        "きっと",
+        "一定"
+      ]
+    ],
+    "grammar": {
+      "point": "〜にすぎない（只不過係…而已）",
+      "explain": [
+        "意思係「只不過係…而已」：強調程度好低、冇乜大不了。",
+        "名詞＋にすぎない：始まりにすぎない、噂にすぎない",
+        "動詞普通形＋にすぎない：立っているにすぎない、言ってみたにすぎない",
+        "成日同「ただ」「単なる」「まだ」一齊用：ただの冗談にすぎない。",
+        "語氣書面、正式；口語多數講「〜だけだ」。"
+      ],
+      "examples": [
+        [
+          "それはただの噂（うわさ）にすぎません。",
+          "嗰個只不過係謠言。"
+        ],
+        [
+          "わたしは自分（じぶん）の意見（いけん）を言（い）ったにすぎない。",
+          "我只不過講咗自己嘅意見。"
+        ],
+        [
+          "参加者（さんかしゃ）は十人（じゅうにん）にすぎなかった。",
+          "參加者只係得十個人。"
+        ]
+      ]
+    },
+    "n3": 122,
+    "verb": {
+      "dict": "読む",
+      "read": "よむ",
+      "mean": "讀、睇（書）",
+      "type": "五段動詞（む → んだ／んで）",
+      "forms": {
+        "masu": "読（よ）みます",
+        "nai": "読（よ）まない",
+        "masen": "読（よ）みません",
+        "ta": "読（よ）んだ",
+        "mashita": "読（よ）みました",
+        "nakatta": "読（よ）まなかった",
+        "masendeshita": "読（よ）みませんでした",
+        "te": "読（よ）んで",
+        "teiru": "読（よ）んでいる"
+      },
+      "note": "む、ぶ、ぬ結尾嘅た／て形都係「んだ／んで」：読んだ、飛んだ、死んだ。可能形：読める（今日課文：読めるようになりました）。"
+    },
+    "passage": "日本語（にほんご）を勉強（べんきょう）し始（はじ）めて、もうすぐ二（に）か月（げつ）です。毎日（まいにち）練習（れんしゅう）していますが、覚（おぼ）えた漢字（かんじ）はまだ三百字（さんびゃくじ）にすぎません。ラノベも少（すこ）し読（よ）めるようになりましたが、それは挿絵（さしえ）がたくさんある本（ほん）だからにすぎません。剣道（けんどう）の先生（せんせい）にも「初段（しょだん）は始（はじ）まりにすぎない」と言（い）われました。日本語（にほんご）も剣道（けんどう）も、今（いま）はまだ入（い）り口（ぐち）に立（た）っているにすぎません。でも、一日（いちにち）十分（じゅっぷん）でも続（つづ）ければ、きっと上手（じょうず）になると信（しん）じています。",
+    "questions": [
+      [
+        "覚（おぼ）えた漢字（かんじ）はいくつですか。",
+        "まだ三百字（さんびゃくじ）にすぎません。"
+      ],
+      [
+        "剣道（けんどう）の先生（せんせい）は何（なん）と言（い）いましたか。",
+        "「初段（しょだん）は始（はじ）まりにすぎない」と言（い）いました。"
+      ],
+      [
+        "「わたし」は何（なに）を信（しん）じていますか。",
+        "一日（いちにち）十分（じゅっぷん）でも続（つづ）ければ、きっと上手（じょうず）になると信（しん）じています。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：これは単（たん）なる偶然（ぐうぜん）＿＿＿＿＿。",
+        "にすぎない"
+      ],
+      [
+        "填充：わたしはまだ ＿＿＿ にすぎません。何（なに）もわかりません。（初心者）",
+        "初心者（しょしんしゃ）"
+      ],
+      [
+        "改句子（用にすぎない）：参加者（さんかしゃ）は五人（ごにん）だけでした。",
+        "参加者（さんかしゃ）は五人（ごにん）にすぎませんでした。"
+      ],
+      [
+        "揀啱嘅：彼（かれ）は社長（しゃちょう）ではなく、ただの社員（しゃいん）（a. にすぎない　b. に違（ちが）いない）。",
+        "a. にすぎない"
+      ],
+      [
+        "翻譯：呢個只不過係開始。",
+        "これは始（はじ）まりにすぎない。"
+      ]
+    ],
+    "challenge": "用「〜にすぎない」寫一句：講你學日文或者英文嘅進度。",
+    "en": {
+      "title": "It's Only the Beginning",
+      "intro": "同一個故事嘅英式英文版：學日文同劍道嘅進度，順便學 only … / merely … / just …（只不過係…而已）。",
+      "passage": "It's nearly two months since I started learning Japanese. I practise every day, but I've still only learnt three hundred kanji. I can read light novels a bit now, but that's only because the books have lots of pictures. My kendo teacher also told me, \"First dan is merely the beginning.\" With both Japanese and kendo, I'm only just standing at the door. But I believe that if I keep going, even for ten minutes a day, I'll definitely get better.",
+      "vocab": [
+        [
+          "practise",
+          "練習（英式動詞串法）"
+        ],
+        [
+          "learnt",
+          "學咗（英式過去式）"
+        ],
+        [
+          "only because",
+          "只不過因為"
+        ],
+        [
+          "first dan",
+          "初段"
+        ],
+        [
+          "merely",
+          "只不過（書面）"
+        ],
+        [
+          "only just",
+          "啱啱先"
+        ],
+        [
+          "keep going",
+          "堅持落去"
+        ],
+        [
+          "get better",
+          "進步"
+        ]
+      ],
+      "phrase": {
+        "point": "only … / merely … / just …（只不過係…而已）",
+        "explain": [
+          "日文「〜にすぎない」= 只不過係…，英文用 only / merely / just / nothing more than。",
+          "merely 比較書面（好似日文にすぎない）；口語多數用 only / just。",
+          "英式串法：learnt、practise（動詞）；英國人謙虛會講 I'm only a beginner.／I've only scratched the surface.（只係學咗皮毛）"
+        ],
+        "examples": [
+          [
+            "That's just a rumour.",
+            "嗰個只不過係謠言。（英式串法 rumour）"
+          ],
+          [
+            "I was merely giving my opinion.",
+            "我只不過講咗自己嘅意見。"
+          ],
+          [
+            "There were only ten people there.",
+            "參加者只係得十個人。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "How many kanji has the writer learnt?",
+          "Only three hundred."
+        ],
+        [
+          "What did the kendo teacher say?",
+          "First dan is merely the beginning."
+        ],
+        [
+          "What does the writer believe?",
+          "That if they keep going, even for ten minutes a day, they'll definitely get better."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-11-27",
     "weekday": "五",
     "title": "冬の朝はなかなか起きられない",
