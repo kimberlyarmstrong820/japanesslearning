@@ -2,6 +2,209 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-01",
+    "weekday": "二",
+    "title": "アドベントカレンダーとにっこり笑顔",
+    "intro": "十二月一號，英國開始開聖誕倒數日曆！學 N3 #123「にっこり」（微微一笑），同埋其他形容笑嘅擬態語。",
+    "vocab": [
+      [
+        "アドベントカレンダー",
+        "あどべんとかれんだー",
+        "聖誕倒數日曆"
+      ],
+      [
+        "一つずつ",
+        "ひとつずつ",
+        "一個一個"
+      ],
+      [
+        "朝一番",
+        "あさいちばん",
+        "朝早第一件事"
+      ],
+      [
+        "見つける",
+        "みつける",
+        "搵到"
+      ],
+      [
+        "半分",
+        "はんぶん",
+        "一半"
+      ],
+      [
+        "笑う",
+        "わらう",
+        "笑"
+      ],
+      [
+        "にこにこ",
+        "にこにこ",
+        "笑咪咪"
+      ],
+      [
+        "笑顔",
+        "えがお",
+        "笑容"
+      ]
+    ],
+    "grammar": {
+      "point": "にっこり（微微一笑）＋形容笑嘅擬態語",
+      "explain": [
+        "「にっこり」係擬態語（副詞），形容「微微一笑、笑得好甜」嘅樣子，冇聲。",
+        "用法：にっこり笑う／にっこりする／にっこりと笑う（放喺動詞前面）。註：文法表寫「ます形＋にっこり」，其實係「にっこり＋笑う／する」。",
+        "其他形容笑嘅擬態語：にこにこ（一直笑咪咪）、にやにや（奸笑、偷笑）、くすくす（忍住笑出聲）、げらげら（哈哈大笑）。",
+        "「にっこり」係一下嘅笑；「にこにこ」係持續咁笑，所以常用「にこにこしている」。"
+      ],
+      "examples": [
+        [
+          "店員（てんいん）さんがにっこり笑（わら）って、「いらっしゃいませ」と言（い）った。",
+          "店員微微一笑，講「歡迎光臨」。"
+        ],
+        [
+          "赤（あか）ちゃんはお母（かあ）さんを見（み）て、にっこりした。",
+          "BB 見到媽媽，甜甜咁笑咗。"
+        ],
+        [
+          "祖父（そふ）はいつもにこにこしている。",
+          "爺爺成日都笑咪咪。"
+        ]
+      ]
+    },
+    "n3": 123,
+    "verb": {
+      "dict": "開ける",
+      "read": "あける",
+      "mean": "打開（他動詞）",
+      "type": "一段動詞（〜eる）",
+      "forms": {
+        "masu": "開（あ）けます",
+        "nai": "開（あ）けない",
+        "masen": "開（あ）けません",
+        "ta": "開（あ）けた",
+        "mashita": "開（あ）けました",
+        "nakatta": "開（あ）けなかった",
+        "masendeshita": "開（あ）けませんでした",
+        "te": "開（あ）けて",
+        "teiru": "開（あ）けている"
+      },
+      "note": "「開ける」（人打開，用を）同「開く（あく）」（自己開咗，用が）係一對：窓を開ける／窓が開く。"
+    },
+    "passage": "今日（きょう）から十二月（じゅうにがつ）です。イギリスでは、十二月（じゅうにがつ）一日（ついたち）からアドベントカレンダーを毎日（まいにち）一（ひと）つずつ開（あ）けます。隣（となり）の家（いえ）の小（ちい）さい女（おんな）の子（こ）、リリーちゃんは、朝一番（あさいちばん）に窓（まど）を開（あ）けて、チョコレートを見（み）つけると、にっこり笑（わら）いました。わたしが「おはよう」と言（い）うと、リリーちゃんはにっこりして、チョコレートを半分（はんぶん）くれました。お母（かあ）さんもそれを見（み）て、にこにこしていました。小（ちい）さなことでも、だれかがにっこりすると、こちらまでうれしくなります。",
+    "questions": [
+      [
+        "イギリスでは十二月（じゅうにがつ）一日（ついたち）から何（なに）をしますか。",
+        "アドベントカレンダーを毎日（まいにち）一（ひと）つずつ開（あ）けます。"
+      ],
+      [
+        "リリーちゃんはチョコレートを見（み）つけて、どうしましたか。",
+        "にっこり笑（わら）いました。"
+      ],
+      [
+        "お母（かあ）さんはどんな様子（ようす）でしたか。",
+        "にこにこしていました。"
+      ]
+    ],
+    "exercises": [
+      [
+        "揀啱嘅（微笑）：先生（せんせい）は（a. にっこり　b. げらげら）笑（わら）って、「よくできました」と言（い）った。",
+        "a. にっこり"
+      ],
+      [
+        "揀啱嘅（哈哈大笑）：テレビのお笑（わら）い番組（ばんぐみ）を見（み）て、（a. くすくす　b. げらげら）笑（わら）った。",
+        "b. げらげら"
+      ],
+      [
+        "填充（笑咪咪）：彼女（かのじょ）はいつも ＿＿＿＿ していて、優（やさ）しい人（ひと）です。",
+        "にこにこ"
+      ],
+      [
+        "意思題：「彼（かれ）はにやにやしている」係咩樣？",
+        "奸笑／偷笑（好似諗緊啲古惑嘢）。"
+      ],
+      [
+        "翻譯：佢微微一笑，講咗聲「多謝」。",
+        "彼（かれ）はにっこり笑（わら）って、「ありがとう」と言（い）った。"
+      ]
+    ],
+    "challenge": "用「にっこり」或者「にこにこ」寫一句：最近邊個令你笑咗？",
+    "en": {
+      "title": "Advent Calendars and a Big Smile",
+      "intro": "同一個故事嘅英式英文版：英國聖誕倒數日曆，順便學 smile / beam / be all smiles / giggle（形容笑）。",
+      "passage": "Today is the first of December. In Britain, people open one door of their advent calendar each day from the first of December. Lily, the little girl next door, opened the first door first thing in the morning, and when she found the chocolate, she gave a big smile. When I said good morning, Lily beamed at me and gave me half of her chocolate. Her mum saw this and was all smiles too. Even little things like that make me happy when someone smiles.",
+      "vocab": [
+        [
+          "advent calendar",
+          "聖誕倒數日曆"
+        ],
+        [
+          "next door",
+          "隔籬屋"
+        ],
+        [
+          "first thing in the morning",
+          "朝早第一件事"
+        ],
+        [
+          "give a big smile",
+          "甜甜咁一笑"
+        ],
+        [
+          "beam",
+          "笑逐顏開"
+        ],
+        [
+          "be all smiles",
+          "笑咪咪"
+        ],
+        [
+          "giggle",
+          "咭咭笑"
+        ],
+        [
+          "grin",
+          "露齒笑、奸笑"
+        ]
+      ],
+      "phrase": {
+        "point": "smile / beam / be all smiles / giggle（形容笑）",
+        "explain": [
+          "日文擬態語「にっこり」英文冇一個字對應，要揀動詞：smile（微笑）、give a big smile、beam（笑得好燦爛）。",
+          "にこにこ → be all smiles；にやにや → grin / smirk；くすくす → giggle / chuckle；げらげら → roar with laughter。",
+          "英國聖誕前好流行 advent calendar，由 12 月 1 號起每日開一格，入面通常有朱古力。"
+        ],
+        "examples": [
+          [
+            "The shop assistant smiled and said hello.",
+            "店員微微一笑，同我打招呼。"
+          ],
+          [
+            "The baby saw her mum and beamed.",
+            "BB 見到媽媽，甜甜咁笑咗。"
+          ],
+          [
+            "My grandad is always all smiles.",
+            "爺爺成日都笑咪咪。（英式口語 grandad）"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What do people in Britain do from the first of December?",
+          "They open one door of their advent calendar each day."
+        ],
+        [
+          "What did Lily do when she found the chocolate?",
+          "She gave a big smile."
+        ],
+        [
+          "What was Lily's mum like?",
+          "She was all smiles too."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-11-30",
     "weekday": "一",
     "title": "まだ始まりにすぎない",
