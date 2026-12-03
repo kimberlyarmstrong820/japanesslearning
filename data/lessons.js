@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-03",
+    "weekday": "四",
+    "title": "北海道にしろ四国にしろ",
+    "intro": "明年去日本，北海道定四國？無論揀邊個都想浸溫泉！學 N3 #125「〜にしろ／〜にしても／〜にせよ」（無論…都…）。",
+    "vocab": [
+      [
+        "迷う",
+        "まよう",
+        "猶豫、拿唔定主意"
+      ],
+      [
+        "所",
+        "ところ",
+        "地方"
+      ],
+      [
+        "選ぶ",
+        "えらぶ",
+        "揀"
+      ],
+      [
+        "必ず",
+        "かならず",
+        "一定"
+      ],
+      [
+        "両方",
+        "りょうほう",
+        "兩樣都"
+      ],
+      [
+        "無理",
+        "むり",
+        "唔可能、勉強"
+      ],
+      [
+        "決める",
+        "きめる",
+        "決定"
+      ],
+      [
+        "今月中",
+        "こんげつちゅう",
+        "今個月之內"
+      ]
+    ],
+    "grammar": {
+      "point": "〜にしろ／〜にしても／〜にせよ（無論…都…）",
+      "explain": [
+        "意思係「就算…都…／無論…都…」：前面係一個假設或者承認嘅事，後面講一個唔變嘅結論、意見。",
+        "普通形＋にしろ／にしても／にせよ：行くにしても、忙しいにしろ；名詞・な形容詞可以唔加だ：冗談にしろ",
+        "「AにしろBにしろ」＝「無論A定B都…」：北海道にしろ四国にしろ、寒い。",
+        "三個意思一樣：にしても 最口語；にしろ 次之；にせよ 最書面。",
+        "後面成日係意見、要求、判斷：〜べきだ、〜たい、〜なければならない。"
+      ],
+      "examples": [
+        [
+          "冗談（じょうだん）にしても、そんなことを言（い）ってはいけない。",
+          "就算係講笑，都唔可以講埋啲咁嘅嘢。"
+        ],
+        [
+          "行（い）くにせよ行（い）かないにせよ、早（はや）く返事（へんじ）をしてください。",
+          "去唔去都好，請快啲覆。"
+        ],
+        [
+          "忙（いそが）しいにしろ、電話（でんわ）ぐらいはできるでしょう。",
+          "就算幾忙，打個電話都得啩。"
+        ]
+      ]
+    },
+    "n3": 125,
+    "verb": {
+      "dict": "選ぶ",
+      "read": "えらぶ",
+      "mean": "揀、選擇",
+      "type": "五段動詞（ぶ → んだ／んで）",
+      "forms": {
+        "masu": "選（えら）びます",
+        "nai": "選（えら）ばない",
+        "masen": "選（えら）びません",
+        "ta": "選（えら）んだ",
+        "mashita": "選（えら）びました",
+        "nakatta": "選（えら）ばなかった",
+        "masendeshita": "選（えら）びませんでした",
+        "te": "選（えら）んで",
+        "teiru": "選（えら）んでいる"
+      },
+      "note": "ぶ結尾：ます形「び」、ない形「ば」、た／て形「んだ／んで」（同む、ぬ結尾一樣）。"
+    },
+    "passage": "来年（らいねん）の春（はる）、日本（にほん）へ旅行（りょこう）に行（い）く予定（よてい）ですが、北海道（ほっかいどう）と四国（しこく）のどちらにするか、まだ迷（まよ）っています。北海道（ほっかいどう）にしろ四国（しこく）にしろ、行（い）きたい所（ところ）がたくさんあります。どちらを選（えら）ぶにしても、温泉（おんせん）には必（かなら）ず入（はい）りたいです。一週間（いっしゅうかん）しか休（やす）めないので、どちらに行（い）くにせよ、予定（よてい）をよく考（かんが）えなければなりません。友達（ともだち）は「短（みじか）い旅行（りょこう）にしても、両方（りょうほう）行（い）けばいい」と言（い）いますが、それはちょっと無理（むり）です。とにかく、今月中（こんげつちゅう）に決（き）めようと思（おも）います。",
+    "questions": [
+      [
+        "「わたし」は何（なに）に迷（まよ）っていますか。",
+        "北海道（ほっかいどう）と四国（しこく）のどちらに行（い）くかです。"
+      ],
+      [
+        "どちらを選（えら）ぶにしても、何（なに）をしたいですか。",
+        "温泉（おんせん）に入（はい）りたいです。"
+      ],
+      [
+        "どうして予定（よてい）をよく考（かんが）えなければなりませんか。",
+        "一週間（いっしゅうかん）しか休（やす）めないからです。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：雨（あめ）＿＿＿＿ 雪（ゆき）＿＿＿＿、試合（しあい）は行（おこな）います。",
+        "にしろ、にしろ"
+      ],
+      [
+        "填充：どこに ＿＿＿ にしても、パスポートが必要（ひつよう）です。（行く）",
+        "行（い）く"
+      ],
+      [
+        "揀啱嘅（最書面）：a. 〜にしても　b. 〜にせよ　c. 〜にしろ",
+        "b. 〜にせよ"
+      ],
+      [
+        "改句子（用にしても）：たとえ子（こ）どもでも、ルールは守（まも）るべきだ。",
+        "子（こ）どもにしても、ルールは守（まも）るべきだ。"
+      ],
+      [
+        "翻譯：無論買唔買，都可以試吓。",
+        "買（か）うにしろ買（か）わないにしろ、試（ため）してみてもいいですよ。"
+      ]
+    ],
+    "challenge": "用「AにしろBにしろ」寫一句：講你下次去旅行嘅計劃。",
+    "en": {
+      "title": "Whether It's Hokkaido or Shikoku",
+      "intro": "同一個故事嘅英式英文版：揀北海道定四國，順便學 whether … or … / whichever / even if（無論…都…）。",
+      "passage": "I'm planning to go to Japan next spring, but I still can't decide between Hokkaido and Shikoku. Whether it's Hokkaido or Shikoku, there are loads of places I want to go. Whichever I choose, I definitely want to go to an onsen. I can only get a week off, so wherever I go, I'll have to plan carefully. My friend tells me to do both, even if it's a short trip, but that's not really possible. Anyway, I'm going to make up my mind by the end of this month.",
+      "vocab": [
+        [
+          "can't decide between …",
+          "拿唔定主意揀邊個"
+        ],
+        [
+          "whether … or …",
+          "無論…定…"
+        ],
+        [
+          "loads of",
+          "好多（英式口語）"
+        ],
+        [
+          "whichever",
+          "無論邊個"
+        ],
+        [
+          "get a week off",
+          "放一個星期假"
+        ],
+        [
+          "wherever",
+          "無論去邊"
+        ],
+        [
+          "even if …",
+          "就算…"
+        ],
+        [
+          "make up my mind",
+          "決定"
+        ]
+      ],
+      "phrase": {
+        "point": "whether … or … / whichever / even if（無論…都…）",
+        "explain": [
+          "日文「AにしろBにしろ」= 無論A定B，英文用 whether A or B。",
+          "「〜にしても」= 就算…都…：even if …；揀邊個都一樣：whichever / wherever / whatever。",
+          "英國人講「點都好」會講 Either way, … 或者 Whatever happens, …"
+        ],
+        "examples": [
+          [
+            "Even if it's a joke, you shouldn't say things like that.",
+            "就算係講笑，都唔可以講埋啲咁嘅嘢。"
+          ],
+          [
+            "Whether you're coming or not, please let me know soon.",
+            "去唔去都好，請快啲話我知。"
+          ],
+          [
+            "However busy you are, you can at least give me a ring.",
+            "就算幾忙，打個電話俾我都得啩。（英式 give me a ring）"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What can't the writer decide?",
+          "Whether to go to Hokkaido or Shikoku."
+        ],
+        [
+          "What do they want to do whichever they choose?",
+          "Go to an onsen."
+        ],
+        [
+          "Why do they have to plan carefully?",
+          "Because they can only get a week off."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-02",
     "weekday": "三",
     "title": "わたしにとっての宝物",
