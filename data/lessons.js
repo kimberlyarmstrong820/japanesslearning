@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-04",
+    "weekday": "五",
+    "title": "準備ばっちりの姉にひきかえ",
+    "intro": "家姐早就準備好聖誕，我就乜都未做…學 N3 #126「〜にひきかえ」（同…相比，呢邊就…）。",
+    "vocab": [
+      [
+        "あと",
+        "あと",
+        "仲有（剩）"
+      ],
+      [
+        "全員",
+        "ぜんいん",
+        "全部人"
+      ],
+      [
+        "包む",
+        "つつむ",
+        "包"
+      ],
+      [
+        "飾る",
+        "かざる",
+        "裝飾、擺"
+      ],
+      [
+        "ツリー",
+        "つりー",
+        "聖誕樹"
+      ],
+      [
+        "全然",
+        "ぜんぜん",
+        "完全（唔）"
+      ],
+      [
+        "仕事",
+        "しごと",
+        "工作"
+      ],
+      [
+        "今週末",
+        "こんしゅうまつ",
+        "今個週末"
+      ]
+    ],
+    "grammar": {
+      "point": "〜にひきかえ（同…相比，呢邊就…）",
+      "explain": [
+        "意思係「同…相比，（呢邊就）…」：將兩樣相反嘅嘢對比，通常一好一壞，帶住評價、感慨。",
+        "名詞＋にひきかえ：姉にひきかえ、去年にひきかえ",
+        "句子要加「の」：普通形＋のにひきかえ（な形容詞・名詞用「なのにひきかえ」）：準備が早かったのにひきかえ",
+        "單獨用：「それにひきかえ」「これにひきかえ」放句頭。",
+        "同 #114「〜と反対に」比：と反対に 係客觀講相反；にひきかえ 有主觀評價（多數係唔滿或者自嘲）。"
+      ],
+      "examples": [
+        [
+          "兄（あに）にひきかえ、弟（おとうと）はとてもまじめだ。",
+          "同哥哥比，細佬就好認真。"
+        ],
+        [
+          "去年（きょねん）の暑（あつ）い夏（なつ）にひきかえ、今年（ことし）は涼（すず）しかった。",
+          "同舊年咁熱嘅夏天比，今年就好涼。"
+        ],
+        [
+          "彼女（かのじょ）は料理（りょうり）が上手（じょうず）だ。それにひきかえ、わたしは卵（たまご）も焼（や）けない。",
+          "佢好識煮，我就連煎蛋都唔識。"
+        ]
+      ]
+    },
+    "n3": 126,
+    "verb": {
+      "dict": "飾る",
+      "read": "かざる",
+      "mean": "裝飾、擺（裝飾品）",
+      "type": "五段動詞（る → った／って）",
+      "forms": {
+        "masu": "飾（かざ）ります",
+        "nai": "飾（かざ）らない",
+        "masen": "飾（かざ）りません",
+        "ta": "飾（かざ）った",
+        "mashita": "飾（かざ）りました",
+        "nakatta": "飾（かざ）らなかった",
+        "masendeshita": "飾（かざ）りませんでした",
+        "te": "飾（かざ）って",
+        "teiru": "飾（かざ）っている"
+      },
+      "note": "〜aる／〜uる／〜oる 結尾一定係五段（飾る、降る、取る）；〜iる／〜eる 多數係一段（起きる、開ける），但有例外（帰る、入る）。"
+    },
+    "passage": "クリスマスまであと三週間（さんしゅうかん）です。姉（あね）はもう全員（ぜんいん）のプレゼントを買（か）って、きれいに包（つつ）んでしまいました。部屋（へや）にもツリーを飾（かざ）って、カードも全部（ぜんぶ）出（だ）したそうです。そんな姉（あね）にひきかえ、わたしはまだ何（なに）も準備（じゅんび）していません。去年（きょねん）の準備（じゅんび）が早（はや）かったのにひきかえ、今年（ことし）は仕事（しごと）が忙（いそが）しくて、全然（ぜんぜん）時間（じかん）がありません。今週末（こんしゅうまつ）こそ、ツリーを飾（かざ）って、プレゼントを買（か）いに行（い）こうと思（おも）います。",
+    "questions": [
+      [
+        "姉（あね）はもう何（なに）をしましたか。",
+        "全員（ぜんいん）のプレゼントを買（か）って、きれいに包（つつ）みました。"
+      ],
+      [
+        "「わたし」はどうして今年（ことし）は準備（じゅんび）ができていませんか。",
+        "仕事（しごと）が忙（いそが）しくて、全然（ぜんぜん）時間（じかん）がないからです。"
+      ],
+      [
+        "今週末（こんしゅうまつ）、何（なに）をしようと思（おも）っていますか。",
+        "ツリーを飾（かざ）って、プレゼントを買（か）いに行（い）こうと思（おも）っています。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：にぎやかな兄（あに）＿＿＿＿、弟（おとうと）はとても静（しず）かだ。",
+        "にひきかえ"
+      ],
+      [
+        "填充：昨日（きのう）は寒（さむ）かった ＿＿＿＿＿、今日（きょう）は暖（あたた）かい。",
+        "のにひきかえ"
+      ],
+      [
+        "改句子（用それにひきかえ）：友達（ともだち）は毎日（まいにち）運動（うんどう）している。わたしは全然（ぜんぜん）しない。",
+        "友達（ともだち）は毎日（まいにち）運動（うんどう）している。それにひきかえ、わたしは全然（ぜんぜん）しない。"
+      ],
+      [
+        "揀啱嘅：（a. 姉（あね）にひきかえ　b. 姉（あね）にとって）、わたしは片付（かたづ）けが苦手（にがて）だ。（同家姐比）",
+        "a. 姉（あね）にひきかえ"
+      ],
+      [
+        "翻譯：同家姐比，我乜都未準備。",
+        "姉（あね）にひきかえ、わたしはまだ何（なに）も準備（じゅんび）していない。"
+      ]
+    ],
+    "challenge": "用「〜にひきかえ」寫一句：將自己同一個朋友或者家人比較（可以自嘲）。",
+    "en": {
+      "title": "Unlike My Sister, I'm Not Ready at All",
+      "intro": "同一個故事嘅英式英文版：家姐準備好聖誕而我未，順便學 compared with … / unlike … / whereas（同…相比）。",
+      "passage": "There are only three weeks to go until Christmas. My sister has already bought presents for everyone and wrapped them beautifully. Apparently, she's put up the tree in her flat and sent all her cards too. Compared with her, I haven't got anything ready at all. Unlike last year, when I got everything done early, this year I've been so busy at work that I haven't had any time. This weekend, I'm definitely going to put the tree up and go shopping for presents.",
+      "vocab": [
+        [
+          "three weeks to go",
+          "仲有三個星期"
+        ],
+        [
+          "wrap",
+          "包（禮物）"
+        ],
+        [
+          "put up the tree",
+          "擺聖誕樹"
+        ],
+        [
+          "compared with …",
+          "同…比"
+        ],
+        [
+          "unlike …",
+          "同…唔同"
+        ],
+        [
+          "get everything done",
+          "搞掂晒"
+        ],
+        [
+          "busy at work",
+          "返工好忙"
+        ],
+        [
+          "go shopping for …",
+          "去買…"
+        ]
+      ],
+      "phrase": {
+        "point": "compared with … / unlike … / whereas（同…相比）",
+        "explain": [
+          "日文「〜にひきかえ」= 同…比（一好一壞，有評價），英文用 compared with / unlike / whereas。",
+          "句頭版「それにひきかえ」：By contrast, … / Meanwhile, …（英式口語多數講 Meanwhile, I …）",
+          "英國人自嘲好常用：She's so organised, whereas I'm a bit of a mess.（佢好有條理，我就一團糟）"
+        ],
+        "examples": [
+          [
+            "Compared with his brother, he's really serious.",
+            "同哥哥比，佢就好認真。"
+          ],
+          [
+            "Unlike last year's scorching summer, this year was quite cool.",
+            "同舊年咁熱嘅夏天比，今年就好涼。"
+          ],
+          [
+            "She's a brilliant cook, whereas I can't even fry an egg.",
+            "佢好識煮，我就連煎蛋都唔識。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What has the writer's sister already done?",
+          "She has bought presents for everyone and wrapped them beautifully."
+        ],
+        [
+          "Why isn't the writer ready this year?",
+          "Because they've been so busy at work that they haven't had any time."
+        ],
+        [
+          "What is the writer going to do this weekend?",
+          "Put the tree up and go shopping for presents."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-03",
     "weekday": "四",
     "title": "北海道にしろ四国にしろ",
