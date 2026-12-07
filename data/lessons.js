@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-07",
+    "weekday": "一",
+    "title": "雨にもかかわらず、クリスマスマーケットへ",
+    "intro": "落雨都照去聖誕市集！學 N3 #127「〜にもかかわらず」（雖然…但係照樣…）。",
+    "vocab": [
+      [
+        "クリスマスマーケット",
+        "くりすますまーけっと",
+        "聖誕市集"
+      ],
+      [
+        "にぎわう",
+        "にぎわう",
+        "熱鬧"
+      ],
+      [
+        "ホットワイン",
+        "ほっとわいん",
+        "熱紅酒"
+      ],
+      [
+        "列",
+        "れつ",
+        "（排隊嘅）行列"
+      ],
+      [
+        "並ぶ",
+        "ならぶ",
+        "排隊"
+      ],
+      [
+        "売り切れる",
+        "うりきれる",
+        "賣晒"
+      ],
+      [
+        "一日中",
+        "いちにちじゅう",
+        "成日"
+      ],
+      [
+        "付き合う",
+        "つきあう",
+        "陪"
+      ]
+    ],
+    "grammar": {
+      "point": "〜にもかかわらず（雖然…但係照樣…）",
+      "explain": [
+        "意思係「雖然…但係（照樣）…」：前面嘅情況照計會阻止後面，但結果都係發生咗（通常帶意外、佩服或者不滿嘅語氣）。",
+        "普通形＋にもかかわらず：降っていたにもかかわらず、忙しいにもかかわらず、並んだにもかかわらず",
+        "名詞・な形容詞：可以直接接，或者加「である」：雨にもかかわらず、休日（である）にもかかわらず",
+        "書面、正式語氣；口語多數講「〜のに」：雨なのに、人が多かった。",
+        "後面唔接命令、邀請、意志（✗ 雨にもかかわらず、行きましょう）。"
+      ],
+      "examples": [
+        [
+          "雨（あめ）にもかかわらず、試合（しあい）は行（おこな）われた。",
+          "雖然落雨，比賽照樣進行。"
+        ],
+        [
+          "何度（なんど）も注意（ちゅうい）したにもかかわらず、彼（かれ）はまた遅刻（ちこく）した。",
+          "雖然講過佢好多次，佢都係又遲到。"
+        ],
+        [
+          "休日（きゅうじつ）にもかかわらず、店（みせ）は空（す）いていた。",
+          "雖然係假日，間舖都好少人。"
+        ]
+      ]
+    },
+    "n3": 127,
+    "verb": {
+      "dict": "見る",
+      "read": "みる",
+      "mean": "睇、見",
+      "type": "一段動詞（〜iる，一個字詞幹）",
+      "forms": {
+        "masu": "見（み）ます",
+        "nai": "見（み）ない",
+        "masen": "見（み）ません",
+        "ta": "見（み）た",
+        "mashita": "見（み）ました",
+        "nakatta": "見（み）なかった",
+        "masendeshita": "見（み）ませんでした",
+        "te": "見（み）て",
+        "teiru": "見（み）ている"
+      },
+      "note": "見る、着る、寝る、居る 呢類短嘅一段動詞，去「る」就係詞幹：見ない、見た、見て。"
+    },
+    "passage": "週末（しゅうまつ）、友達（ともだち）と町（まち）のクリスマスマーケットに行（い）きました。朝（あさ）から雨（あめ）が降（ふ）っていたにもかかわらず、マーケットはたくさんの人（ひと）でにぎわっていました。ホットワインの屋台（やたい）は、寒（さむ）いにもかかわらず、長（なが）い列（れつ）ができていました。わたしは三十分（さんじゅっぷん）も並（なら）んだにもかかわらず、最後（さいご）の一杯（いっぱい）が売（う）り切（き）れて、買（か）えませんでした。でも、きれいなイルミネーションを見（み）て、すぐに元気（げんき）になりました。友達（ともだち）は、忙（いそが）しいにもかかわらず、一日中（いちにちじゅう）付（つ）き合（あ）ってくれました。",
+    "questions": [
+      [
+        "マーケットはどうでしたか。",
+        "雨（あめ）が降（ふ）っていたにもかかわらず、たくさんの人（ひと）でにぎわっていました。"
+      ],
+      [
+        "どうしてホットワインが買（か）えませんでしたか。",
+        "三十分（さんじゅっぷん）並（なら）んだにもかかわらず、最後（さいご）の一杯（いっぱい）が売（う）り切（き）れたからです。"
+      ],
+      [
+        "友達（ともだち）は何（なに）をしてくれましたか。",
+        "忙（いそが）しいにもかかわらず、一日中（いちにちじゅう）付（つ）き合（あ）ってくれました。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：大雪（おおゆき）＿＿＿＿＿＿、電車（でんしゃ）は時間（じかん）通（どお）りに来（き）た。",
+        "にもかかわらず"
+      ],
+      [
+        "填充：一生懸命（いっしょうけんめい）＿＿＿ にもかかわらず、試験（しけん）に落（お）ちた。（勉強する → 過去）",
+        "勉強（べんきょう）した"
+      ],
+      [
+        "口語講法：「雨（あめ）にもかかわらず、人（ひと）が多（おお）かった」口語點講？",
+        "雨（あめ）なのに、人（ひと）が多（おお）かった。"
+      ],
+      [
+        "啱定錯：雨（あめ）にもかかわらず、散歩（さんぽ）に行（い）きましょう。",
+        "錯。後面唔可以接邀請、命令。改：雨（あめ）にもかかわらず、彼（かれ）は散歩（さんぽ）に行（い）った。"
+      ],
+      [
+        "翻譯：雖然佢好忙，都嚟幫我手。",
+        "彼（かれ）は忙（いそが）しいにもかかわらず、手伝（てつだ）いに来（き）てくれた。"
+      ]
+    ],
+    "challenge": "用「〜にもかかわらず」寫一句：有冇一件事，雖然有困難，你都照做？",
+    "en": {
+      "title": "Off to the Christmas Market Despite the Rain",
+      "intro": "同一個故事嘅英式英文版：落雨都去聖誕市集，順便學 despite … / even though … / although …（雖然…但照樣…）。",
+      "passage": "At the weekend, I went to the Christmas market in town with a friend. Despite the rain since the morning, the market was packed with people. Even though it was cold, there was a long queue at the mulled wine stall. Although I queued for thirty minutes, the last cup sold out and I couldn't get any. But when I saw the beautiful lights, I cheered up straight away. Even though my friend was busy, they spent the whole day with me.",
+      "vocab": [
+        [
+          "Christmas market",
+          "聖誕市集"
+        ],
+        [
+          "despite …",
+          "雖然…（後面接名詞）"
+        ],
+        [
+          "packed with people",
+          "迫滿人"
+        ],
+        [
+          "mulled wine",
+          "熱紅酒（英式）"
+        ],
+        [
+          "queue",
+          "排隊（英式）"
+        ],
+        [
+          "sell out",
+          "賣晒"
+        ],
+        [
+          "cheer up",
+          "開心返"
+        ],
+        [
+          "spend the whole day with …",
+          "成日陪…"
+        ]
+      ],
+      "phrase": {
+        "point": "despite … / even though … / although …（雖然…但照樣…）",
+        "explain": [
+          "日文「〜にもかかわらず」= 雖然…照樣…，英文用 despite / in spite of + 名詞，或者 even though / although + 句子。",
+          "Despite the rain, … ／ Even though it was raining, …（意思一樣，接法唔同）",
+          "英國人排隊文化好出名：queue（排隊）係英式講法，美式講 line。"
+        ],
+        "examples": [
+          [
+            "Despite the rain, the match went ahead.",
+            "雖然落雨，比賽照樣進行。"
+          ],
+          [
+            "Even though I'd told him so many times, he was late again.",
+            "雖然講過佢好多次，佢都係又遲到。"
+          ],
+          [
+            "Although it was a bank holiday, the shop was quiet.",
+            "雖然係假日，間舖都好少人。（英式 bank holiday）"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What was the market like?",
+          "Despite the rain, it was packed with people."
+        ],
+        [
+          "Why couldn't the writer get any mulled wine?",
+          "Because the last cup sold out, even though they'd queued for thirty minutes."
+        ],
+        [
+          "What did the writer's friend do?",
+          "Even though they were busy, they spent the whole day with the writer."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-04",
     "weekday": "五",
     "title": "準備ばっちりの姉にひきかえ",
