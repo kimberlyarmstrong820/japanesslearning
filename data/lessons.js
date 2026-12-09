@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-09",
+    "weekday": "三",
+    "title": "地域によって違うラーメン",
+    "intro": "日本拉麵，札幌、博多、東京，每個地方都唔同！學 N3 #129「〜によって」（因…而唔同／由…）。",
+    "vocab": [
+      [
+        "地域",
+        "ちいき",
+        "地區"
+      ],
+      [
+        "味",
+        "あじ",
+        "味道"
+      ],
+      [
+        "たとえば",
+        "たとえば",
+        "例如"
+      ],
+      [
+        "とんこつ",
+        "とんこつ",
+        "豬骨（湯底）"
+      ],
+      [
+        "しょうゆ",
+        "しょうゆ",
+        "豉油"
+      ],
+      [
+        "麺",
+        "めん",
+        "麵"
+      ],
+      [
+        "太さ",
+        "ふとさ",
+        "粗幼"
+      ],
+      [
+        "好み",
+        "このみ",
+        "喜好、口味"
+      ]
+    ],
+    "grammar": {
+      "point": "〜によって（因…而唔同／由…）",
+      "explain": [
+        "「〜によって」有幾個用法。①「因…而唔同」：地域によって味が違う（後面成日係「違う」「異なる」「さまざまだ」）。",
+        "②「由…（做）」：被動句嘅動作者：この寺は○○によって建てられた。",
+        "③「靠…／用…（方法）」：話し合いによって解決する。④「因為…」（原因）：事故によって電車が止まった。",
+        "接續：名詞＋によって；修飾名詞用「〜による＋名詞」：地域による違い。",
+        "今日重點係①：人によって、店によって、日によって。"
+      ],
+      "examples": [
+        [
+          "季節（きせつ）によって、景色（けしき）が変（か）わります。",
+          "唔同季節，風景都唔同。"
+        ],
+        [
+          "この小説（しょうせつ）は有名（ゆうめい）な作家（さっか）によって書（か）かれた。",
+          "呢本小說係由著名作家寫嘅。"
+        ],
+        [
+          "国（くに）によって、文化（ぶんか）や習慣（しゅうかん）が違（ちが）う。",
+          "唔同國家，文化同習慣都唔同。"
+        ]
+      ]
+    },
+    "n3": 129,
+    "verb": {
+      "dict": "食べる",
+      "read": "たべる",
+      "mean": "食",
+      "type": "一段動詞（〜eる）",
+      "forms": {
+        "masu": "食（た）べます",
+        "nai": "食（た）べない",
+        "masen": "食（た）べません",
+        "ta": "食（た）べた",
+        "mashita": "食（た）べました",
+        "nakatta": "食（た）べなかった",
+        "masendeshita": "食（た）べませんでした",
+        "te": "食（た）べて",
+        "teiru": "食（た）べている"
+      },
+      "note": "最基本嘅一段動詞：去「る」再加ます／ない／た／て。可能形：食べられる（口語成日講「食べれる」，但考試要用「食べられる」）。"
+    },
+    "passage": "日本（にほん）のラーメンは、地域（ちいき）によって味（あじ）がずいぶん違（ちが）います。たとえば、札幌（さっぽろ）は味噌（みそ）、博多（はかた）はとんこつ、東京（とうきょう）はしょうゆが有名（ゆうめい）です。同（おな）じ町（まち）でも、店（みせ）によってスープも麺（めん）の太（ふと）さも違（ちが）います。また、人（ひと）によって好（この）みが違（ちが）うので、どのラーメンがいちばんおいしいかは決（き）められません。わたしは去年（きょねん）、札幌（さっぽろ）で味噌（みそ）ラーメンを食（た）べて、大好（だいす）きになりました。今度（こんど）日本（にほん）へ行（い）ったら、日（ひ）によって違（ちが）う町（まち）のラーメンを食（た）べてみたいです。",
+    "questions": [
+      [
+        "札幌（さっぽろ）のラーメンは何味（なにあじ）が有名（ゆうめい）ですか。",
+        "味噌（みそ）です。"
+      ],
+      [
+        "同（おな）じ町（まち）でも、何（なに）が違（ちが）いますか。",
+        "店（みせ）によってスープも麺（めん）の太（ふと）さも違（ちが）います。"
+      ],
+      [
+        "どうしてどのラーメンがいちばんおいしいか決（き）められませんか。",
+        "人（ひと）によって好（この）みが違（ちが）うからです。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：天気（てんき）＿＿＿＿、予定（よてい）を変（か）えます。",
+        "によって"
+      ],
+      [
+        "意思題：「この絵（え）はピカソによって描（か）かれた」嘅「によって」係咩用法？",
+        "②由…（被動句嘅動作者）：呢幅畫係畢加索畫嘅。"
+      ],
+      [
+        "填充（修飾名詞）：年齢（ねんれい）＿＿＿ 違（ちが）いはあまりありません。",
+        "による"
+      ],
+      [
+        "改句子（用によって）：店（みせ）が違（ちが）うと、値段（ねだん）も違（ちが）います。",
+        "店（みせ）によって、値段（ねだん）が違（ちが）います。"
+      ],
+      [
+        "翻譯：每個人嘅想法都唔同。",
+        "人（ひと）によって、考（かんが）え方（かた）が違（ちが）います。"
+      ]
+    ],
+    "challenge": "用「〜によって」寫一句：講香港、英國或者日本有咩嘢「因地方而唔同」。",
+    "en": {
+      "title": "Ramen Differs from Place to Place",
+      "intro": "同一個故事嘅英式英文版：日本各地拉麵，順便學 depending on … / vary from … to …（因…而唔同）同 by …（由…）。",
+      "passage": "Japanese ramen varies a lot depending on the region. For example, Sapporo is famous for miso, Hakata for tonkotsu and Tokyo for soy sauce. Even in the same town, both the soup and the thickness of the noodles vary from shop to shop. Also, everyone has different tastes, so you can't say which ramen is the best. Last year I had miso ramen in Sapporo, and I fell in love with it. Next time I go to Japan, I'd like to try ramen from a different town each day.",
+      "vocab": [
+        [
+          "vary",
+          "唔同、有變化"
+        ],
+        [
+          "depending on …",
+          "視乎…"
+        ],
+        [
+          "region",
+          "地區"
+        ],
+        [
+          "famous for …",
+          "以…出名"
+        ],
+        [
+          "soy sauce",
+          "豉油"
+        ],
+        [
+          "thickness",
+          "粗幼"
+        ],
+        [
+          "from shop to shop",
+          "間間舖都唔同"
+        ],
+        [
+          "fall in love with …",
+          "愛上…"
+        ]
+      ],
+      "phrase": {
+        "point": "depending on … / vary from … to … / by …（因…而唔同／由…）",
+        "explain": [
+          "日文「〜によって（違う）」= 因…而唔同，英文用 depending on … / it varies from … to … / it depends on …",
+          "被動句「〜によって書かれた」= written by …（by 帶出動作者）。",
+          "英國人好常講 It depends.（睇情況）同 It varies.；講口味會講 Each to their own.（各有所好）"
+        ],
+        "examples": [
+          [
+            "The scenery changes depending on the season.",
+            "唔同季節，風景都唔同。"
+          ],
+          [
+            "This novel was written by a famous author.",
+            "呢本小說係由著名作家寫嘅。"
+          ],
+          [
+            "Culture and customs vary from country to country.",
+            "唔同國家，文化同習慣都唔同。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What is Sapporo famous for?",
+          "Miso ramen."
+        ],
+        [
+          "What varies from shop to shop?",
+          "Both the soup and the thickness of the noodles."
+        ],
+        [
+          "Why can't you say which ramen is the best?",
+          "Because everyone has different tastes."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-08",
     "weekday": "二",
     "title": "年末のパントマイム",
