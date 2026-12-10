@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-10",
+    "weekday": "四",
+    "title": "大雪により、電車が運休",
+    "intro": "英國冬天落大雪，火車又停又遲…學 N3 #130「〜により」（由於…／根據…，新聞廣播用語）。",
+    "vocab": [
+      [
+        "運休",
+        "うんきゅう",
+        "（列車）停駛"
+      ],
+      [
+        "アナウンス",
+        "あなうんす",
+        "廣播"
+      ],
+      [
+        "流れる",
+        "ながれる",
+        "（廣播）播出"
+      ],
+      [
+        "信号",
+        "しんごう",
+        "訊號、交通燈"
+      ],
+      [
+        "故障",
+        "こしょう",
+        "故障"
+      ],
+      [
+        "規則",
+        "きそく",
+        "規則"
+      ],
+      [
+        "上司",
+        "じょうし",
+        "上司"
+      ],
+      [
+        "連絡する",
+        "れんらくする",
+        "聯絡"
+      ]
+    ],
+    "grammar": {
+      "point": "〜により（由於…／根據…）",
+      "explain": [
+        "「〜により」係「〜によって」（#129）嘅書面、正式版，意思一樣：①原因（由於…）②根據（按照…）③手段（靠…）④因…而唔同。",
+        "多數喺新聞、廣播、告示、規則見到：大雪により運休、規則により禁止",
+        "接續：名詞＋により；修飾名詞用「名詞＋による＋名詞」：大雪による遅れ",
+        "口語講法：〜で／〜のせいで：大雪で電車が止まった。",
+        "今日重點：①原因（天候により中止）同 ②根據（規則により禁止）。"
+      ],
+      "examples": [
+        [
+          "台風（たいふう）により、飛行機（ひこうき）が欠航（けっこう）になった。",
+          "由於颱風，航班取消。"
+        ],
+        [
+          "法律（ほうりつ）により、二十歳（はたち）未満（みまん）の飲酒（いんしゅ）は禁止（きんし）されている。",
+          "根據法律，未滿二十歲禁止飲酒。"
+        ],
+        [
+          "事故（じこ）による渋滞（じゅうたい）が続（つづ）いている。",
+          "因意外造成嘅塞車仲持續緊。"
+        ]
+      ]
+    },
+    "n3": 130,
+    "verb": {
+      "dict": "急ぐ",
+      "read": "いそぐ",
+      "mean": "趕、急",
+      "type": "五段動詞（ぐ → いだ／いで）",
+      "forms": {
+        "masu": "急（いそ）ぎます",
+        "nai": "急（いそ）がない",
+        "masen": "急（いそ）ぎません",
+        "ta": "急（いそ）いだ",
+        "mashita": "急（いそ）ぎました",
+        "nakatta": "急（いそ）がなかった",
+        "masendeshita": "急（いそ）ぎませんでした",
+        "te": "急（いそ）いで",
+        "teiru": "急（いそ）いでいる"
+      },
+      "note": "ぐ結尾嘅た／て形有濁音：急いだ、急いで（同脱ぐ、泳ぐ一樣）。「急いで！」＝快啲！"
+    },
+    "passage": "今朝（けさ）、駅（えき）に行（い）くと、「大雪（おおゆき）により、本日（ほんじつ）の電車（でんしゃ）は一部（いちぶ）運休（うんきゅう）します」というアナウンスが流（なが）れていました。さらに、信号（しんごう）の故障（こしょう）により、ほかの電車（でんしゃ）も三十分（さんじゅっぷん）以上（いじょう）遅（おく）れていました。会社（かいしゃ）の規則（きそく）により、遅（おく）れる時（とき）は上司（じょうし）に連絡（れんらく）しなければなりません。わたしはすぐに電話（でんわ）して、急（いそ）いでバス停（てい）へ向（む）かいました。バスも混（こ）んでいましたが、なんとか十時（じゅうじ）に会社（かいしゃ）に着（つ）きました。イギリスの冬（ふゆ）は、天気（てんき）により予定（よてい）が変（か）わることがよくあります。",
+    "questions": [
+      [
+        "駅（えき）ではどんなアナウンスが流（なが）れていましたか。",
+        "大雪（おおゆき）により、電車（でんしゃ）が一部（いちぶ）運休（うんきゅう）するというアナウンスです。"
+      ],
+      [
+        "どうしてほかの電車（でんしゃ）も遅（おく）れていましたか。",
+        "信号（しんごう）の故障（こしょう）により遅（おく）れていました。"
+      ],
+      [
+        "会社（かいしゃ）の規則（きそく）では、遅（おく）れる時（とき）どうしなければなりませんか。",
+        "上司（じょうし）に連絡（れんらく）しなければなりません。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：強風（きょうふう）＿＿＿、フェリーは欠航（けっこう）します。",
+        "により"
+      ],
+      [
+        "意思題：「規則（きそく）により、ここでの撮影（さつえい）は禁止（きんし）です」嘅「により」係原因，定根據？",
+        "根據（按照規則）。"
+      ],
+      [
+        "填充（修飾名詞）：地震（じしん）＿＿＿ 被害（ひがい）は少（すく）なかった。",
+        "による"
+      ],
+      [
+        "口語講法：「大雪（おおゆき）により電車（でんしゃ）が止（と）まった」口語點講？",
+        "大雪（おおゆき）で電車（でんしゃ）が止（と）まった。"
+      ],
+      [
+        "翻譯：由於系統故障，網站暫停服務。",
+        "システムの故障（こしょう）により、サイトを一時（いちじ）停止（ていし）しています。"
+      ]
+    ],
+    "challenge": "用「〜により」寫一句好似車站廣播或者告示咁嘅句子。",
+    "en": {
+      "title": "Trains Cancelled Due to Heavy Snow",
+      "intro": "同一個故事嘅英式英文版：大雪令火車停駛，順便學 due to … / owing to … / under …（由於…／根據…）。",
+      "passage": "This morning when I got to the station, there was an announcement saying, \"Due to heavy snow, some trains are cancelled today.\" On top of that, owing to a signal failure, other trains were running more than thirty minutes late. Under company rules, I have to let my manager know when I'm going to be late. I rang straight away and hurried to the bus stop. The bus was packed as well, but I somehow made it to the office by ten. In British winters, plans often change because of the weather.",
+      "vocab": [
+        [
+          "announcement",
+          "廣播"
+        ],
+        [
+          "due to …",
+          "由於…（正式）"
+        ],
+        [
+          "cancelled",
+          "取消（英式雙 l）"
+        ],
+        [
+          "owing to …",
+          "由於…（好英式、正式）"
+        ],
+        [
+          "signal failure",
+          "訊號故障"
+        ],
+        [
+          "under … rules",
+          "根據…規則"
+        ],
+        [
+          "ring",
+          "打電話（英式）"
+        ],
+        [
+          "make it to …",
+          "趕得切到…"
+        ]
+      ],
+      "phrase": {
+        "point": "due to … / owing to … / under …（由於…／根據…）",
+        "explain": [
+          "日文「〜により」係書面語，英文都用正式講法：due to / owing to（原因）、under / according to（根據）。",
+          "英國火車廣播經典句：We apologise for the delay. This is due to a signal failure.",
+          "口語就講 because of …：The trains are late because of the snow.；英式串法 cancelled、apologise。"
+        ],
+        "examples": [
+          [
+            "Due to the typhoon, the flight was cancelled.",
+            "由於颱風，航班取消。"
+          ],
+          [
+            "Under Japanese law, people under twenty aren't allowed to drink.",
+            "根據日本法律，未滿二十歲禁止飲酒。"
+          ],
+          [
+            "The traffic jam caused by the accident is still going on.",
+            "因意外造成嘅塞車仲持續緊。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What did the station announcement say?",
+          "Due to heavy snow, some trains are cancelled today."
+        ],
+        [
+          "Why were the other trains late?",
+          "Owing to a signal failure."
+        ],
+        [
+          "What does the writer have to do when they're going to be late?",
+          "Let their manager know."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-09",
     "weekday": "三",
     "title": "地域によって違うラーメン",
