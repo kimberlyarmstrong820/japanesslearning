@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-11",
+    "weekday": "五",
+    "title": "十日間にわたる寒稽古",
+    "intro": "一月劍道館有為期十日嘅「寒稽古」（冬天朝早嘅練習）！學 N3 #131「〜にわたって」（持續…咁耐／遍及…）。",
+    "vocab": [
+      [
+        "寒稽古",
+        "かんげいこ",
+        "冬季晨練（武道傳統）"
+      ],
+      [
+        "行う",
+        "おこなう",
+        "舉行"
+      ],
+      [
+        "伝統",
+        "でんとう",
+        "傳統"
+      ],
+      [
+        "素振り",
+        "すぶり",
+        "揮劍練習"
+      ],
+      [
+        "参加する",
+        "さんかする",
+        "參加"
+      ],
+      [
+        "記念",
+        "きねん",
+        "紀念"
+      ],
+      [
+        "手ぬぐい",
+        "てぬぐい",
+        "日式毛巾"
+      ],
+      [
+        "苦手",
+        "にがて",
+        "唔擅長、怕"
+      ]
+    ],
+    "grammar": {
+      "point": "〜にわたって（持續…咁耐／遍及…）",
+      "explain": [
+        "意思係「持續…咁耐／遍及…咁廣」：強調時間或者範圍好長、好大。",
+        "名詞（期間、範圍）＋にわたって：十日間にわたって、五十年にわたって、全国にわたって",
+        "修飾名詞：〜にわたる＋名詞：十日間にわたる寒稽古",
+        "前面通常係有長度或者範圍嘅名詞（三日間、長年、広い範囲），唔接單一時間點（✗ 三時にわたって）。",
+        "語氣書面、正式；新聞、通告好常見。"
+      ],
+      "examples": [
+        [
+          "台風（たいふう）は九州（きゅうしゅう）全体（ぜんたい）にわたって被害（ひがい）を出（だ）した。",
+          "颱風令成個九州都有損失。"
+        ],
+        [
+          "このドラマは十年（じゅうねん）にわたって放送（ほうそう）された。",
+          "呢套劇播咗十年。"
+        ],
+        [
+          "二週間（にしゅうかん）にわたる工事（こうじ）がやっと終（お）わった。",
+          "為期兩個星期嘅工程終於完咗。"
+        ]
+      ]
+    },
+    "n3": 131,
+    "verb": {
+      "dict": "続く",
+      "read": "つづく",
+      "mean": "（事情）繼續、持續",
+      "type": "五段動詞（く → いた／いて）",
+      "forms": {
+        "masu": "続（つづ）きます",
+        "nai": "続（つづ）かない",
+        "masen": "続（つづ）きません",
+        "ta": "続（つづ）いた",
+        "mashita": "続（つづ）きました",
+        "nakatta": "続（つづ）かなかった",
+        "masendeshita": "続（つづ）きませんでした",
+        "te": "続（つづ）いて",
+        "teiru": "続（つづ）いている"
+      },
+      "note": "「続く」（自動詞：事情繼續，用が）同「続ける」（他動詞：人繼續做，用を）係一對：稽古が続く／稽古を続ける。"
+    },
+    "passage": "来年（らいねん）の一月（いちがつ）、わたしの道場（どうじょう）で、十日間（とおかかん）にわたって寒稽古（かんげいこ）が行（おこな）われます。寒稽古（かんげいこ）は、一年（いちねん）でいちばん寒（さむ）い時期（じき）に、朝早（あさはや）く稽古（けいこ）をする伝統（でんとう）です。毎朝（まいあさ）六時（ろくじ）から、二時間（にじかん）にわたって素振（すぶ）りや打（う）ち込（こ）みが続（つづ）きます。先生（せんせい）の話（はなし）では、この道場（どうじょう）の寒稽古（かんげいこ）は、五十年（ごじゅうねん）にわたって続（つづ）いているそうです。十日間（とおかかん）休（やす）まずに参加（さんか）すると、最後（さいご）の日（ひ）に記念（きねん）の手（て）ぬぐいがもらえます。寒（さむ）いのは苦手（にがて）ですが、今回（こんかい）こそ全部（ぜんぶ）参加（さんか）したいです。",
+    "questions": [
+      [
+        "寒稽古（かんげいこ）は何日間（なんにちかん）にわたって行（おこな）われますか。",
+        "十日間（とおかかん）にわたって行（おこな）われます。"
+      ],
+      [
+        "毎朝（まいあさ）どのくらい稽古（けいこ）が続（つづ）きますか。",
+        "二時間（にじかん）にわたって続（つづ）きます。"
+      ],
+      [
+        "この道場（どうじょう）の寒稽古（かんげいこ）はどのくらい続（つづ）いていますか。",
+        "五十年（ごじゅうねん）にわたって続（つづ）いています。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：会議（かいぎ）は三時間（さんじかん）＿＿＿＿＿ 続（つづ）いた。",
+        "にわたって"
+      ],
+      [
+        "填充（修飾名詞）：一（いっ）か月（げつ）＿＿＿ 旅行（りょこう）から帰（かえ）ってきた。",
+        "にわたる"
+      ],
+      [
+        "啱定錯：会議（かいぎ）は三時（さんじ）にわたって始（はじ）まった。",
+        "錯。「にわたって」要接一段期間或者範圍（三時間），唔接時間點。改：会議（かいぎ）は三時（さんじ）に始（はじ）まった。"
+      ],
+      [
+        "改句子（用にわたって）：雪（ゆき）が一週間（いっしゅうかん）ずっと降（ふ）り続（つづ）いた。",
+        "一週間（いっしゅうかん）にわたって雪（ゆき）が降（ふ）り続（つづ）いた。"
+      ],
+      [
+        "翻譯：呢個祭典已經持續咗三百年。",
+        "この祭（まつ）りは三百年（さんびゃくねん）にわたって続（つづ）いている。"
+      ]
+    ],
+    "challenge": "用「〜にわたって」寫一句：講一樣你持續咗好耐嘅興趣或者習慣。",
+    "en": {
+      "title": "Ten Days of Winter Training",
+      "intro": "同一個故事嘅英式英文版：劍道寒稽古，順便學 over … / for … / throughout …（持續…／遍及…）。",
+      "passage": "Next January, my dojo is holding winter training, called kangeiko, over ten days. Kangeiko is a tradition where you train early in the morning during the coldest time of the year. Every morning from six o'clock, practice swings and striking drills go on for two hours straight. According to my teacher, this dojo's kangeiko has been going for fifty years. If you take part on all ten days without missing one, you get a commemorative tenugui towel on the last day. I'm not good with the cold, but this time I really want to do the whole thing.",
+      "vocab": [
+        [
+          "hold",
+          "舉行"
+        ],
+        [
+          "over ten days",
+          "為期十日"
+        ],
+        [
+          "tradition",
+          "傳統"
+        ],
+        [
+          "practice swings",
+          "揮劍練習"
+        ],
+        [
+          "two hours straight",
+          "連續兩個鐘"
+        ],
+        [
+          "has been going for …",
+          "已經持續咗…"
+        ],
+        [
+          "commemorative",
+          "紀念嘅"
+        ],
+        [
+          "not good with …",
+          "頂唔順…、怕…"
+        ]
+      ],
+      "phrase": {
+        "point": "over … / for … / throughout …（持續…／遍及…）",
+        "explain": [
+          "日文「〜にわたって」= 持續成段時間或者遍及成個範圍，英文用 over … / for … / throughout …",
+          "時間：over ten days / for fifty years；範圍：throughout Kyushu / across the country。",
+          "英國人講連續會講 for two hours straight 或者 non-stop；英式串法 practice（名詞）／practise（動詞）。"
+        ],
+        "examples": [
+          [
+            "The typhoon caused damage throughout Kyushu.",
+            "颱風令成個九州都有損失。"
+          ],
+          [
+            "The drama was on air for ten years.",
+            "呢套劇播咗十年。"
+          ],
+          [
+            "The roadworks, which went on for two weeks, are finally finished.",
+            "為期兩個星期嘅道路工程終於完咗。（英式 roadworks）"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "How long is the kangeiko?",
+          "Ten days."
+        ],
+        [
+          "How long does practice go on each morning?",
+          "For two hours straight."
+        ],
+        [
+          "How long has this dojo's kangeiko been going?",
+          "For fifty years."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-10",
     "weekday": "四",
     "title": "大雪により、電車が運休",
