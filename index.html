@@ -132,6 +132,24 @@
   .verb .t { font-size: .75rem; color: var(--muted); display: block; }
   body.quiz .verb td .f { filter: blur(6px); cursor: pointer; }
   body.quiz .verb td .f.show { filter: none; }
+  /* ---- 動詞表 ---- */
+  .bigbtn { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-radius: 12px;
+            background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 700; font-size: 1.1rem; }
+  .bigbtn small { font-weight: 400; font-size: .85rem; opacity: .9; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
+  .chips > .muted { min-width: 2.6em; font-size: .85rem; }
+  .chip { padding: 4px 10px; border-radius: 14px; border: 1px solid var(--line); background: var(--card);
+          color: var(--ink); font: inherit; font-size: .85rem; cursor: pointer; }
+  .chip.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .vcard { border-bottom: 1px solid var(--line); padding: 4px 0; }
+  .vcard summary { display: flex; gap: 10px; align-items: baseline; cursor: pointer; padding: 6px 0; }
+  .vcard .vd { font-size: 1.15rem; min-width: 5.5em; }
+  .vcard .vm { color: var(--muted); flex: 1; }
+  .vcard .vg, .vcard summary .vg { font-size: .75rem; padding: 1px 8px; border-radius: 10px; background: var(--cal-done); border: 1px solid var(--sakura); }
+  .vcard[open] { padding-bottom: 10px; }
+  .vlist td { text-align: left; }
+  .vlist .vm { font-size: .85rem; }
+  .vlist .vm a { color: var(--muted); }
   .ref { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: var(--cal-done); border: 1px dashed var(--sakura); }
 
   /* ---- 每日頁 ---- */
@@ -480,33 +498,132 @@ function n3Section() {
     </section>`;
 }
 
-// 每日頁：今日動詞（普通／丁寧 × 肯定／否定 × 非過去／過去，再加て形、ている）
-function verbSection(v) {
-  if (!v || !v.forms) return "";
-  const f = v.forms;
-  const cell = (k, tag) => f[k] ? `<td><span class="f">${ruby(f[k])}</span> ${speakBtn(f[k])}<span class="t">${tag}</span></td>` : "<td>—</td>";
-  // 「行く」+「いく」→「行（い）く」（送假名唔包入括號，振假名先會正確顯示）
+// 「行く」+「いく」→「行（い）く」（送假名唔包入括號，振假名先會正確顯示）
+function dictForm(v) {
   let i = 0;
   while (i < v.dict.length && i < v.read.length && v.dict.at(-1 - i) === v.read.at(-1 - i)) i++;
-  const dict = i ? `${v.dict.slice(0, -i)}（${v.read.slice(0, -i)}）${v.dict.slice(-i)}` : `${v.dict}（${v.read}）`;
-  return `<section>
-      <h2>🔁 今日動詞：${ruby(dict)} ${speakBtn(dict)}</h2>
-      <div class="muted">${esc(v.mean)}　·　${esc(v.type)}</div>
-      <table class="verb">
+  return i ? `${v.dict.slice(0, -i)}（${v.read.slice(0, -i)}）${v.dict.slice(-i)}` : `${v.dict}（${v.read}）`;
+}
+
+// 動詞變化表（普通／丁寧 × 肯定／否定 × 非過去／過去，再加て形、ている）
+function verbTable(v) {
+  const f = v.forms, dict = dictForm(v);
+  const cell = (k, tag) => f[k] ? `<td><span class="f">${ruby(f[k])}</span> ${speakBtn(f[k])}<span class="t">${tag}</span></td>` : "<td>—</td>";
+  return `<table class="verb">
         <tr><th class="row"></th><th>普通形（同朋友講）</th><th>丁寧形（ます形）</th></tr>
         <tr><th class="row">現在／將來 ＋</th><td><span class="f">${ruby(dict)}</span> ${speakBtn(dict)}<span class="t">辭書形</span></td>${cell("masu", "ます")}</tr>
         <tr><th class="row">現在／將來 －</th>${cell("nai", "ない形")}${cell("masen", "ません")}</tr>
         <tr><th class="row">過去 ＋</th>${cell("ta", "た形")}${cell("mashita", "ました")}</tr>
         <tr><th class="row">過去 －</th>${cell("nakatta", "なかった")}${cell("masendeshita", "ませんでした")}</tr>
         <tr><th class="row">て形／ている</th>${cell("te", "て形（連接、請求）")}${cell("teiru", "ている（進行中／狀態）")}</tr>
-      </table>
-      ${v.note ? `<div class="muted" style="margin-top:6px">⚠️ ${ruby(v.note)}</div>` : ""}
-      <label class="muted" style="display:block;margin-top:8px"><input type="checkbox" id="verbQuiz"> 測驗模式（遮住答案，撳一格先睇）</label>
-      <details class="muted"><summary>日文「時態」點分？</summary>
+      </table>`;
+}
+
+const tenseNote = `<details class="muted"><summary>日文「時態」點分？</summary>
         日文只有「非過去」（現在／將來）同「過去」兩種時態；每種再分普通形／丁寧形、肯定／否定，所以有 8 個基本形。
         「〜ている」唔係「現在式」，係講「進行中」（食べている＝食緊）或者「狀態」（結婚している＝已婚）。
-      </details>
+      </details>`;
+
+// 每日頁：今日動詞
+function verbSection(v) {
+  if (!v || !v.forms) return "";
+  const dict = dictForm(v);
+  return `<section>
+      <h2>🔁 今日動詞：${ruby(dict)} ${speakBtn(dict)}</h2>
+      <div class="muted">${esc(v.mean)}　·　${esc(v.type)}</div>
+      ${verbTable(v)}
+      ${v.note ? `<div class="muted" style="margin-top:6px">⚠️ ${ruby(v.note)}</div>` : ""}
+      <label class="muted" style="display:block;margin-top:8px"><input type="checkbox" id="verbQuiz"> 測驗模式（遮住答案，撳一格先睇）</label>
+      ${tenseNote}
+      <p class="muted" style="margin:8px 0 0"><a href="#verbs">📒 睇全部學過嘅動詞 →</a></p>
     </section>`;
+}
+
+// ---------- 動詞表（#verbs）：全部學過嘅動詞 ----------
+const VERB_FORMS = [
+  ["dict", "辭書形"], ["masu", "ます"], ["nai", "ない形"], ["masen", "ません"],
+  ["ta", "た形"], ["mashita", "ました"], ["nakatta", "なかった"], ["masendeshita", "ませんでした"],
+  ["te", "て形"], ["teiru", "ている"]
+];
+const verbGroup = v => /^五段/.test(v.type) ? "五段" : /^一段/.test(v.type) ? "一段" : "不規則";
+// 新 → 舊；同一個動詞教過幾次就用最新嗰次
+const learnedVerbs = (() => {
+  const seen = new Set(), out = [];
+  for (const l of lessons.slice().reverse()) {
+    if (!l.verb || !l.verb.forms || seen.has(l.verb.dict)) continue;
+    seen.add(l.verb.dict);
+    out.push({ ...l.verb, date: l.date, group: verbGroup(l.verb) });
+  }
+  return out;
+})();
+let verbView = { group: "全部", form: "all", sort: "new" };
+
+function verbsHomeSection() {
+  if (!learnedVerbs.length) return "";
+  return `<section class="vb-home">
+      <a class="bigbtn" href="#verbs">📒 動詞表 <small>已學 ${learnedVerbs.length} 個動詞 · 現在／過去／否定／て形</small></a>
+    </section>`;
+}
+
+function renderVerbs() {
+  const { group, form, sort } = verbView;
+  let list = learnedVerbs.filter(v => group === "全部" || v.group === group);
+  if (sort === "kana") list = list.slice().sort((a, b) => a.read.localeCompare(b.read, "ja"));
+  const count = g => g === "全部" ? learnedVerbs.length : learnedVerbs.filter(v => v.group === g).length;
+  const chip = (key, val, label) => `<button class="chip ${verbView[key] === val ? "on" : ""}" data-k="${key}" data-v="${val}">${label}</button>`;
+  const md = d => `${Number(d.slice(5, 7))}/${Number(d.slice(8))}`;
+  const formOf = (v, k) => k === "dict" ? dictForm(v) : v.forms[k];
+
+  let body;
+  if (form === "all") {
+    body = list.map(v => `
+      <details class="vcard">
+        <summary><span class="vd">${ruby(dictForm(v))}</span>
+          <span class="vm">${esc(v.mean)}</span>
+          <span class="vg">${v.group}</span></summary>
+        <div class="muted">${esc(v.type)}　·　<a href="#${v.date}">${md(v.date)} 嗰課 →</a></div>
+        ${verbTable(v)}
+        ${v.note ? `<div class="muted" style="margin-top:6px">⚠️ ${ruby(v.note)}</div>` : ""}
+      </details>`).join("");
+  } else {
+    const label = VERB_FORMS.find(([k]) => k === form)[1];
+    body = `<table class="verb vlist">
+        <tr><th>辭書形</th><th>${label}</th><th class="vm">意思</th></tr>
+        ${list.map(v => { const x = formOf(v, form); return `<tr>
+          <td>${ruby(dictForm(v))}</td>
+          <td>${x ? `<span class="f">${ruby(x)}</span> ${speakBtn(x)}` : "—"}</td>
+          <td class="vm"><a href="#${v.date}">${esc(v.mean)}</a></td></tr>`; }).join("")}
+      </table>`;
+  }
+
+  view.innerHTML = `
+    <div class="nav"><a href="#">← 月曆</a></div>
+    <section>
+      <h2>📒 動詞表（已學 ${learnedVerbs.length} 個）</h2>
+      <div class="muted">每課「今日動詞」都會自動加入呢度。撳動詞睇晒 10 個形；或者揀一個形，一次過睇晒全部動詞嘅嗰個形。</div>
+      <div class="chips"><span class="muted">類別</span>${["全部", "五段", "一段", "不規則"].map(g => chip("group", g, `${g}（${count(g)}）`)).join("")}</div>
+      <div class="chips"><span class="muted">睇</span>${chip("form", "all", "全部形")}${VERB_FORMS.slice(1).map(([k, l]) => chip("form", k, l)).join("")}</div>
+      <div class="chips"><span class="muted">排序</span>${chip("sort", "new", "最新學")}${chip("sort", "kana", "五十音")}
+        ${form === "all" ? `<button class="chip" id="vOpen">全部打開／收埋</button>` : ""}</div>
+      <label class="muted" style="display:block;margin:8px 0"><input type="checkbox" id="verbQuiz"> 測驗模式（遮住答案，撳一格先睇）</label>
+      ${body || `<p class="muted">呢個類別未有動詞。</p>`}
+      ${tenseNote}
+    </section>`;
+
+  view.querySelectorAll(".chip[data-k]").forEach(b => b.onclick = () => {
+    verbView[b.dataset.k] = b.dataset.v;
+    const quiz = document.getElementById("verbQuiz").checked;
+    renderVerbs();
+    if (quiz) { const q = document.getElementById("verbQuiz"); q.checked = true; q.onchange(); }
+  });
+  const open = document.getElementById("vOpen");
+  if (open) open.onclick = () => {
+    const cards = [...view.querySelectorAll(".vcard")];
+    const to = !cards.every(c => c.open);
+    cards.forEach(c => c.open = to);
+  };
+  wireVerbQuiz();
+  document.title = "動詞表｜日本語練習";
 }
 
 // 每日頁：課本嗰張表嘅原本解釋同例句
@@ -584,6 +701,7 @@ function renderCalendar(month) {
       <div><b>${words}</b> 個詞彙</div>
       <div><b>${lessons.length}</b> 個文法</div>
     </section>
+    ${verbsHomeSection()}
     ${n3Section()}
 
     <section>
@@ -784,12 +902,13 @@ function renderLesson(lesson) {
   document.title = `${plain(lesson.title)}｜日本語練習`;
 }
 
-// ---------- 路由：#  = 月曆，#m-2026-10 = 指定月份，#2026-10-07 = 嗰日 ----------
+// ---------- 路由：#  = 月曆，#m-2026-10 = 指定月份，#2026-10-07 = 嗰日，#verbs = 動詞表 ----------
 function route() {
   stopAll();
   const h = decodeURIComponent(location.hash.slice(1));
   const [day, tab] = h.split("/");
-  if (byDate[day] && tab === "en" && byDate[day].en) renderEnglish(byDate[day]);
+  if (h === "verbs") renderVerbs();
+  else if (byDate[day] && tab === "en" && byDate[day].en) renderEnglish(byDate[day]);
   else if (byDate[day]) renderLesson(byDate[day]);
   else if (/^m-\d{4}-\d{2}$/.test(h)) renderCalendar(h.slice(2));
   else renderCalendar(todayLondon().slice(0, 7));
