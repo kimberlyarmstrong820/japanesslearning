@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-14",
+    "weekday": "一",
+    "title": "暗くならないうちに庭仕事",
+    "intro": "英國十二月四點前就天黑，要趁未黑做晒花園工作！學 N3 #132「〜ぬうちに／〜ないうちに」（趁未…之前）。",
+    "vocab": [
+      [
+        "庭仕事",
+        "にわしごと",
+        "花園工作"
+      ],
+      [
+        "凍る",
+        "こおる",
+        "結冰"
+      ],
+      [
+        "ニンニク",
+        "にんにく",
+        "蒜頭"
+      ],
+      [
+        "鉢植え",
+        "はちうえ",
+        "盆栽植物"
+      ],
+      [
+        "植物",
+        "しょくぶつ",
+        "植物"
+      ],
+      [
+        "鉢",
+        "はち",
+        "花盆"
+      ],
+      [
+        "往復",
+        "おうふく",
+        "來回"
+      ],
+      [
+        "ほっとする",
+        "ほっとする",
+        "鬆一口氣"
+      ]
+    ],
+    "grammar": {
+      "point": "〜ぬうちに／〜ないうちに（趁未…之前）",
+      "explain": [
+        "意思係「趁未…之前（快啲做）」：如果等到嗰件事發生就太遲，所以要趁之前做。",
+        "動詞ない形＋うちに：暗くならないうちに、雨が降らないうちに",
+        "「〜ぬうちに」係書面、古風講法，「ぬ」＝「ない」：凍らぬうちに＝凍らないうちに（する → せぬ）。",
+        "後面通常係意志、建議嘅動作：〜ましょう、〜ておく、〜ようにする。",
+        "同「〜前に」比：前に係單純講先後；ないうちに強調「遲咗就唔得」嘅緊迫感。"
+      ],
+      "examples": [
+        [
+          "冷（さ）めないうちに、どうぞ召（め）し上（あ）がってください。",
+          "趁未凍，請食啦。"
+        ],
+        [
+          "忘（わす）れないうちに、メモしておこう。",
+          "趁未忘記，寫低先。"
+        ],
+        [
+          "知（し）らぬうちに、もう十二月（じゅうにがつ）になっていた。",
+          "唔知唔覺已經十二月。（「知らぬうちに」係固定講法：不知不覺）"
+        ]
+      ]
+    },
+    "n3": 132,
+    "verb": {
+      "dict": "持つ",
+      "read": "もつ",
+      "mean": "拎、持有",
+      "type": "五段動詞（つ → った／って）",
+      "forms": {
+        "masu": "持（も）ちます",
+        "nai": "持（も）たない",
+        "masen": "持（も）ちません",
+        "ta": "持（も）った",
+        "mashita": "持（も）ちました",
+        "nakatta": "持（も）たなかった",
+        "masendeshita": "持（も）ちませんでした",
+        "te": "持（も）って",
+        "teiru": "持（も）っている"
+      },
+      "note": "「持っている」唔只係「拎住」，仲有「擁有」嘅意思：車を持っている＝有車。"
+    },
+    "passage": "十二月（じゅうにがつ）のイギリスは、午後（ごご）四時（よじ）前（まえ）に暗（くら）くなります。だから、週末（しゅうまつ）は暗（くら）くならないうちに、庭仕事（にわしごと）を終（お）わらせるようにしています。昨日（きのう）は、土（つち）が凍（こお）らぬうちに、ニンニクを植（う）えました。それから、霜（しも）が降（お）りないうちに、鉢植（はちう）えの植物（しょくぶつ）を家（いえ）の中（なか）に入（い）れました。重（おも）い鉢（はち）を持（も）って何度（なんど）も往復（おうふく）したので、とても疲（つか）れました。暗（くら）くならないうちに全部（ぜんぶ）終（お）わって、ほっとしました。",
+    "questions": [
+      [
+        "十二月（じゅうにがつ）のイギリスは何時（なんじ）ごろ暗（くら）くなりますか。",
+        "午後（ごご）四時（よじ）前（まえ）に暗（くら）くなります。"
+      ],
+      [
+        "昨日（きのう）、何（なに）を植（う）えましたか。",
+        "土（つち）が凍（こお）らぬうちに、ニンニクを植（う）えました。"
+      ],
+      [
+        "どうしてとても疲（つか）れましたか。",
+        "重（おも）い鉢（はち）を持（も）って何度（なんど）も往復（おうふく）したからです。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：雨（あめ）が ＿＿＿ うちに、洗濯物（せんたくもの）を入（い）れよう。（降る）",
+        "降（ふ）らない"
+      ],
+      [
+        "填充（書面）：日（ひ）が ＿＿＿ うちに、山（やま）を下（お）りよう。（暮れる → ぬ形）",
+        "暮（く）れぬ"
+      ],
+      [
+        "改句子（用ないうちに）：忘（わす）れる前（まえ）に、電話（でんわ）しておこう。",
+        "忘（わす）れないうちに、電話（でんわ）しておこう。"
+      ],
+      [
+        "意思題：「知（し）らぬうちに」係咩意思？",
+        "唔知唔覺、不知不覺。"
+      ],
+      [
+        "翻譯：趁未天黑，快啲返屋企啦。",
+        "暗（くら）くならないうちに、早（はや）く帰（かえ）りましょう。"
+      ]
+    ],
+    "challenge": "用「〜ないうちに」寫一句：有咩嘢你要趁未發生之前快啲做？",
+    "en": {
+      "title": "Before It Gets Dark",
+      "intro": "同一個故事嘅英式英文版：趁未天黑做花園工作，順便學 before … / while … still …（趁未…之前）。",
+      "passage": "In Britain in December, it gets dark before four in the afternoon. So at weekends, I try to finish the gardening before it gets dark. Yesterday, I planted garlic before the ground froze. Then, before the frost came, I brought the potted plants into the house. I was really tired because I carried heavy pots back and forth so many times. I was relieved to get it all done before it got dark.",
+      "vocab": [
+        [
+          "before it gets dark",
+          "趁未天黑"
+        ],
+        [
+          "gardening",
+          "花園工作"
+        ],
+        [
+          "garlic",
+          "蒜頭"
+        ],
+        [
+          "the ground froze",
+          "地面結冰"
+        ],
+        [
+          "frost",
+          "霜"
+        ],
+        [
+          "potted plants",
+          "盆栽植物"
+        ],
+        [
+          "back and forth",
+          "來來回回"
+        ],
+        [
+          "get it all done",
+          "做晒"
+        ]
+      ],
+      "phrase": {
+        "point": "before … / while … still …（趁未…之前）",
+        "explain": [
+          "日文「〜ないうちに」= 趁未…之前，英文用 before …（後面用現在式表示將來）：before it gets dark。",
+          "「趁…仲係…」用 while … still …：Eat it while it's still hot.（趁熱食）",
+          "英國人好常講 before it's too late / before I forget；冬天講 The nights are drawing in.（日頭越嚟越短）"
+        ],
+        "examples": [
+          [
+            "Please eat it before it gets cold.",
+            "趁未凍，請食啦。"
+          ],
+          [
+            "I'll make a note before I forget.",
+            "趁未忘記，寫低先。"
+          ],
+          [
+            "Before I knew it, it was already December.",
+            "唔知唔覺已經十二月。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What time does it get dark in Britain in December?",
+          "Before four in the afternoon."
+        ],
+        [
+          "What did the writer plant yesterday?",
+          "Garlic, before the ground froze."
+        ],
+        [
+          "Why was the writer really tired?",
+          "Because they carried heavy pots back and forth so many times."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-11",
     "weekday": "五",
     "title": "十日間にわたる寒稽古",
