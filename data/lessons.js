@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-15",
+    "weekday": "二",
+    "title": "うれしさのあまり、叫んでしまった",
+    "intro": "等咗好耐嘅輕小說出續集，開心到大叫！學 N3 #133「〜のあまり」（因為太…而…）。",
+    "vocab": [
+      [
+        "続き",
+        "つづき",
+        "續集、下文"
+      ],
+      [
+        "発売",
+        "はつばい",
+        "發售"
+      ],
+      [
+        "瞬間",
+        "しゅんかん",
+        "一剎那"
+      ],
+      [
+        "思わず",
+        "おもわず",
+        "忍唔住"
+      ],
+      [
+        "驚き",
+        "おどろき",
+        "驚訝"
+      ],
+      [
+        "興奮",
+        "こうふん",
+        "興奮"
+      ],
+      [
+        "巻",
+        "かん",
+        "（書）卷"
+      ],
+      [
+        "感動",
+        "かんどう",
+        "感動"
+      ]
+    ],
+    "grammar": {
+      "point": "〜のあまり（因為太…而…）",
+      "explain": [
+        "意思係「因為太…，（結果）…」：感情或者狀態去到極點，引致一個通常控制唔到嘅結果。",
+        "名詞＋のあまり：うれしさのあまり、驚きのあまり、感動のあまり",
+        "い形容詞要變名詞（〜さ）：うれしい → うれしさのあまり、悲しい → 悲しさのあまり",
+        "動詞直接接「あまり」（唔使の）：心配するあまり、緊張したあまり",
+        "後面多數係「泣いてしまった」「叫んだ」「眠れなかった」呢類失控嘅結果，唔接意志、邀請。"
+      ],
+      "examples": [
+        [
+          "悲（かな）しさのあまり、言葉（ことば）が出（で）なかった。",
+          "傷心到講唔出聲。"
+        ],
+        [
+          "母（はは）は心配（しんぱい）のあまり、何度（なんど）も電話（でんわ）してきた。",
+          "媽媽擔心到打咗好多次電話嚟。"
+        ],
+        [
+          "緊張（きんちょう）のあまり、手（て）が震（ふる）えた。",
+          "緊張到手震。"
+        ]
+      ]
+    },
+    "n3": 133,
+    "verb": {
+      "dict": "楽しむ",
+      "read": "たのしむ",
+      "mean": "享受、慢慢欣賞",
+      "type": "五段動詞（む → んだ／んで）",
+      "forms": {
+        "masu": "楽（たの）しみます",
+        "nai": "楽（たの）しまない",
+        "masen": "楽（たの）しみません",
+        "ta": "楽（たの）しんだ",
+        "mashita": "楽（たの）しみました",
+        "nakatta": "楽（たの）しまなかった",
+        "masendeshita": "楽（たの）しみませんでした",
+        "te": "楽（たの）しんで",
+        "teiru": "楽（たの）しんでいる"
+      },
+      "note": "「楽しむ」（動詞：享受）、「楽しい」（形容詞：開心）、「楽しみ」（名詞：期待）係同一家人。"
+    },
+    "passage": "昨日（きのう）の夜（よる）、ずっと待（ま）っていたライトノベルの続（つづ）きが、来月（らいげつ）発売（はつばい）されると知（し）りました。ニュースを見（み）た瞬間（しゅんかん）、うれしさのあまり、思（おも）わず大（おお）きな声（こえ）で叫（さけ）んでしまいました。隣（となり）の部屋（へや）の家族（かぞく）は、驚（おどろ）きのあまり、何（なに）があったのかと見（み）に来（き）ました。興奮（こうふん）のあまり、その夜（よる）はなかなか眠（ねむ）れませんでした。前（まえ）の巻（かん）の最後（さいご）では、感動（かんどう）のあまり泣（な）いてしまったのを覚（おぼ）えています。新（あたら）しい巻（かん）も、ゆっくり楽（たの）しむつもりです。",
+    "questions": [
+      [
+        "昨日（きのう）の夜（よる）、何（なに）を知（し）りましたか。",
+        "ずっと待（ま）っていたライトノベルの続（つづ）きが、来月（らいげつ）発売（はつばい）されることです。"
+      ],
+      [
+        "「わたし」はどうして大（おお）きな声（こえ）で叫（さけ）んでしまいましたか。",
+        "うれしさのあまりです。"
+      ],
+      [
+        "その夜（よる）はどうでしたか。",
+        "興奮（こうふん）のあまり、なかなか眠（ねむ）れませんでした。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：驚（おどろ）き ＿＿＿＿、声（こえ）が出（で）なかった。",
+        "のあまり"
+      ],
+      [
+        "填充：＿＿＿ のあまり、泣（な）いてしまった。（うれしい → 名詞）",
+        "うれしさ"
+      ],
+      [
+        "啱定錯：楽（たの）しさのあまり、明日（あした）も行（い）きましょう。",
+        "錯。「のあまり」後面係失控嘅結果，唔接邀請、意志。改：楽（たの）しさのあまり、時間（じかん）を忘（わす）れてしまった。"
+      ],
+      [
+        "填充（動詞）：子（こ）どもを心配（しんぱい）する ＿＿＿、眠（ねむ）れない夜（よる）が続（つづ）いた。",
+        "あまり"
+      ],
+      [
+        "翻譯：佢緊張到唔記得咗對白。",
+        "彼（かれ）は緊張（きんちょう）のあまり、セリフを忘（わす）れてしまった。"
+      ]
+    ],
+    "challenge": "用「〜のあまり」寫一句：講你曾經因為太開心、太驚或者太感動而做咗嘅事。",
+    "en": {
+      "title": "So Happy I Shouted Out Loud",
+      "intro": "同一個故事嘅英式英文版：輕小說出續集開心到大叫，順便學 so … that … / out of …（因為太…而…）。",
+      "passage": "Last night, I found out that the next volume of a light novel I'd been waiting for is coming out next month. The moment I saw the news, I was so happy that I shouted out loud without thinking. My family in the next room were so surprised that they came to see what had happened. I was so excited that I couldn't get to sleep that night. I remember crying at the end of the last volume because it was so moving. I'm going to take my time and enjoy the new one too.",
+      "vocab": [
+        [
+          "find out",
+          "得知"
+        ],
+        [
+          "next volume",
+          "下一卷"
+        ],
+        [
+          "come out",
+          "出版、推出"
+        ],
+        [
+          "the moment …",
+          "一…就…"
+        ],
+        [
+          "without thinking",
+          "忍唔住、衝口而出"
+        ],
+        [
+          "so … that …",
+          "太…以致…"
+        ],
+        [
+          "get to sleep",
+          "瞓着"
+        ],
+        [
+          "moving",
+          "感人"
+        ]
+      ],
+      "phrase": {
+        "point": "so … that … / out of … / with …（因為太…而…）",
+        "explain": [
+          "日文「〜のあまり」= 因為太…而…，英文用 so … that …：I was so happy that I shouted.",
+          "名詞版：out of … ／ with …：She cried out of sheer joy.／He was shaking with nerves.",
+          "英國人講好開心會講 I was over the moon!；英式集合名詞 my family were …（用複數動詞）。"
+        ],
+        "examples": [
+          [
+            "I was so sad that I couldn't speak.",
+            "傷心到講唔出聲。"
+          ],
+          [
+            "My mum was so worried that she rang me again and again.",
+            "媽媽擔心到打咗好多次電話嚟。（英式 mum、rang）"
+          ],
+          [
+            "My hands were shaking with nerves.",
+            "緊張到手震。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What did the writer find out last night?",
+          "That the next volume of a light novel they'd been waiting for is coming out next month."
+        ],
+        [
+          "Why did the writer shout out loud?",
+          "Because they were so happy."
+        ],
+        [
+          "Why couldn't they get to sleep?",
+          "Because they were so excited."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-14",
     "weekday": "一",
     "title": "暗くならないうちに庭仕事",
