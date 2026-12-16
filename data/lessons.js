@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-16",
+    "weekday": "三",
+    "title": "師匠のもとで",
+    "intro": "《葬送的芙莉蓮》入面，菲倫喺芙莉蓮門下修行。學 N3 #134「〜のもとで」（喺…之下）。",
+    "vocab": [
+      [
+        "育てる",
+        "そだてる",
+        "養大"
+      ],
+      [
+        "僧侶",
+        "そうりょ",
+        "僧侶"
+      ],
+      [
+        "魔法",
+        "まほう",
+        "魔法"
+      ],
+      [
+        "厳しい",
+        "きびしい",
+        "嚴格"
+      ],
+      [
+        "指導",
+        "しどう",
+        "指導"
+      ],
+      [
+        "青空",
+        "あおぞら",
+        "藍天"
+      ],
+      [
+        "師匠",
+        "ししょう",
+        "師傅"
+      ],
+      [
+        "学ぶ",
+        "まなぶ",
+        "學習"
+      ]
+    ],
+    "grammar": {
+      "point": "〜のもとで（喺…之下）",
+      "explain": [
+        "意思係「喺…之下」：受某人嘅影響、指導、保護，或者喺某個條件之下。",
+        "名詞＋のもとで：先生のもとで、厳しい指導のもとで、青空のもとで",
+        "常見組合：〜の指導のもとで（喺…指導下）、〜の協力のもとで（喺…協助下）、法のもとで（喺法律之下）。",
+        "「もと」可以寫「下」或者「元」：師匠の元で、青空の下で。",
+        "語氣比較書面；口語可以講「〜に教わって」。"
+      ],
+      "examples": [
+        [
+          "有名（ゆうめい）なシェフのもとで、三年間（さんねんかん）修行（しゅぎょう）した。",
+          "喺著名廚師手下修行咗三年。"
+        ],
+        [
+          "医者（いしゃ）の指導（しどう）のもとで、ダイエットをしている。",
+          "喺醫生指導下減緊肥。"
+        ],
+        [
+          "法（ほう）のもとでは、すべての人（ひと）が平等（びょうどう）だ。",
+          "喺法律之下，人人平等。"
+        ]
+      ]
+    },
+    "n3": 134,
+    "verb": {
+      "dict": "習う",
+      "read": "ならう",
+      "mean": "（跟人）學",
+      "type": "五段動詞（う → った／って）",
+      "forms": {
+        "masu": "習（なら）います",
+        "nai": "習（なら）わない",
+        "masen": "習（なら）いません",
+        "ta": "習（なら）った",
+        "mashita": "習（なら）いました",
+        "nakatta": "習（なら）わなかった",
+        "masendeshita": "習（なら）いませんでした",
+        "te": "習（なら）って",
+        "teiru": "習（なら）っている"
+      },
+      "note": "う結尾嘅ない形係「わ」：習わない（✗ 習あない）。「習う」係跟老師學技能；「学ぶ」係比較廣泛、書面嘅學習。"
+    },
+    "passage": "アニメ「葬送（そうそう）のフリーレン」で、フェルンは子（こ）どもの時（とき）、僧侶（そうりょ）ハイターのもとで育（そだ）てられました。その後（あと）、魔法使（まほうつか）いフリーレンのもとで、毎日（まいにち）魔法（まほう）を習（なら）いました。フリーレンの厳（きび）しい指導（しどう）のもとで、フェルンはとても強（つよ）い魔法使（まほうつか）いになりました。二人（ふたり）は青空（あおぞら）のもとで、ゆっくり旅（たび）を続（つづ）けています。わたしも剣道（けんどう）の先生（せんせい）のもとで、少（すこ）しずつ強（つよ）くなりたいです。いい師匠（ししょう）のもとで学（まな）べるのは、本当（ほんとう）に幸（しあわ）せなことだと思（おも）います。",
+    "questions": [
+      [
+        "フェルンは子（こ）どもの時（とき）、だれのもとで育（そだ）てられましたか。",
+        "僧侶（そうりょ）ハイターのもとで育（そだ）てられました。"
+      ],
+      [
+        "フェルンはだれのもとで魔法（まほう）を習（なら）いましたか。",
+        "フリーレンのもとで習（なら）いました。"
+      ],
+      [
+        "「わたし」はだれのもとで強（つよ）くなりたいですか。",
+        "剣道（けんどう）の先生（せんせい）のもとで強（つよ）くなりたいです。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：両親（りょうしん）の愛（あい）＿＿＿＿、元気（げんき）に育（そだ）った。",
+        "のもとで"
+      ],
+      [
+        "填充：専門家（せんもんか）の指導（しどう）＿＿＿＿、実験（じっけん）を行（おこな）った。",
+        "のもとで"
+      ],
+      [
+        "揀啱嘅（喺老師門下）：先生（せんせい）（a. のもとで　b. にとって）、三年間（さんねんかん）勉強（べんきょう）した。",
+        "a. のもとで"
+      ],
+      [
+        "改句子（用のもとで）：おじいさんに育（そだ）てられた。",
+        "おじいさんのもとで育（そだ）った。"
+      ],
+      [
+        "翻譯：喺藍天之下，我哋一齊食咗便當。",
+        "青空（あおぞら）のもとで、一緒（いっしょ）にお弁当（べんとう）を食（た）べた。"
+      ]
+    ],
+    "challenge": "用「〜のもとで」寫一句：你喺邊個嘅指導下學過嘢？",
+    "en": {
+      "title": "Under a Good Teacher",
+      "intro": "同一個故事嘅英式英文版：菲倫喺芙莉蓮門下修行，順便學 under … / with the help of …（喺…之下）。",
+      "passage": "In the anime Frieren, Fern was brought up by the priest Heiter when she was a child. After that, she studied magic every day under the mage Frieren. Under Frieren's strict guidance, Fern became a very powerful mage. The two of them carry on with their slow journey under the blue sky. I'd like to get stronger bit by bit under my kendo teacher too. I think being able to learn from a good teacher is a real blessing.",
+      "vocab": [
+        [
+          "be brought up by …",
+          "由…養大"
+        ],
+        [
+          "priest",
+          "僧侶"
+        ],
+        [
+          "under …",
+          "喺…之下"
+        ],
+        [
+          "strict guidance",
+          "嚴格指導"
+        ],
+        [
+          "powerful",
+          "強大"
+        ],
+        [
+          "carry on with …",
+          "繼續…"
+        ],
+        [
+          "bit by bit",
+          "一點一點"
+        ],
+        [
+          "a real blessing",
+          "真係好福氣"
+        ]
+      ],
+      "phrase": {
+        "point": "under … / with the help of …（喺…之下）",
+        "explain": [
+          "日文「〜のもとで」= 喺…之下，英文用 under …：under Frieren's guidance / under the blue sky。",
+          "喺邊個門下學嘢：study under … ／ train under …；有人幫手：with the help of …",
+          "英國人講被養大會講 be brought up by …（美式多數講 raised by）。"
+        ],
+        "examples": [
+          [
+            "He trained under a famous chef for three years.",
+            "喺著名廚師手下修行咗三年。"
+          ],
+          [
+            "I'm on a diet under my doctor's supervision.",
+            "喺醫生指導下減緊肥。"
+          ],
+          [
+            "Everyone is equal under the law.",
+            "喺法律之下，人人平等。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "Who brought Fern up when she was a child?",
+          "The priest Heiter."
+        ],
+        [
+          "Who did Fern study magic under?",
+          "Frieren."
+        ],
+        [
+          "Who does the writer want to get stronger under?",
+          "Their kendo teacher."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-15",
     "weekday": "二",
     "title": "うれしさのあまり、叫んでしまった",
