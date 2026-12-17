@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-17",
+    "weekday": "四",
+    "title": "日本の家とイギリスの家の冬",
+    "intro": "日本同英國屋企點過冬？暖氣、除鞋、浸浴都唔同！學 N3 #135「〜のに対して」（A係…，相對地B…）。",
+    "vocab": [
+      [
+        "こたつ",
+        "こたつ",
+        "暖桌"
+      ],
+      [
+        "暖める",
+        "あたためる",
+        "整暖"
+      ],
+      [
+        "全体",
+        "ぜんたい",
+        "整體、全部"
+      ],
+      [
+        "玄関",
+        "げんかん",
+        "玄關"
+      ],
+      [
+        "つける",
+        "つける",
+        "開（電器）"
+      ],
+      [
+        "湯船",
+        "ゆぶね",
+        "浴缸"
+      ],
+      [
+        "つかる",
+        "つかる",
+        "浸（浴缸）"
+      ],
+      [
+        "シャワー",
+        "しゃわー",
+        "花灑、沖涼"
+      ]
+    ],
+    "grammar": {
+      "point": "〜のに対して（A係…，相對地B…）",
+      "explain": [
+        "意思係「A係…，相對地B就…」：客觀咁比較兩樣嘢嘅分別。",
+        "名詞＋に対して：日本に対して、イギリスでは…",
+        "句子＋のに対して（普通形；な形容詞・名詞用「なのに対して」）：暖めるのに対して、多いのに対して",
+        "同 #114「と反対に」、#126「にひきかえ」比：に対して最客觀、中性，報告、文章最常用；にひきかえ 就帶評價。",
+        "「〜に対して」仲有「對…（態度、動作嘅對象）」嘅用法：お客さんに対して丁寧に話す。"
+      ],
+      "examples": [
+        [
+          "兄（あに）が文系（ぶんけい）なのに対（たい）して、弟（おとうと）は理系（りけい）だ。",
+          "哥哥讀文科，細佬就讀理科。"
+        ],
+        [
+          "東京（とうきょう）は人口（じんこう）が増（ふ）えているのに対（たい）して、地方（ちほう）は減（へ）っている。",
+          "東京人口增加緊，相對地地方就減少緊。"
+        ],
+        [
+          "夏（なつ）は昼（ひる）が長（なが）いのに対（たい）して、冬（ふゆ）は夜（よる）が長（なが）い。",
+          "夏天日長，冬天就夜長。"
+        ]
+      ]
+    },
+    "n3": 135,
+    "verb": {
+      "dict": "消す",
+      "read": "けす",
+      "mean": "熄（燈、電器）、擦走",
+      "type": "五段動詞（す → した／して）",
+      "forms": {
+        "masu": "消（け）します",
+        "nai": "消（け）さない",
+        "masen": "消（け）しません",
+        "ta": "消（け）した",
+        "mashita": "消（け）しました",
+        "nakatta": "消（け）さなかった",
+        "masendeshita": "消（け）しませんでした",
+        "te": "消（け）して",
+        "teiru": "消（け）している"
+      },
+      "note": "「消す」（人熄，用を）同「消える」（自己熄咗，用が）係一對；相反係「つける」（開）。"
+    },
+    "passage": "日本（にほん）とイギリスでは、冬（ふゆ）の家（いえ）の過（す）ごし方（かた）がかなり違（ちが）います。日本（にほん）ではエアコンやこたつで使（つか）う部屋（へや）だけを暖（あたた）めるのに対（たい）して、イギリスではセントラルヒーティングで家全体（いえぜんたい）を暖（あたた）めることが多（おお）いです。日本（にほん）の家（いえ）は玄関（げんかん）で靴（くつ）を脱（ぬ）ぐのに対（たい）して、イギリスでは靴（くつ）のまま入（はい）る家（いえ）もあります。また、日本人（にほんじん）は寝（ね）る前（まえ）にヒーターを消（け）すことが多（おお）いのに対（たい）して、イギリスでは夜（よる）もタイマーで少（すこ）しつけておく人（ひと）がいます。お風呂（ふろ）も、日本（にほん）は毎晩（まいばん）湯船（ゆぶね）につかるのに対（たい）して、イギリスはシャワーだけの人（ひと）が多（おお）いです。どちらにもいいところがありますね。",
+    "questions": [
+      [
+        "日本（にほん）では冬（ふゆ）、どうやって部屋（へや）を暖（あたた）めますか。",
+        "エアコンやこたつで、使（つか）う部屋（へや）だけを暖（あたた）めます。"
+      ],
+      [
+        "イギリスではどうですか。",
+        "セントラルヒーティングで家全体（いえぜんたい）を暖（あたた）めることが多（おお）いです。"
+      ],
+      [
+        "お風呂（ふろ）はどう違（ちが）いますか。",
+        "日本（にほん）は毎晩（まいばん）湯船（ゆぶね）につかるのに対（たい）して、イギリスはシャワーだけの人（ひと）が多（おお）いです。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：姉（あね）は背（せ）が高（たか）い ＿＿＿＿＿、妹（いもうと）は低（ひく）い。",
+        "のに対（たい）して"
+      ],
+      [
+        "填充（名詞）：兄（あに）が医者（いしゃ）＿＿＿＿＿＿、弟（おとうと）は先生（せんせい）だ。",
+        "なのに対（たい）して"
+      ],
+      [
+        "揀啱嘅（客觀報告）：都会（とかい）の家賃（やちん）は高（たか）い（a. のに対（たい）して　b. のにひきかえ）、田舎（いなか）は安（やす）い。",
+        "a。客觀比較用「のに対して」；「にひきかえ」帶主觀評價。"
+      ],
+      [
+        "意思題：「お客（きゃく）さんに対（たい）して丁寧（ていねい）に話（はな）す」嘅「に対して」係咩意思？",
+        "對（人）：對客人講嘢要有禮貌。"
+      ],
+      [
+        "翻譯：香港夏天好熱，相對地英國夏天就好涼。",
+        "香港（ほんこん）の夏（なつ）がとても暑（あつ）いのに対（たい）して、イギリスの夏（なつ）は涼（すず）しい。"
+      ]
+    ],
+    "challenge": "用「〜のに対して」寫一句：比較香港同英國（或者日本）嘅生活習慣。",
+    "en": {
+      "title": "Winter at Home: Japan vs Britain",
+      "intro": "同一個故事嘅英式英文版：日本同英國屋企點過冬，順便學 whereas / while / in contrast（A係…，相對地B…）。",
+      "passage": "The way people spend winter at home is quite different in Japan and Britain. In Japan, people usually heat only the rooms they're using with air conditioning or a kotatsu, whereas in Britain it's common to heat the whole house with central heating. In Japanese homes you take your shoes off at the entrance, while in Britain some people keep their shoes on indoors. Also, many Japanese people switch the heater off before bed, whereas in Britain some leave it on low on a timer overnight. As for baths, people in Japan soak in the bath every night, while many people in Britain just have a shower. Both ways have their good points.",
+      "vocab": [
+        [
+          "heat",
+          "整暖"
+        ],
+        [
+          "whereas",
+          "而…（用嚟對比）"
+        ],
+        [
+          "central heating",
+          "中央暖氣"
+        ],
+        [
+          "keep your shoes on",
+          "唔除鞋"
+        ],
+        [
+          "switch off",
+          "熄（電器）"
+        ],
+        [
+          "leave it on low",
+          "開住低溫"
+        ],
+        [
+          "soak in the bath",
+          "浸浴"
+        ],
+        [
+          "have a shower",
+          "沖涼"
+        ]
+      ],
+      "phrase": {
+        "point": "whereas / while / in contrast（A係…，相對地B…）",
+        "explain": [
+          "日文「〜のに対して」係客觀比較，英文用 whereas / while：Japan heats one room, whereas Britain heats the whole house.",
+          "寫文章可以用 In contrast, … 或者 By comparison, … 放句頭。",
+          "英國人講開熄電器好常用 switch on / switch off（美式多數講 turn on / off）；英式講 have a shower。"
+        ],
+        "examples": [
+          [
+            "My older brother studied arts, whereas my younger brother studied science.",
+            "哥哥讀文科，細佬就讀理科。"
+          ],
+          [
+            "Tokyo's population is growing, while rural areas are shrinking.",
+            "東京人口增加緊，相對地地方就減少緊。"
+          ],
+          [
+            "In summer the days are long, whereas in winter the nights are long.",
+            "夏天日長，冬天就夜長。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "How do people in Japan usually heat their homes?",
+          "They heat only the rooms they're using, with air conditioning or a kotatsu."
+        ],
+        [
+          "What is common in Britain?",
+          "Heating the whole house with central heating."
+        ],
+        [
+          "How are baths different?",
+          "People in Japan soak in the bath every night, while many people in Britain just have a shower."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-16",
     "weekday": "三",
     "title": "師匠のもとで",
