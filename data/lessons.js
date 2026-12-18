@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-18",
+    "weekday": "五",
+    "title": "パブは飲むだけの場所ではない",
+    "intro": "英國 pub 唔只係飲酒嘅地方！學 N3 #136「〜のみならず」（不只…仲…）。",
+    "vocab": [
+      [
+        "パブ",
+        "ぱぶ",
+        "酒吧（英國 pub）"
+      ],
+      [
+        "場所",
+        "ばしょ",
+        "地方"
+      ],
+      [
+        "注文",
+        "ちゅうもん",
+        "點（嘢食、飲品）"
+      ],
+      [
+        "伝統的",
+        "でんとうてき",
+        "傳統嘅"
+      ],
+      [
+        "若者",
+        "わかもの",
+        "年輕人"
+      ],
+      [
+        "お年寄り",
+        "おとしより",
+        "老人家"
+      ],
+      [
+        "チーム",
+        "ちーむ",
+        "隊"
+      ],
+      [
+        "一位",
+        "いちい",
+        "第一名"
+      ]
+    ],
+    "grammar": {
+      "point": "〜のみならず（不只…仲…）",
+      "explain": [
+        "意思係「不只…，仲…」：唔單止前面嗰樣，後面嗰樣都係。",
+        "名詞＋のみならず：ビールのみならず、若者のみならず",
+        "動詞／形容詞普通形＋のみならず（名詞・な形容詞有時加「である」）：安いのみならず、飲む場所であるのみならず",
+        "後面成日配「も」「まで」：AのみならずBも…",
+        "書面語；口語講「〜だけでなく」「〜だけじゃなくて」。"
+      ],
+      "examples": [
+        [
+          "この歌（うた）は日本（にほん）のみならず、海外（かいがい）でも人気（にんき）がある。",
+          "呢首歌唔只喺日本，喺海外都好受歡迎。"
+        ],
+        [
+          "彼（かれ）は英語（えいご）のみならず、フランス語（ご）も話（はな）せる。",
+          "佢唔只識英文，仲識講法文。"
+        ],
+        [
+          "環境問題（かんきょうもんだい）は、政府（せいふ）のみならず、一人一人（ひとりひとり）が考（かんが）えるべきだ。",
+          "環境問題唔只政府，每個人都應該諗。"
+        ]
+      ]
+    },
+    "n3": 136,
+    "verb": {
+      "dict": "参加する",
+      "read": "さんかする",
+      "mean": "參加",
+      "type": "する動詞（不規則：名詞＋する）",
+      "forms": {
+        "masu": "参加（さんか）します",
+        "nai": "参加（さんか）しない",
+        "masen": "参加（さんか）しません",
+        "ta": "参加（さんか）した",
+        "mashita": "参加（さんか）しました",
+        "nakatta": "参加（さんか）しなかった",
+        "masendeshita": "参加（さんか）しませんでした",
+        "te": "参加（さんか）して",
+        "teiru": "参加（さんか）している"
+      },
+      "note": "參加嘅活動用「に」：クイズに参加する（✗ クイズを参加する）。"
+    },
+    "passage": "イギリスのパブは、お酒（さけ）を飲（の）む場所（ばしょ）のみならず、地域（ちいき）の人（ひと）が集（あつ）まる大切（たいせつ）な場所（ばしょ）です。ビールのみならず、紅茶（こうちゃ）やジュースも注文（ちゅうもん）できるので、お酒（さけ）が飲（の）めない人（ひと）も楽（たの）しめます。日曜日（にちようび）には、サンデーローストという伝統的（でんとうてき）な料理（りょうり）も食（た）べられます。わたしの近（ちか）くのパブでは、毎週（まいしゅう）木曜日（もくようび）にクイズナイトがあって、若者（わかもの）のみならず、お年寄（としよ）りも参加（さんか）しています。先週（せんしゅう）、わたしも友達（ともだち）とチームを作（つく）って参加（さんか）しました。一位（いちい）にはなれませんでしたが、イギリスの文化（ぶんか）のみならず、英語（えいご）の勉強（べんきょう）にもなりました。",
+    "questions": [
+      [
+        "イギリスのパブはどんな場所（ばしょ）ですか。",
+        "お酒（さけ）を飲（の）む場所（ばしょ）のみならず、地域（ちいき）の人（ひと）が集（あつ）まる大切（たいせつ）な場所（ばしょ）です。"
+      ],
+      [
+        "お酒（さけ）が飲（の）めない人（ひと）はどうして楽（たの）しめますか。",
+        "紅茶（こうちゃ）やジュースも注文（ちゅうもん）できるからです。"
+      ],
+      [
+        "クイズナイトにはだれが参加（さんか）していますか。",
+        "若者（わかもの）のみならず、お年寄（としよ）りも参加（さんか）しています。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：この町（まち）は夏（なつ）＿＿＿＿＿、冬（ふゆ）も観光客（かんこうきゃく）が多（おお）い。",
+        "のみならず"
+      ],
+      [
+        "口語講法：「子（こ）どものみならず、大人（おとな）も楽（たの）しめる」口語點講？",
+        "子（こ）どもだけでなく、大人（おとな）も楽（たの）しめる。"
+      ],
+      [
+        "揀啱嘅：彼女（かのじょ）は歌（うた）（a. のみならず　b. にとって）、ダンスも上手（じょうず）だ。",
+        "a. のみならず"
+      ],
+      [
+        "改句子（用のみならず）：この店（みせ）は安（やす）い。それに、おいしい。",
+        "この店（みせ）は安（やす）いのみならず、おいしい。"
+      ],
+      [
+        "翻譯：呢間 pub 唔只有啤酒，仲有好好食嘅嘢食。",
+        "このパブはビールのみならず、おいしい料理（りょうり）もある。"
+      ]
+    ],
+    "challenge": "用「〜のみならず」寫一句：介紹一個你鍾意嘅地方（唔只…仲…）。",
+    "en": {
+      "title": "Not Just a Place to Drink",
+      "intro": "同一個故事嘅英式英文版：英國 pub 文化，順便學 not only … but also … / not just …（不只…仲…）。",
+      "passage": "British pubs are not only places to have a drink, but also important places where local people get together. You can order not just beer but also tea and juice, so people who don't drink can enjoy them too. On Sundays, you can also have a traditional meal called a Sunday roast. At my local, there's a quiz night every Thursday, and not only young people but older people take part too. Last week, I made a team with my friends and joined in as well. We didn't come first, but it taught me not only about British culture but also about English.",
+      "vocab": [
+        [
+          "have a drink",
+          "飲杯嘢"
+        ],
+        [
+          "get together",
+          "聚埋一齊"
+        ],
+        [
+          "Sunday roast",
+          "星期日烤肉餐（英國傳統）"
+        ],
+        [
+          "my local",
+          "我附近常去嗰間 pub（英式口語）"
+        ],
+        [
+          "quiz night",
+          "問答之夜"
+        ],
+        [
+          "join in",
+          "參加、一齊玩"
+        ],
+        [
+          "come first",
+          "攞第一"
+        ],
+        [
+          "not only … but also …",
+          "不只…仲…"
+        ]
+      ],
+      "phrase": {
+        "point": "not only … but also … / not just …（不只…仲…）",
+        "explain": [
+          "日文「AのみならずBも」= 不只A，仲B，英文用 not only A but (also) B。",
+          "口語多數講 not just …：not just beer but tea too。",
+          "英國人叫附近常去嗰間 pub 做 my local；Sunday roast 同 pub quiz 都係好英國嘅文化。"
+        ],
+        "examples": [
+          [
+            "This song is popular not only in Japan but also abroad.",
+            "呢首歌唔只喺日本，喺海外都好受歡迎。"
+          ],
+          [
+            "He can speak not only English but also French.",
+            "佢唔只識英文，仲識講法文。"
+          ],
+          [
+            "Not just the government, but every one of us should think about the environment.",
+            "唔只政府，每個人都應該諗吓環境問題。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "Apart from being places to drink, what are British pubs?",
+          "Important places where local people get together."
+        ],
+        [
+          "Why can people who don't drink enjoy pubs too?",
+          "Because they can order tea and juice."
+        ],
+        [
+          "Who takes part in the quiz night?",
+          "Not only young people but older people too."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-17",
     "weekday": "四",
     "title": "日本の家とイギリスの家の冬",
