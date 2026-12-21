@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-21",
+    "weekday": "一",
+    "title": "冬至とゆず湯",
+    "intro": "今日係冬至，一年之中日頭最短嘅一日！學 N3 #137「〜ほど…ない」（冇…咁…）。",
+    "vocab": [
+      [
+        "冬至",
+        "とうじ",
+        "冬至"
+      ],
+      [
+        "昼",
+        "ひる",
+        "日頭"
+      ],
+      [
+        "感じる",
+        "かんじる",
+        "覺得、感到"
+      ],
+      [
+        "かぼちゃ",
+        "かぼちゃ",
+        "南瓜"
+      ],
+      [
+        "ゆず湯",
+        "ゆずゆ",
+        "柚子浴"
+      ],
+      [
+        "習慣",
+        "しゅうかん",
+        "習慣、習俗"
+      ],
+      [
+        "代わりに",
+        "かわりに",
+        "代替"
+      ],
+      [
+        "浮かべる",
+        "うかべる",
+        "（令嘢）浮喺水面"
+      ]
+    ],
+    "grammar": {
+      "point": "〜ほど…ない（冇…咁…）",
+      "explain": [
+        "意思係「冇…咁…」：A冇B咁（程度）。用嚟比較，後面一定係否定。",
+        "名詞＋ほど〜ない：イギリスの冬は札幌ほど寒くない（英國冬天冇札幌咁凍）",
+        "動詞辭書形／た形＋ほど〜ない：思ったほど難しくない（冇諗像中咁難）",
+        "「〜ほどではない」都得：札幌ほどではない。",
+        "注意：要用否定！✗ 札幌ほど寒い（咁講就變咗「凍到好似札幌咁」，唔係比較）。"
+      ],
+      "examples": [
+        [
+          "今年（ことし）の夏（なつ）は去年（きょねん）ほど暑（あつ）くなかった。",
+          "今年夏天冇舊年咁熱。"
+        ],
+        [
+          "この映画（えいが）は、みんなが言（い）うほど面白（おもしろ）くない。",
+          "呢套戲冇大家講得咁好睇。"
+        ],
+        [
+          "わたしは兄（あに）ほど背（せ）が高（たか）くない。",
+          "我冇哥哥咁高。"
+        ]
+      ]
+    },
+    "n3": 137,
+    "verb": {
+      "dict": "温まる",
+      "read": "あたたまる",
+      "mean": "（身體、嘢）暖返",
+      "type": "五段動詞（る → った／って）",
+      "forms": {
+        "masu": "温（あたた）まります",
+        "nai": "温（あたた）まらない",
+        "masen": "温（あたた）まりません",
+        "ta": "温（あたた）まった",
+        "mashita": "温（あたた）まりました",
+        "nakatta": "温（あたた）まらなかった",
+        "masendeshita": "温（あたた）まりませんでした",
+        "te": "温（あたた）まって",
+        "teiru": "温（あたた）まっている"
+      },
+      "note": "「温まる」（自己暖返，用が：体が温まる）同「温める」（整暖佢，用を：スープを温める）係一對。〜aる結尾一定係五段。"
+    },
+    "passage": "今日（きょう）、十二月（じゅうにがつ）二十一日（にじゅういちにち）は冬至（とうじ）で、一年（いちねん）でいちばん昼（ひる）が短（みじか）い日（ひ）です。イギリスの冬（ふゆ）は札幌（さっぽろ）ほど寒（さむ）くありませんが、日本（にほん）ほど晴（は）れる日（ひ）が多（おお）くないので、少（すこ）し暗（くら）く感（かん）じます。日本（にほん）では冬至（とうじ）にかぼちゃを食（た）べたり、ゆず湯（ゆ）に入（はい）ったりする習慣（しゅうかん）があります。わたしもスーパーでゆずを探（さが）しましたが、日本（にほん）ほど簡単（かんたん）には見（み）つかりませんでした。代（か）わりにレモンをお風呂（ふろ）に浮（う）かべてみたら、思（おも）ったほど悪（わる）くなくて、体（からだ）がよく温（あたた）まりました。これから少（すこ）しずつ昼（ひる）が長（なが）くなるので、うれしいです。",
+    "questions": [
+      [
+        "冬至（とうじ）はどんな日（ひ）ですか。",
+        "一年（いちねん）でいちばん昼（ひる）が短（みじか）い日（ひ）です。"
+      ],
+      [
+        "イギリスの冬（ふゆ）は札幌（さっぽろ）と比（くら）べてどうですか。",
+        "札幌（さっぽろ）ほど寒（さむ）くありません。"
+      ],
+      [
+        "レモンのお風呂（ふろ）はどうでしたか。",
+        "思（おも）ったほど悪（わる）くなくて、体（からだ）がよく温（あたた）まりました。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：今日（きょう）は昨日（きのう）＿＿ 寒（さむ）くない。",
+        "ほど"
+      ],
+      [
+        "填充：試験（しけん）は思（おも）った ＿＿ 難（むずか）しくなかった。",
+        "ほど"
+      ],
+      [
+        "啱定錯：わたしの部屋（へや）は姉（あね）の部屋（へや）ほど広（ひろ）い。",
+        "錯。「ほど」比較後面要用否定：わたしの部屋（へや）は姉（あね）の部屋（へや）ほど広（ひろ）くない。"
+      ],
+      [
+        "改句子（用ほど〜ない）：わたしは兄（あに）より背（せ）が低（ひく）い。",
+        "わたしは兄（あに）ほど背（せ）が高（たか）くない。"
+      ],
+      [
+        "翻譯：日文冇我諗得咁難。",
+        "日本語（にほんご）は思（おも）ったほど難（むずか）しくない。"
+      ]
+    ],
+    "challenge": "用「〜ほど〜ない」寫一句：比較你住過嘅兩個城市嘅天氣。",
+    "en": {
+      "title": "The Winter Solstice and a Yuzu Bath",
+      "intro": "同一個故事嘅英式英文版：冬至同柚子浴，順便學 not as … as …（冇…咁…）。",
+      "passage": "Today, the twenty-first of December, is the winter solstice, the day with the shortest daylight of the year. British winters aren't as cold as Sapporo's, but there aren't as many sunny days as in Japan, so it feels a bit gloomy. In Japan, people have a custom of eating pumpkin and taking a yuzu bath on the winter solstice. I looked for yuzu at the supermarket, but it wasn't as easy to find as in Japan. Instead, I tried floating some lemons in the bath, and it wasn't as bad as I'd thought, and I warmed up nicely. From now on the days will gradually get longer, which makes me happy.",
+      "vocab": [
+        [
+          "winter solstice",
+          "冬至"
+        ],
+        [
+          "daylight",
+          "日光、日頭"
+        ],
+        [
+          "not as … as …",
+          "冇…咁…"
+        ],
+        [
+          "gloomy",
+          "陰沉"
+        ],
+        [
+          "custom",
+          "習俗"
+        ],
+        [
+          "pumpkin",
+          "南瓜"
+        ],
+        [
+          "float",
+          "浮"
+        ],
+        [
+          "warm up",
+          "暖返"
+        ]
+      ],
+      "phrase": {
+        "point": "not as … as …（冇…咁…）",
+        "explain": [
+          "日文「AはBほど〜ない」= A冇B咁…，英文用 not as … as …：London isn't as cold as Sapporo.",
+          "「冇諗像中咁…」：not as … as I thought / not as … as I expected。",
+          "英國人講天氣陰沉會講 It's a bit grey / gloomy today.；冬至英文叫 the winter solstice 或者 the shortest day。"
+        ],
+        "examples": [
+          [
+            "This summer wasn't as hot as last year.",
+            "今年夏天冇舊年咁熱。"
+          ],
+          [
+            "The film isn't as good as everyone says.",
+            "呢套戲冇大家講得咁好睇。（英式 film）"
+          ],
+          [
+            "I'm not as tall as my older brother.",
+            "我冇哥哥咁高。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What is the winter solstice?",
+          "The day with the shortest daylight of the year."
+        ],
+        [
+          "How do British winters compare with Sapporo's?",
+          "They aren't as cold."
+        ],
+        [
+          "How was the lemon bath?",
+          "It wasn't as bad as the writer had thought, and they warmed up nicely."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-18",
     "weekday": "五",
     "title": "パブは飲むだけの場所ではない",
