@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-22",
+    "weekday": "二",
+    "title": "スマホひとつで日本旅行",
+    "intro": "而家去日本旅行，一部手機就搞掂晒！學 N3 #138「〜ひとつで」（只要一樣…就…／全靠…）。",
+    "vocab": [
+      [
+        "交通系ICカード",
+        "こうつうけいあいしーかーど",
+        "交通卡（好似八達通）"
+      ],
+      [
+        "ほとんど",
+        "ほとんど",
+        "差唔多全部"
+      ],
+      [
+        "財布",
+        "さいふ",
+        "銀包"
+      ],
+      [
+        "払う",
+        "はらう",
+        "俾錢"
+      ],
+      [
+        "アプリ",
+        "あぷり",
+        "app"
+      ],
+      [
+        "安心",
+        "あんしん",
+        "安心"
+      ],
+      [
+        "結局",
+        "けっきょく",
+        "到頭來"
+      ],
+      [
+        "景色",
+        "けしき",
+        "風景"
+      ]
+    ],
+    "grammar": {
+      "point": "〜ひとつで（只要一樣…就…／全靠…）",
+      "explain": [
+        "意思係「只要…一樣嘢就（可以）…」：強調只需要好少嘅嘢，就做到好多。",
+        "名詞＋ひとつで：ボタンひとつで、スマホひとつで",
+        "另一個用法：「〜ひとつで（決まる）」＝「全靠…」：気持ちひとつで、考え方ひとつで、あなたの返事ひとつで",
+        "後面常接「〜できる」「〜が変わる」「〜決まる」。",
+        "同類講法：カード一枚で、電話一本で（量詞會變）。"
+      ],
+      "examples": [
+        [
+          "このアプリひとつで、ホテルも飛行機（ひこうき）も予約（よやく）できる。",
+          "一個 app 就可以訂晒酒店同機票。"
+        ],
+        [
+          "人生（じんせい）は考（かんが）え方（かた）ひとつで変（か）わる。",
+          "人生全靠點樣諗。"
+        ],
+        [
+          "母（はは）は電話一本（でんわいっぽん）で、すぐに来（き）てくれた。",
+          "媽媽一個電話就即刻嚟咗。"
+        ]
+      ]
+    },
+    "n3": 138,
+    "verb": {
+      "dict": "呼ぶ",
+      "read": "よぶ",
+      "mean": "叫、召喚",
+      "type": "五段動詞（ぶ → んだ／んで）",
+      "forms": {
+        "masu": "呼（よ）びます",
+        "nai": "呼（よ）ばない",
+        "masen": "呼（よ）びません",
+        "ta": "呼（よ）んだ",
+        "mashita": "呼（よ）びました",
+        "nakatta": "呼（よ）ばなかった",
+        "masendeshita": "呼（よ）びませんでした",
+        "te": "呼（よ）んで",
+        "teiru": "呼（よ）んでいる"
+      },
+      "note": "可能形：呼べる（今日課文：タクシーを呼べる）。ぶ、む、ぬ結尾嘅た／て形都係「んだ／んで」。"
+    },
+    "passage": "最近（さいきん）の日本（にほん）旅行（りょこう）は、スマホひとつでほとんど何（なん）でもできます。交通系（こうつうけい）ICカードをスマホに入（い）れておけば、スマホひとつで電車（でんしゃ）にもバスにも乗（の）れます。コンビニの買（か）い物（もの）も、スマホひとつで払（はら）えるので、財布（さいふ）をあまり使（つか）いません。夜遅（よるおそ）くなっても、アプリでタクシーを呼（よ）べるので安心（あんしん）です。でも、旅行（りょこう）が楽（たの）しくなるかどうかは、結局（けっきょく）自分（じぶん）の気持（きも）ちひとつだと思（おも）います。スマホばかり見（み）ないで、町（まち）の景色（けしき）もゆっくり楽（たの）しみたいです。",
+    "questions": [
+      [
+        "最近（さいきん）の日本（にほん）旅行（りょこう）は、スマホひとつで何（なに）ができますか。",
+        "ほとんど何（なん）でもできます。"
+      ],
+      [
+        "どうして財布（さいふ）をあまり使（つか）いませんか。",
+        "コンビニの買（か）い物（もの）もスマホひとつで払（はら）えるからです。"
+      ],
+      [
+        "旅行（りょこう）が楽（たの）しくなるかどうかは、何（なに）で決（き）まりますか。",
+        "自分（じぶん）の気持（きも）ちひとつで決（き）まります。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：このリモコン ＿＿＿＿、エアコンもテレビも動（うご）かせる。",
+        "ひとつで"
+      ],
+      [
+        "意思題：「結果（けっか）はあなたの努力（どりょく）ひとつだ」係咩意思？",
+        "結果全靠你嘅努力。"
+      ],
+      [
+        "揀啱嘅（撳一個掣就…）：ボタン（a. ひとつで　b. のみならず）、お湯（ゆ）が出（で）ます。",
+        "a. ひとつで"
+      ],
+      [
+        "填充（量詞）：電話（でんわ）＿＿＿ で、ピザが届（とど）いた。（一個電話）",
+        "一本（いっぽん）"
+      ],
+      [
+        "翻譯：一部手機就可以搭車同買嘢。",
+        "スマホひとつで、電車（でんしゃ）にも乗（の）れるし、買（か）い物（もの）もできる。"
+      ]
+    ],
+    "challenge": "用「〜ひとつで」寫一句：講一樣好方便、「一樣嘢就搞掂」嘅工具。",
+    "en": {
+      "title": "Travelling Japan with Just a Phone",
+      "intro": "同一個故事嘅英式英文版：一部手機遊日本，順便學 with just … / it all comes down to …（只要一樣…就…／全靠…）。",
+      "passage": "These days, you can do almost anything on a trip to Japan with just your phone. If you put a transport IC card on your phone, you can get on trains and buses with just your phone. You can pay for things at convenience stores with your phone too, so I hardly use my wallet. Even if it gets late at night, you can call a taxi with an app, so you don't need to worry. But in the end, I think whether a trip is enjoyable all comes down to your attitude. I want to look up from my phone and take my time enjoying the town around me.",
+      "vocab": [
+        [
+          "with just …",
+          "只要…（一樣嘢）"
+        ],
+        [
+          "transport card",
+          "交通卡"
+        ],
+        [
+          "hardly",
+          "幾乎唔"
+        ],
+        [
+          "wallet",
+          "銀包"
+        ],
+        [
+          "call a taxi",
+          "叫的士"
+        ],
+        [
+          "it all comes down to …",
+          "全靠…"
+        ],
+        [
+          "attitude",
+          "心態"
+        ],
+        [
+          "look up from …",
+          "由…抬起頭"
+        ]
+      ],
+      "phrase": {
+        "point": "with just … / it all comes down to …（只要一樣…就…／全靠…）",
+        "explain": [
+          "日文「〜ひとつで」①只要一樣嘢：英文用 with just … ／ at the touch of a button。",
+          "②全靠…：英文用 It all comes down to … ／ It all depends on …",
+          "英國人講交通卡會講 Oyster card（倫敦）或者 contactless（拍卡）：Just tap your phone.（拍手機就得）"
+        ],
+        "examples": [
+          [
+            "You can book hotels and flights with just this one app.",
+            "一個 app 就可以訂晒酒店同機票。"
+          ],
+          [
+            "In the end, life all comes down to how you look at it.",
+            "人生全靠點樣諗。"
+          ],
+          [
+            "With just one phone call, my mum came round straight away.",
+            "媽媽一個電話就即刻嚟咗。（英式 came round）"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What can you do with just your phone on a trip to Japan?",
+          "Almost anything."
+        ],
+        [
+          "Why does the writer hardly use their wallet?",
+          "Because they can pay at convenience stores with their phone."
+        ],
+        [
+          "What does the writer think an enjoyable trip comes down to?",
+          "Your attitude."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-21",
     "weekday": "一",
     "title": "冬至とゆず湯",
