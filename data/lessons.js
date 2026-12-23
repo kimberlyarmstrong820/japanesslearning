@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-23",
+    "weekday": "三",
+    "title": "寝たふりをするクリスマスイブ",
+    "intro": "聖誕前夕，細路扮瞓等聖誕老人，大人就扮唔知…學 N3 #139「〜ふりをする」（扮…）。",
+    "vocab": [
+      [
+        "クリスマスイブ",
+        "くりすますいぶ",
+        "平安夜"
+      ],
+      [
+        "娘",
+        "むすめ",
+        "女兒"
+      ],
+      [
+        "サンタクロース",
+        "さんたくろーす",
+        "聖誕老人"
+      ],
+      [
+        "夜中",
+        "よなか",
+        "半夜"
+      ],
+      [
+        "気づく",
+        "きづく",
+        "發覺"
+      ],
+      [
+        "こっそり",
+        "こっそり",
+        "靜靜雞"
+      ],
+      [
+        "編む",
+        "あむ",
+        "織（冷衫）"
+      ],
+      [
+        "セーター",
+        "せーたー",
+        "冷衫"
+      ]
+    ],
+    "grammar": {
+      "point": "〜ふりをする（扮…）",
+      "explain": [
+        "意思係「扮…／詐諦…」：實際唔係咁，但係做出嗰個樣。",
+        "動詞普通形（辭書形・た形・ない形）＋ふりをする：寝たふりをする、知らないふりをする、聞こえないふりをする",
+        "い形容詞＋ふり／な形容詞＋なふり／名詞＋のふり：忙しいふり、元気なふり、学生のふり",
+        "「寝たふり」用た形：扮瞓咗（狀態）；「知らないふり」：扮唔知。",
+        "口語成日講「〜ふりする」（省略を）。"
+      ],
+      "examples": [
+        [
+          "先生（せんせい）に呼（よ）ばれたが、聞（き）こえないふりをした。",
+          "老師叫我，我扮聽唔到。"
+        ],
+        [
+          "彼（かれ）は忙（いそが）しいふりをして、手伝（てつだ）わなかった。",
+          "佢扮忙，冇幫手。"
+        ],
+        [
+          "猫（ねこ）は寝（ね）たふりをしながら、こちらを見（み）ている。",
+          "隻貓扮瞓，其實望住我哋。"
+        ]
+      ]
+    },
+    "n3": 139,
+    "verb": {
+      "dict": "知る",
+      "read": "しる",
+      "mean": "知道、認識",
+      "type": "五段動詞（例外：似一段，但係五段）",
+      "forms": {
+        "masu": "知（し）ります",
+        "nai": "知（し）らない",
+        "masen": "知（し）りません",
+        "ta": "知（し）った",
+        "mashita": "知（し）りました",
+        "nakatta": "知（し）らなかった",
+        "masendeshita": "知（し）りませんでした",
+        "te": "知（し）って",
+        "teiru": "知（し）っている"
+      },
+      "note": "「知っている」＝知道（狀態）；但否定唔講「知っていない」，要講「知らない」：A「知ってる？」B「知らない」。"
+    },
+    "passage": "明日（あした）はクリスマスイブです。姉（あね）の娘（むすめ）のエミリーは六歳（ろくさい）で、まだサンタクロースを信（しん）じています。去年（きょねん）、エミリーは夜中（よなか）にサンタを見（み）るために、寝（ね）たふりをしていました。姉（あね）はそれに気（き）づいていましたが、知（し）らないふりをして、こっそりプレゼントを置（お）いたそうです。わたしも毎年（まいとし）、祖母（そぼ）が編（あ）んでくれたセーターをもらうと、とても喜（よろこ）んでいるふりをします。でも本当（ほんとう）は、毎年（まいとし）少（すこ）しずつその暖（あたた）かいセーターが好（す）きになっています。",
+    "questions": [
+      [
+        "エミリーはまだ何（なに）を信（しん）じていますか。",
+        "サンタクロースを信（しん）じています。"
+      ],
+      [
+        "去年（きょねん）、エミリーはどうして寝（ね）たふりをしていましたか。",
+        "夜中（よなか）にサンタを見（み）るためです。"
+      ],
+      [
+        "「わたし」は祖母（そぼ）のセーターをもらうと、どうしますか。",
+        "とても喜（よろこ）んでいるふりをします。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：電話（でんわ）に出（で）たくないので、＿＿＿ ふりをした。（寝る → た形）",
+        "寝（ね）た"
+      ],
+      [
+        "填充：答（こた）えがわからないのに、＿＿＿ ふりをした。（わかる）",
+        "わかる"
+      ],
+      [
+        "填充（名詞）：彼（かれ）は医者（いしゃ）＿＿ ふりをしていた。",
+        "の"
+      ],
+      [
+        "填充（な形容詞）：疲（つか）れていたが、元気（げんき）＿＿ ふりをした。",
+        "な"
+      ],
+      [
+        "翻譯：佢扮唔識我。",
+        "彼（かれ）はわたしを知（し）らないふりをした。"
+      ]
+    ],
+    "challenge": "用「〜ふりをする」寫一句：你有冇試過扮…？",
+    "en": {
+      "title": "Pretending on Christmas Eve",
+      "intro": "同一個故事嘅英式英文版：平安夜細路扮瞓、大人扮唔知，順便學 pretend to … / pretend (that) …（扮…）。",
+      "passage": "Tomorrow is Christmas Eve. My sister's daughter Emily is six, and she still believes in Father Christmas. Last year, Emily pretended to be asleep so that she could see Father Christmas in the middle of the night. My sister noticed, but apparently she pretended not to know and quietly left the presents. Every year, when I get a jumper my gran has knitted for me, I pretend to be really pleased too. But to be honest, I'm actually growing fonder of those warm jumpers every year.",
+      "vocab": [
+        [
+          "Christmas Eve",
+          "平安夜"
+        ],
+        [
+          "Father Christmas",
+          "聖誕老人（英式）"
+        ],
+        [
+          "pretend to …",
+          "扮…"
+        ],
+        [
+          "be asleep",
+          "瞓着"
+        ],
+        [
+          "notice",
+          "發覺"
+        ],
+        [
+          "jumper",
+          "冷衫（英式）"
+        ],
+        [
+          "knit",
+          "織"
+        ],
+        [
+          "grow fond of …",
+          "越嚟越鍾意…"
+        ]
+      ],
+      "phrase": {
+        "point": "pretend to … / pretend (that) …（扮…）",
+        "explain": [
+          "日文「〜ふりをする」= 扮…，英文用 pretend to + 動詞：pretend to be asleep（扮瞓）、pretend not to know（扮唔知）。",
+          "都可以接句子：She pretended (that) she hadn't seen it.",
+          "英式用字：Father Christmas（美式 Santa）、jumper（美式 sweater）；聖誕收到阿嫲織嘅冷衫係英國經典笑話。"
+        ],
+        "examples": [
+          [
+            "My teacher called me, but I pretended not to hear.",
+            "老師叫我，我扮聽唔到。"
+          ],
+          [
+            "He pretended to be busy so he didn't have to help.",
+            "佢扮忙，費事幫手。"
+          ],
+          [
+            "The cat is pretending to be asleep, but it's watching us.",
+            "隻貓扮瞓，其實望住我哋。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What does Emily still believe in?",
+          "Father Christmas."
+        ],
+        [
+          "Why did Emily pretend to be asleep last year?",
+          "So that she could see Father Christmas in the middle of the night."
+        ],
+        [
+          "What does the writer do when they get a jumper from their gran?",
+          "They pretend to be really pleased."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-22",
     "weekday": "二",
     "title": "スマホひとつで日本旅行",
