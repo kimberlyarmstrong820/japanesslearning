@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-24",
+    "weekday": "四",
+    "title": "クリスマスイブにするべきこと",
+    "intro": "平安夜，聽日嘅聖誕大餐有好多嘢今日就要準備！學 N3 #140「〜べきだ」（應該…）。",
+    "vocab": [
+      [
+        "準備",
+        "じゅんび",
+        "準備"
+      ],
+      [
+        "冷凍",
+        "れいとう",
+        "急凍"
+      ],
+      [
+        "冷蔵庫",
+        "れいぞうこ",
+        "雪櫃"
+      ],
+      [
+        "解凍",
+        "かいとう",
+        "解凍"
+      ],
+      [
+        "今夜",
+        "こんや",
+        "今晚"
+      ],
+      [
+        "クリスマスクラッカー",
+        "くりすますくらっかー",
+        "聖誕拉炮（英國）"
+      ],
+      [
+        "文句",
+        "もんく",
+        "怨言"
+      ],
+      [
+        "迎える",
+        "むかえる",
+        "迎接、過（節日）"
+      ]
+    ],
+    "grammar": {
+      "point": "〜べきだ（應該…）",
+      "explain": [
+        "意思係「應該…」：講道理上、常識上應該做嘅事，語氣比「〜たほうがいい」強。",
+        "動詞辭書形＋べきだ：守るべきだ、解凍するべきだ",
+        "「する」可以講「するべき」或者「すべき」（書面多數用すべき）。",
+        "否定：〜べきではない（唔應該…，下一課 #141）；過去：〜べきだった（當時應該…，有後悔語氣）。",
+        "修飾名詞：〜べき＋名詞：するべきこと（應該做嘅事）。"
+      ],
+      "examples": [
+        [
+          "約束（やくそく）の時間（じかん）は守（まも）るべきだ。",
+          "應該守時。"
+        ],
+        [
+          "もっと早（はや）く病院（びょういん）に行（い）くべきだった。",
+          "當時應該早啲去睇醫生。"
+        ],
+        [
+          "日本（にほん）へ行（い）く前（まえ）に、知（し）っておくべきマナーを調（しら）べた。",
+          "去日本之前，查咗應該知嘅禮儀。"
+        ]
+      ]
+    },
+    "n3": 140,
+    "verb": {
+      "dict": "忘れる",
+      "read": "わすれる",
+      "mean": "唔記得、忘記",
+      "type": "一段動詞（〜eる）",
+      "forms": {
+        "masu": "忘（わす）れます",
+        "nai": "忘（わす）れない",
+        "masen": "忘（わす）れません",
+        "ta": "忘（わす）れた",
+        "mashita": "忘（わす）れました",
+        "nakatta": "忘（わす）れなかった",
+        "masendeshita": "忘（わす）れませんでした",
+        "te": "忘（わす）れて",
+        "teiru": "忘（わす）れている"
+      },
+      "note": "「忘れ物」＝漏低咗／唔記得帶嘅嘢；「〜を忘れる」：傘を忘れた（唔記得帶遮）。"
+    },
+    "passage": "今日（きょう）はクリスマスイブです。イギリスでは、明日（あした）のクリスマスディナーのために、今日（きょう）のうちに準備（じゅんび）するべきことがたくさんあります。まず、冷凍（れいとう）の七面鳥（しちめんちょう）は、前（まえ）の日（ひ）から冷蔵庫（れいぞうこ）で解凍（かいとう）するべきです。野菜（やさい）も、今夜（こんや）のうちに切（き）っておくべきだと母（はは）は言（い）います。それから、クリスマスクラッカーを買（か）うのを忘（わす）れるべきではありません。去年（きょねん）はそれを忘（わす）れて、家族（かぞく）にずいぶん文句（もんく）を言（い）われました。今年（ことし）こそ、ちゃんと準備（じゅんび）して、楽（たの）しいクリスマスを迎（むか）えたいです。",
+    "questions": [
+      [
+        "冷凍（れいとう）の七面鳥（しちめんちょう）はどうするべきですか。",
+        "前（まえ）の日（ひ）から冷蔵庫（れいぞうこ）で解凍（かいとう）するべきです。"
+      ],
+      [
+        "母（はは）は、今夜（こんや）のうちに何（なに）をするべきだと言（い）いますか。",
+        "野菜（やさい）を切（き）っておくべきだと言（い）います。"
+      ],
+      [
+        "去年（きょねん）はどうして家族（かぞく）に文句（もんく）を言（い）われましたか。",
+        "クリスマスクラッカーを買（か）うのを忘（わす）れたからです。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：人（ひと）の話（はなし）はちゃんと ＿＿＿ べきだ。（聞く）",
+        "聞（き）く"
+      ],
+      [
+        "填充（書面）：毎日（まいにち）運動（うんどう）＿＿ べきだ。（する → 書面形）",
+        "す"
+      ],
+      [
+        "填充（過去，後悔）：傘（かさ）を持（も）ってくる ＿＿＿＿。",
+        "べきだった"
+      ],
+      [
+        "揀啱嘅（語氣較強）：a. 薬（くすり）を飲（の）んだほうがいい。　b. 薬（くすり）を飲（の）むべきだ。",
+        "b。「べきだ」語氣更強，有「道理上一定要」嘅感覺。"
+      ],
+      [
+        "翻譯：我哋應該保護環境。",
+        "わたしたちは環境（かんきょう）を守（まも）るべきだ。"
+      ]
+    ],
+    "challenge": "用「〜べきだ」寫一句：你覺得學外語嘅人應該做咩？",
+    "en": {
+      "title": "What You Should Do on Christmas Eve",
+      "intro": "同一個故事嘅英式英文版：平安夜準備聖誕大餐，順便學 should / ought to / should have …（應該…）。",
+      "passage": "Today is Christmas Eve. In Britain, there are lots of things you should get ready today for tomorrow's Christmas dinner. First of all, you should defrost a frozen turkey in the fridge from the day before. My mum says you ought to chop the vegetables tonight as well. And you really shouldn't forget to buy Christmas crackers. Last year I forgot them, and my family moaned at me no end. This year I want to get everything ready properly and have a lovely Christmas.",
+      "vocab": [
+        [
+          "get ready",
+          "準備"
+        ],
+        [
+          "defrost",
+          "解凍"
+        ],
+        [
+          "frozen",
+          "急凍"
+        ],
+        [
+          "fridge",
+          "雪櫃"
+        ],
+        [
+          "ought to",
+          "應該"
+        ],
+        [
+          "chop",
+          "切"
+        ],
+        [
+          "Christmas cracker",
+          "聖誕拉炮（英國）"
+        ],
+        [
+          "moan",
+          "怨（英式口語）"
+        ]
+      ],
+      "phrase": {
+        "point": "should / ought to / should have …（應該…）",
+        "explain": [
+          "日文「〜べきだ」= 應該…，英文用 should / ought to；ought to 語氣比 should 正式少少。",
+          "過去後悔「〜べきだった」：should have + 過去分詞：I should have left earlier.",
+          "英國聖誕必備 Christmas cracker（兩個人拉開，入面有紙皇冠同笑話）；英國人怨嘢會講 moan。"
+        ],
+        "examples": [
+          [
+            "You should always be on time.",
+            "應該守時。"
+          ],
+          [
+            "I should have gone to the doctor's sooner.",
+            "當時應該早啲去睇醫生。（英式 the doctor's）"
+          ],
+          [
+            "Before going to Japan, I looked up the manners you ought to know.",
+            "去日本之前，查咗應該知嘅禮儀。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What should you do with a frozen turkey?",
+          "Defrost it in the fridge from the day before."
+        ],
+        [
+          "What does the writer's mum say you ought to do tonight?",
+          "Chop the vegetables."
+        ],
+        [
+          "Why did the writer's family moan at them last year?",
+          "Because they forgot to buy Christmas crackers."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-23",
     "weekday": "三",
     "title": "寝たふりをするクリスマスイブ",
