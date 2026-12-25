@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-25",
+    "weekday": "五",
+    "title": "クリスマスの日にするべきではないこと",
+    "intro": "聖誕快樂！一家人聚埋，阿嫲阿爺有好多「唔應該」…學 N3 #141「〜べきではない」（唔應該…）。",
+    "vocab": [
+      [
+        "祖父母",
+        "そふぼ",
+        "爺爺嫲嫲（或公公婆婆）"
+      ],
+      [
+        "集まる",
+        "あつまる",
+        "聚集"
+      ],
+      [
+        "ごちそう",
+        "ごちそう",
+        "豐富嘅一餐"
+      ],
+      [
+        "デザート",
+        "でざーと",
+        "甜品"
+      ],
+      [
+        "国王",
+        "こくおう",
+        "國王"
+      ],
+      [
+        "間",
+        "あいだ",
+        "（嗰段）期間"
+      ],
+      [
+        "ボードゲーム",
+        "ぼーどげーむ",
+        "桌遊"
+      ],
+      [
+        "負ける",
+        "まける",
+        "輸"
+      ]
+    ],
+    "grammar": {
+      "point": "〜べきではない（唔應該…）",
+      "explain": [
+        "意思係「唔應該…」：道理上、常識上唔應該做嘅事，語氣比「〜ないほうがいい」強。",
+        "動詞辭書形＋べきではない：言うべきではない、開けるべきではない",
+        "注意：唔可以講「〜ないべきだ」；否定一定係「〜べきではない」。",
+        "「する」：するべきではない／すべきではない。過去：〜べきではなかった（當時唔應該…，後悔）。",
+        "同「〜てはいけない」比：てはいけない係規則上禁止；べきではない係道理、意見上唔應該。"
+      ],
+      "examples": [
+        [
+          "人（ひと）の悪口（わるぐち）を言（い）うべきではない。",
+          "唔應該講人壞話。"
+        ],
+        [
+          "あんなに高（たか）い物（もの）を買（か）うべきではなかった。",
+          "當時唔應該買咁貴嘅嘢。"
+        ],
+        [
+          "子（こ）どもの前（まえ）でけんかするべきではない。",
+          "唔應該喺細路面前嗌交。"
+        ]
+      ]
+    },
+    "n3": 141,
+    "verb": {
+      "dict": "怒る",
+      "read": "おこる",
+      "mean": "嬲、發脾氣；鬧（人）",
+      "type": "五段動詞（る → った／って）",
+      "forms": {
+        "masu": "怒（おこ）ります",
+        "nai": "怒（おこ）らない",
+        "masen": "怒（おこ）りません",
+        "ta": "怒（おこ）った",
+        "mashita": "怒（おこ）りました",
+        "nakatta": "怒（おこ）らなかった",
+        "masendeshita": "怒（おこ）りませんでした",
+        "te": "怒（おこ）って",
+        "teiru": "怒（おこ）っている"
+      },
+      "note": "〜oる 結尾一定係五段。「怒っている」＝而家嬲緊；「先生に怒られた」＝被老師鬧。"
+    },
+    "passage": "メリークリスマス！今日（きょう）は家族（かぞく）みんなで、祖父母（そふぼ）の家（いえ）に集（あつ）まりました。祖母（そぼ）によると、みんなが起（お）きる前（まえ）にプレゼントを開（あ）けるべきではないそうです。お昼（ひる）のごちそうはとても多（おお）いですが、デザートの前（まえ）に食（た）べすぎるべきではありません。午後（ごご）三時（さんじ）には国王（こくおう）のクリスマスメッセージがあるので、その間（あいだ）は大（おお）きな声（こえ）で話（はな）すべきではないと祖父（そふ）は言（い）います。夜（よる）はボードゲームをしましたが、負（ま）けても怒（おこ）るべきではないと、毎年（まいとし）兄（あに）に言（い）っています。それでも、やっぱり兄（あに）は負（ま）けると少（すこ）し怒（おこ）ります。",
+    "questions": [
+      [
+        "みんなが起（お）きる前（まえ）に、何（なに）をするべきではありませんか。",
+        "プレゼントを開（あ）けるべきではありません。"
+      ],
+      [
+        "午後（ごご）三時（さんじ）に何（なに）がありますか。",
+        "国王（こくおう）のクリスマスメッセージがあります。"
+      ],
+      [
+        "ボードゲームで負（ま）けた時（とき）、兄（あに）はどうなりますか。",
+        "少（すこ）し怒（おこ）ります。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：夜（よる）遅（おそ）くに大（おお）きな音（おと）で音楽（おんがく）を ＿＿＿ べきではない。（聞く）",
+        "聞（き）く"
+      ],
+      [
+        "啱定錯：約束（やくそく）を破（やぶ）らないべきだ。",
+        "錯。要講「約束（やくそく）を破（やぶ）るべきではない」。"
+      ],
+      [
+        "填充（後悔）：あんなことを ＿＿＿ べきではなかった。（言う）",
+        "言（い）う"
+      ],
+      [
+        "揀啱嘅（係規則）：ここでたばこを（a. 吸（す）ってはいけない　b. 吸（す）うべきではない）。",
+        "a。規則上禁止用「てはいけない」。"
+      ],
+      [
+        "翻譯：我哋唔應該浪費食物。",
+        "食（た）べ物（もの）を無駄（むだ）にするべきではない。"
+      ]
+    ],
+    "challenge": "用「〜べきではない」寫一句：你覺得過節嘅時候唔應該做咩？",
+    "en": {
+      "title": "Things You Shouldn't Do on Christmas Day",
+      "intro": "同一個故事嘅英式英文版：英國聖誕節一家人聚埋，順便學 shouldn't / shouldn't have …（唔應該…）。",
+      "passage": "Merry Christmas! Today the whole family got together at my grandparents' house. According to my gran, you shouldn't open your presents before everyone is up. There's loads of food at Christmas lunch, but you shouldn't eat too much before pudding. At three o'clock there's the King's Christmas message, and my grandad says we shouldn't talk loudly while it's on. In the evening we played board games, and every year I tell my brother he shouldn't get cross if he loses. Even so, my brother still gets a bit cross when he loses.",
+      "vocab": [
+        [
+          "grandparents",
+          "爺爺嫲嫲（或公公婆婆）"
+        ],
+        [
+          "be up",
+          "起咗身"
+        ],
+        [
+          "Christmas lunch",
+          "聖誕午餐（英國多數食晏晝）"
+        ],
+        [
+          "pudding",
+          "甜品（英式）"
+        ],
+        [
+          "the King's Christmas message",
+          "國王聖誕致辭"
+        ],
+        [
+          "board games",
+          "桌遊"
+        ],
+        [
+          "get cross",
+          "嬲（英式口語）"
+        ],
+        [
+          "lose",
+          "輸"
+        ]
+      ],
+      "phrase": {
+        "point": "shouldn't / ought not to / shouldn't have …（唔應該…）",
+        "explain": [
+          "日文「〜べきではない」= 唔應該…，英文用 shouldn't / ought not to。",
+          "過去後悔「〜べきではなかった」：shouldn't have + 過去分詞：I shouldn't have said that.",
+          "英國聖誕傳統：下晝三點睇國王致辭；英式講 pudding（甜品）、get cross（嬲）。"
+        ],
+        "examples": [
+          [
+            "You shouldn't say nasty things about people.",
+            "唔應該講人壞話。"
+          ],
+          [
+            "I shouldn't have bought something so expensive.",
+            "當時唔應該買咁貴嘅嘢。"
+          ],
+          [
+            "You shouldn't argue in front of the children.",
+            "唔應該喺細路面前嗌交。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What shouldn't you do before everyone is up?",
+          "Open your presents."
+        ],
+        [
+          "What is on at three o'clock?",
+          "The King's Christmas message."
+        ],
+        [
+          "What happens when the writer's brother loses?",
+          "He still gets a bit cross."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-24",
     "weekday": "四",
     "title": "クリスマスイブにするべきこと",
