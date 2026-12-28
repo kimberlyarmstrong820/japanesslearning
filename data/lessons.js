@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-28",
+    "weekday": "一",
+    "title": "年末の大掃除",
+    "intro": "年尾大掃除！日本人年尾會清潔屋企迎接新年。學 N3 #142「〜までもない」（唔使…）。",
+    "vocab": [
+      [
+        "年末",
+        "ねんまつ",
+        "年尾"
+      ],
+      [
+        "大掃除",
+        "おおそうじ",
+        "大掃除"
+      ],
+      [
+        "窓",
+        "まど",
+        "窗"
+      ],
+      [
+        "片付ける",
+        "かたづける",
+        "執拾"
+      ],
+      [
+        "汚れる",
+        "よごれる",
+        "污糟"
+      ],
+      [
+        "業者",
+        "ぎょうしゃ",
+        "專業公司（例如清潔公司）"
+      ],
+      [
+        "十分",
+        "じゅうぶん",
+        "足夠"
+      ],
+      [
+        "洗剤",
+        "せんざい",
+        "清潔劑"
+      ]
+    ],
+    "grammar": {
+      "point": "〜までもない（唔使…）",
+      "explain": [
+        "意思係「唔使…（都知／都得）」：程度未去到要做嗰件事，冇必要。",
+        "動詞辭書形＋までもない：言うまでもない、呼ぶまでもない、確かめるまでもない",
+        "「言うまでもない」好常用＝「唔使講都知」：健康が大切なのは言うまでもない。",
+        "副詞形：〜までもなく：言うまでもなく、新しく買うまでもなく",
+        "同「〜なくてもいい」比：までもない 強調「件事太簡單／太明顯，唔值得咁做」。"
+      ],
+      "examples": [
+        [
+          "こんな簡単（かんたん）な問題（もんだい）は、先生（せんせい）に聞（き）くまでもない。",
+          "咁簡單嘅問題，唔使問老師。"
+        ],
+        [
+          "言（い）うまでもなく、安全（あんぜん）がいちばん大切（たいせつ）だ。",
+          "唔使講都知，安全最重要。"
+        ],
+        [
+          "近（ちか）いから、タクシーに乗（の）るまでもないよ。",
+          "好近啫，唔使搭的士。"
+        ]
+      ]
+    },
+    "n3": 142,
+    "verb": {
+      "dict": "拭く",
+      "read": "ふく",
+      "mean": "抹",
+      "type": "五段動詞（く → いた／いて）",
+      "forms": {
+        "masu": "拭（ふ）きます",
+        "nai": "拭（ふ）かない",
+        "masen": "拭（ふ）きません",
+        "ta": "拭（ふ）いた",
+        "mashita": "拭（ふ）きました",
+        "nakatta": "拭（ふ）かなかった",
+        "masendeshita": "拭（ふ）きませんでした",
+        "te": "拭（ふ）いて",
+        "teiru": "拭（ふ）いている"
+      },
+      "note": "同音嘅「吹く」（吹）都係五段く動詞，變法一樣：吹いた、吹いて。"
+    },
+    "passage": "日本（にほん）では、年末（ねんまつ）に家（いえ）をきれいにする「大掃除（おおそうじ）」の習慣（しゅうかん）があります。新（あたら）しい年（とし）を気持（きも）ちよく迎（むか）えるためなのは、言（い）うまでもありません。わたしも今日（きょう）、イギリスのフラットで大掃除（おおそうじ）をしました。窓（まど）を拭（ふ）いたり、冷蔵庫（れいぞうこ）の中（なか）を片付（かたづ）けたりしました。オーブンがとても汚（よご）れていたので、業者（ぎょうしゃ）を呼（よ）ぼうかと思（おも）いましたが、自分（じぶん）で洗（あら）ったら十分（じゅうぶん）きれいになったので、呼（よ）ぶまでもありませんでした。洗剤（せんざい）も新（あたら）しく買（か）うまでもなく、家（いえ）にあるもので十分（じゅうぶん）でした。部屋（へや）がきれいになって、気持（きも）ちもすっきりしました。",
+    "questions": [
+      [
+        "日本（にほん）の「大掃除（おおそうじ）」はいつしますか。",
+        "年末（ねんまつ）にします。"
+      ],
+      [
+        "どうして業者（ぎょうしゃ）を呼（よ）ぶまでもありませんでしたか。",
+        "自分（じぶん）で洗（あら）ったら、十分（じゅうぶん）きれいになったからです。"
+      ],
+      [
+        "洗剤（せんざい）は新（あたら）しく買（か）いましたか。",
+        "いいえ、買（か）うまでもなく、家（いえ）にあるもので十分（じゅうぶん）でした。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：そんなこと、＿＿＿ までもない。（言う）",
+        "言（い）う"
+      ],
+      [
+        "填充：駅（えき）はすぐそこだから、地図（ちず）を ＿＿＿ までもない。（見る）",
+        "見（み）る"
+      ],
+      [
+        "填充（副詞形）：＿＿＿＿＿＿、彼（かれ）は優勝（ゆうしょう）した。（言うまでもない → 副詞形）",
+        "言（い）うまでもなく"
+      ],
+      [
+        "揀啱嘅（小事，send個訊息就得）：a. 電話（でんわ）するまでもない。　b. 電話（でんわ）するべきだ。",
+        "a. 電話（でんわ）するまでもない。"
+      ],
+      [
+        "翻譯：呢啲小傷，唔使去醫院。",
+        "こんな小（ちい）さなけがは、病院（びょういん）に行（い）くまでもない。"
+      ]
+    ],
+    "challenge": "用「〜までもない」寫一句：有咩事你覺得「唔使…都得」？",
+    "en": {
+      "title": "The Year-End Big Clean",
+      "intro": "同一個故事嘅英式英文版：年尾大掃除，順便學 there's no need to … / it goes without saying …（唔使…）。",
+      "passage": "In Japan, there's a custom called oosouji, where people give the house a big clean at the end of the year. It goes without saying that it's so that you can start the new year feeling fresh. I did a big clean of my flat in Britain today too. I wiped the windows and sorted out the inside of the fridge. The oven was really filthy, so I thought about calling in a cleaning company, but when I scrubbed it myself it came up nicely, so there was no need to call anyone. There was no need to buy new cleaning products either, as the ones I had at home were good enough. Now that the flat is clean, I feel much better too.",
+      "vocab": [
+        [
+          "give … a big clean",
+          "大掃除"
+        ],
+        [
+          "it goes without saying",
+          "唔使講都知"
+        ],
+        [
+          "wipe",
+          "抹"
+        ],
+        [
+          "sort out",
+          "執好"
+        ],
+        [
+          "filthy",
+          "好污糟"
+        ],
+        [
+          "call in",
+          "叫（專業人士）嚟"
+        ],
+        [
+          "there's no need to …",
+          "唔使…"
+        ],
+        [
+          "come up nicely",
+          "洗返好乾淨（英式口語）"
+        ]
+      ],
+      "phrase": {
+        "point": "there's no need to … / it goes without saying …（唔使…）",
+        "explain": [
+          "日文「〜までもない」= 唔使…，英文用 there's no need to … / don't need to bother …",
+          "「言うまでもない」= It goes without saying (that) … / Needless to say, …",
+          "英國人講「唔使麻煩」會講 Don't bother. / There's no need.；講洗得好乾淨會講 It came up a treat.（英式口語）"
+        ],
+        "examples": [
+          [
+            "There's no need to ask the teacher such an easy question.",
+            "咁簡單嘅問題，唔使問老師。"
+          ],
+          [
+            "It goes without saying that safety comes first.",
+            "唔使講都知，安全最重要。"
+          ],
+          [
+            "It's close by, so there's no need to get a taxi.",
+            "好近啫，唔使搭的士。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "When do people in Japan do oosouji?",
+          "At the end of the year."
+        ],
+        [
+          "Why didn't the writer need to call a cleaning company?",
+          "Because the oven came up nicely when they scrubbed it themselves."
+        ],
+        [
+          "Did the writer buy new cleaning products?",
+          "No, the ones they had at home were good enough."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-25",
     "weekday": "五",
     "title": "クリスマスの日にするべきではないこと",
