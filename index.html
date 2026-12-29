@@ -837,6 +837,26 @@ function renderEnglish(lesson) {
 }
 
 // 廣東話版：同一個故事嘅中文（書面語），用粵語語音讀
+// 中文頁：詞彙（書面語 ↔ 廣東話口語）同句式（對應當日日文文法）
+function zhExtras(zh) {
+  const vocab = zh.vocab?.length ? `<section>
+      <h2>詞彙（書面語 ↔ 口語）</h2>
+      <table lang="zh-Hant-HK">
+        <tr><th>書面語</th><th>廣東話口語／意思</th><th></th></tr>
+        ${zh.vocab.map(([w, m]) =>
+          `<tr><td>${esc(w)}</td><td>${esc(m)}</td><td>${speakBtn(w, "zh")}</td></tr>`).join("")}
+      </table>
+    </section>` : "";
+  const p = zh.phrase;
+  const phrase = p ? `<section>
+      <h2>句式：${esc(p.point)}</h2>
+      ${p.explain.map(x => `<div>${esc(x)}</div>`).join("")}
+      <ol lang="zh-Hant-HK">${p.examples.map(([s, yue]) =>
+        `<li>${esc(s)} ${speakBtn(s, "zh")}<br><span class="muted">口語：${esc(yue || "")}</span></li>`).join("")}</ol>
+    </section>` : "";
+  return vocab + phrase;
+}
+
 function renderChinese(lesson) {
   view.innerHTML = `
     ${navBar(lesson, "zh")}
@@ -845,6 +865,7 @@ function renderChinese(lesson) {
       ${readerSection("中文版（書面語・廣東話朗讀）", lesson.zh.passage, "zh")}
       <p class="muted">要有粵語語音先讀到：iPhone／Mac 喺「設定 → 輔助使用 → 朗讀內容 → 聲音 → 中文（香港）」下載 Sinji；Windows 用 Edge 開最好（有 HiuMaan／WanLung 自然語音）；Chrome 有 Google 粵語（香港）。</p>
     </section>
+    ${zhExtras(lesson.zh)}
     ${navBar(lesson, "zh")}`;
   wireReader();
   document.title = `${plain(lesson.title)}｜中文`;
