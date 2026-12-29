@@ -2,6 +2,210 @@
 // 漢字讀音用全形括號寫，例如 花火（はなび），網頁會自動變成振假名，朗讀時會自動略過括號。
 window.LESSONS = [
   {
+    "date": "2026-12-29",
+    "weekday": "二",
+    "title": "ミンスパイを食べたのはだれ？",
+    "intro": "聖誕剩低嘅 mince pie 唔見咗！犯人係邊個？學 N3 #143「〜に違いない」（一定係…）。",
+    "vocab": [
+      [
+        "残り",
+        "のこり",
+        "剩低嘅"
+      ],
+      [
+        "ミンスパイ",
+        "みんすぱい",
+        "免治批（英國聖誕甜點）"
+      ],
+      [
+        "台所",
+        "だいどころ",
+        "廚房"
+      ],
+      [
+        "皿",
+        "さら",
+        "碟"
+      ],
+      [
+        "足跡",
+        "あしあと",
+        "腳印"
+      ],
+      [
+        "落ちる",
+        "おちる",
+        "跌落"
+      ],
+      [
+        "犯人",
+        "はんにん",
+        "犯人"
+      ],
+      [
+        "顔を赤くする",
+        "かおをあかくする",
+        "面紅"
+      ]
+    ],
+    "grammar": {
+      "point": "〜に違いない（一定係…）",
+      "explain": [
+        "意思係「一定係…／肯定…」：根據證據或者感覺，講嘢嘅人好有信心咁推測。",
+        "普通形＋に違いない：盗んだに違いない、知っているに違いない",
+        "名詞・な形容詞直接接（唔加だ）：犯人は弟に違いない、静かに違いない",
+        "禮貌：〜に違いありません。比「〜だろう」更肯定；多數係講嘢人嘅直覺、主觀判斷。",
+        "書面感強啲；口語多數講「絶対〜だよ」「〜に決まってる」。"
+      ],
+      "examples": [
+        [
+          "電気（でんき）がついているから、彼（かれ）はまだ家（いえ）にいるに違（ちが）いない。",
+          "燈仲著住，佢一定仲喺屋企。"
+        ],
+        [
+          "あの店（みせ）はいつも行列（ぎょうれつ）ができている。おいしいに違（ちが）いない。",
+          "嗰間舖成日排長龍，一定好好食。"
+        ],
+        [
+          "この字（じ）はきれいだから、姉（あね）が書（か）いたに違（ちが）いない。",
+          "啲字咁靚，一定係家姐寫嘅。"
+        ]
+      ]
+    },
+    "n3": 143,
+    "verb": {
+      "dict": "盗む",
+      "read": "ぬすむ",
+      "mean": "偷",
+      "type": "五段動詞（む → んだ／んで）",
+      "forms": {
+        "masu": "盗（ぬす）みます",
+        "nai": "盗（ぬす）まない",
+        "masen": "盗（ぬす）みません",
+        "ta": "盗（ぬす）んだ",
+        "mashita": "盗（ぬす）みました",
+        "nakatta": "盗（ぬす）まなかった",
+        "masendeshita": "盗（ぬす）みませんでした",
+        "te": "盗（ぬす）んで",
+        "teiru": "盗（ぬす）んでいる"
+      },
+      "note": "被偷用受身形：財布を盗まれた（銀包俾人偷咗）。"
+    },
+    "passage": "クリスマスの残（のこ）りのミンスパイを、台所（だいどころ）のテーブルに置（お）いておきました。ところが今朝（けさ）見（み）ると、一（ひと）つもありませんでした。お皿（さら）の周（まわ）りに小（ちい）さな足跡（あしあと）があったので、隣（となり）の猫（ねこ）が盗（ぬす）んだに違（ちが）いないと思（おも）いました。でも、よく見（み）ると、ソファーの下（した）にパイの紙（かみ）が落（お）ちていました。弟（おとうと）は昨日（きのう）の夜（よる）、遅（おそ）くまで起（お）きていたので、犯人（はんにん）は弟（おとうと）に違（ちが）いありません。弟（おとうと）に聞（き）いたら、顔（かお）を赤（あか）くして「猫（ねこ）と半分（はんぶん）ずつ食（た）べた」と言（い）いました。",
+    "questions": [
+      [
+        "今朝（けさ）、ミンスパイはどうなっていましたか。",
+        "一（ひと）つもありませんでした。"
+      ],
+      [
+        "最初（さいしょ）、だれが盗（ぬす）んだと思（おも）いましたか。",
+        "隣（となり）の猫（ねこ）が盗（ぬす）んだに違（ちが）いないと思（おも）いました。"
+      ],
+      [
+        "本当（ほんとう）の犯人（はんにん）はだれでしたか。",
+        "弟（おとうと）（と猫（ねこ））でした。"
+      ]
+    ],
+    "exercises": [
+      [
+        "填充：あんなに練習（れんしゅう）したのだから、彼（かれ）は ＿＿＿ に違（ちが）いない。（合格する）",
+        "合格（ごうかく）する"
+      ],
+      [
+        "填充（名詞）：この傘（かさ）は田中（たなか）さんの ＿＿ 違（ちが）いない。",
+        "に"
+      ],
+      [
+        "啱定錯：犯人（はんにん）は彼（かれ）だに違（ちが）いない。",
+        "錯。名詞唔使加「だ」：犯人（はんにん）は彼（かれ）に違（ちが）いない。"
+      ],
+      [
+        "口語講法：「彼（かれ）は来（く）るに違（ちが）いない」口語點講？",
+        "彼（かれ）は絶対（ぜったい）来（く）るよ。／来（く）るに決（き）まってる。"
+      ],
+      [
+        "翻譯：佢咁開心，一定有好事發生咗。",
+        "あんなにうれしそうだから、何（なに）かいいことがあったに違（ちが）いない。"
+      ]
+    ],
+    "challenge": "用「〜に違いない」寫一句：根據一個線索，推測一件事。",
+    "en": {
+      "title": "Who Ate the Mince Pies?",
+      "intro": "同一個故事嘅英式英文版：聖誕 mince pie 失蹤案，順便學 must / must have … / I bet …（一定係…）。",
+      "passage": "I left the leftover Christmas mince pies on the kitchen table. But when I looked this morning, there wasn't a single one left. There were little footprints around the plate, so I thought the neighbour's cat must have pinched them. But when I looked more closely, there was a pie case on the floor under the sofa. My brother was up late last night, so he must be the culprit. When I asked him, he went red and said, \"I shared them half and half with the cat.\"",
+      "vocab": [
+        [
+          "leftover",
+          "剩低嘅"
+        ],
+        [
+          "mince pie",
+          "免治批（英國聖誕甜點）"
+        ],
+        [
+          "not a single one",
+          "一個都冇"
+        ],
+        [
+          "footprints",
+          "腳印"
+        ],
+        [
+          "must have …",
+          "一定係…咗"
+        ],
+        [
+          "pinch",
+          "偷（英式口語）"
+        ],
+        [
+          "culprit",
+          "犯人"
+        ],
+        [
+          "go red",
+          "面紅"
+        ]
+      ],
+      "phrase": {
+        "point": "must / must have … / I bet …（一定係…）",
+        "explain": [
+          "日文「〜に違いない」= 一定係…（好有信心嘅推測），英文用 must：He must be at home.",
+          "過去嘅推測：must have + 過去分詞：The cat must have eaten them.",
+          "英國人口語：I bet …（我賭一定係…）；pinch = 偷（英式口語，好常用）。"
+        ],
+        "examples": [
+          [
+            "The lights are on, so he must still be at home.",
+            "燈仲著住，佢一定仲喺屋企。"
+          ],
+          [
+            "There's always a queue at that shop, so it must be good.",
+            "嗰間舖成日排長龍，一定好好食。（英式 queue）"
+          ],
+          [
+            "The handwriting's so neat, my sister must have written it.",
+            "啲字咁靚，一定係家姐寫嘅。"
+          ]
+        ]
+      },
+      "questions": [
+        [
+          "What had happened to the mince pies this morning?",
+          "There wasn't a single one left."
+        ],
+        [
+          "Who did the writer think had pinched them at first?",
+          "The neighbour's cat."
+        ],
+        [
+          "Who was the real culprit?",
+          "The writer's brother, who shared them with the cat."
+        ]
+      ]
+    }
+  },
+  {
     "date": "2026-12-28",
     "weekday": "一",
     "title": "年末の大掃除",
