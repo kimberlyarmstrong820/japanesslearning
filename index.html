@@ -623,17 +623,17 @@ function makeQuiz(lesson) {
       const ps = plain(sent);
       if (!hit || [...used].some(u => u.includes(ps) || ps.includes(u))) continue;
       used.add(ps);
-      qs.push({ kind: "sent", q: sent.replace(hit[1], "＿＿＿＿"), hint, answer: hit[1], opts: options(hit[1], pool), say: sent });
+      qs.push({ kind: "sent", q: sent.replace(hit[1], "＿＿＿＿"), qsay: sent.replace(hit[1], "、なになに、"), hint, answer: hit[1], opts: options(hit[1], pool), say: sent });
       if (qs.length >= 3) break;
     }
     // ② 變化題：「〇〇」嘅某個形係邊個？／呢個係咩形？
     for (const [k, f] of shuffle(forms.filter(([k]) => k !== "dict"))) {
       if (qs.length >= 6) break;
       if (Math.random() < 0.65) {
-        qs.push({ kind: "form", q: `「${dictForm(v)}」嘅【${FORM_LABEL[k]}】係？`, answer: f, opts: options(f, pool), say: f });
+        qs.push({ kind: "form", q: `「${dictForm(v)}」嘅【${FORM_LABEL[k]}】係？`, qsay: dictForm(v), answer: f, opts: options(f, pool), say: f });
       } else {
         const labels = forms.filter(([k2]) => k2 !== k).map(([k2]) => FORM_LABEL[k2]);
-        qs.push({ kind: "label", q: `「${f}」係咩形？`, answer: FORM_LABEL[k], opts: options(FORM_LABEL[k], labels), say: f });
+        qs.push({ kind: "label", q: `「${f}」係咩形？`, qsay: f, answer: FORM_LABEL[k], opts: options(FORM_LABEL[k], labels), say: f });
       }
     }
   }
@@ -648,9 +648,9 @@ function makeQuiz(lesson) {
   };
   shuffle(lesson.vocab).slice(0, 8 - qs.length).forEach(([w, r, m], i) => {
     if (i % 2 && !(v && v.forms))   // 冇今日動詞嘅舊課：一半題目反轉，睇意思揀日文
-      qs.push({ kind: "word", q: `「${m}」日文係？`, answer: jaWord([w, r]), opts: options(jaWord([w, r]), lesson.vocab.map(jaWord)), say: r });
+      qs.push({ kind: "word", q: `「${m}」日文係？`, qsay: m, qlang: "zh", answer: jaWord([w, r]), opts: options(jaWord([w, r]), lesson.vocab.map(jaWord)), say: r });
     else
-      qs.push({ kind: "vocab", q: `「${jaWord([w, r])}」係咩意思？`, answer: m, opts: options(m, lesson.vocab.map(x => x[2])), say: r });
+      qs.push({ kind: "vocab", q: `「${jaWord([w, r])}」係咩意思？`, qsay: r, answer: m, opts: options(m, lesson.vocab.map(x => x[2])), say: r });
   });
   return qs.slice(0, 8);
 }
@@ -676,22 +676,22 @@ function makeQuizEN(lesson) {
     if (!hit || used.some(u => u === sent)) continue;
     used.push(sent);
     const re = new RegExp(`\\b${hit[0].replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
-    qs.push({ kind: "sent", lang: "en", q: `Fill in the gap：${sent.replace(re, "＿＿＿＿")}`, hint, answer: hit[0], opts: options(hit[0], pool), say: sent, full: sent });
+    qs.push({ kind: "sent", lang: "en", q: `Fill in the gap：${sent.replace(re, "＿＿＿＿")}`, qsay: sent.replace(re, " blank, "), hint, answer: hit[0], opts: options(hit[0], pool), say: sent, full: sent });
     if (qs.length >= 3) break;
   }
   const others = enS.filter(x => x.length < 120);
   if (en.phrase?.examples?.length) {
     const [e, yue] = shuffle(en.phrase.examples)[0];
-    qs.push({ kind: "pick", lang: "en", q: `Phrase「${en.phrase.point}」：邊句英文係「${yue}」？`, answer: e,
+    qs.push({ kind: "pick", lang: "en", q: `Phrase「${en.phrase.point}」：邊句英文係「${yue}」？`, qsay: yue, qlang: "zh", answer: e,
       opts: options(e, [...en.phrase.examples.map(x => x[0]), ...others]), say: e });
   }
   if (en.questions?.length) {
     const [q, a] = shuffle(en.questions)[0];
-    qs.push({ kind: "pick", lang: "en", q: `Reading：${q}`, answer: a, opts: options(a, [...en.questions.map(x => x[1]), ...others]), say: a });
+    qs.push({ kind: "pick", lang: "en", q: `Reading：${q}`, qsay: q, answer: a, opts: options(a, [...en.questions.map(x => x[1]), ...others]), say: a });
   }
   shuffle(words).slice(0, 8 - qs.length).forEach(([w, m], i) => qs.push(i % 2
-    ? { kind: "word", lang: "en", q: `「${m}」英文係？`, answer: w, opts: options(w, pool), say: w }
-    : { kind: "mean", lang: "en", q: `「${w}」係咩意思？`, answer: m, opts: options(m, words.map(x => x[1])), say: w, sayAns: false }));
+    ? { kind: "word", lang: "en", q: `「${m}」英文係？`, qsay: m, qlang: "zh", answer: w, opts: options(w, pool), say: w }
+    : { kind: "mean", lang: "en", q: `「${w}」係咩意思？`, qsay: w, answer: m, opts: options(m, words.map(x => x[1])), say: w, sayAns: false }));
   return qs.slice(0, 8);
 }
 
@@ -708,17 +708,17 @@ function makeQuizZH(lesson) {
     const hit = byLen.find(([w]) => sent.includes(w));
     if (!hit || used.includes(sent)) continue;
     used.push(sent);
-    qs.push({ kind: "sent", lang: "zh", q: `填書面語：${sent.replace(hit[0], "＿＿＿＿")}`, hint, answer: hit[0], opts: options(hit[0], pool), say: sent, full: sent });
+    qs.push({ kind: "sent", lang: "zh", q: `填書面語：${sent.replace(hit[0], "＿＿＿＿")}`, qsay: sent.replace(hit[0], "，乜乜，"), hint, answer: hit[0], opts: options(hit[0], pool), say: sent, full: sent });
     if (qs.length >= 3) break;
   }
   if (zh.phrase?.examples?.length) {
     const [s, yue] = shuffle(zh.phrase.examples)[0];
-    qs.push({ kind: "pick", lang: "zh", q: `句式「${zh.phrase.point}」：口語「${yue}」，書面語點寫？`, answer: s,
+    qs.push({ kind: "pick", lang: "zh", q: `句式「${zh.phrase.point}」：口語「${yue}」，書面語點寫？`, qsay: yue, answer: s,
       opts: options(s, [...zh.phrase.examples.map(x => x[0]), ...zhS.filter(x => x.length < 60)]), say: s });
   }
   shuffle(words).forEach(([w, m], i) => qs.push(i % 2
-    ? { kind: "word", lang: "zh", q: `口語「${m}」，書面語係？`, answer: w, opts: options(w, pool), say: w }
-    : { kind: "mean", lang: "zh", q: `書面語「${w}」，廣東話口語係？`, answer: m, opts: options(m, words.map(x => x[1])), say: m }));
+    ? { kind: "word", lang: "zh", q: `口語「${m}」，書面語係？`, qsay: m, answer: w, opts: options(w, pool), say: w }
+    : { kind: "mean", lang: "zh", q: `書面語「${w}」，廣東話口語係？`, qsay: w, answer: m, opts: options(m, words.map(x => x[1])), say: m }));
   return qs.slice(0, 8);
 }
 
@@ -739,7 +739,7 @@ function renderQuiz(lesson, tab = "ja") {
   const attr = q => LANG_ATTR[q.lang] || "";
   box.innerHTML = `<div class="muted">${QUIZ_NOTE[tab]}，每次撳「再做一次」都會換題目同次序。</div>` +
     qs.map((q, i) => `<div class="quiz-q" data-i="${i}">
-      <div class="qt">${i + 1}. ${q.lang === "ja" ? ruby(q.q) : esc(q.q)}</div>
+      <div class="qt">${i + 1}. ${q.lang === "ja" ? ruby(q.q) : esc(q.q)} ${q.qsay ? speakBtn(q.qsay.replace(/([，、,])[\s，、,]*/g, "$1").replace(/\s+/g, " "), q.qlang || q.lang) : ""}</div>
       ${q.hint ? `<div class="hint">提示：${esc(q.hint)}</div>` : ""}
       <div class="quiz-opts${q.opts.some(o => plain(o).length > (q.lang === "en" ? 34 : 16)) ? " long" : ""}" ${q.kind === "mean" ? "" : attr(q)}>${q.opts.map(o => `<button data-o="${esc(o)}">${rich(q, o)}</button>`).join("")}</div>
       <div class="res"></div></div>`).join("") +
