@@ -130,8 +130,14 @@
   .quiz-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px; }
   .quiz-opts button { text-align: left; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line);
     background: var(--card, #fff); font: inherit; cursor: pointer; line-height: 1.8; }
-  .quiz-opts button.ok { background: #d8f3dc; border-color: #2d6a4f; }
-  .quiz-opts button.ng { background: #fde2e1; border-color: #c0392b; }
+  /* 答完：深綠／深紅底＋白字，淺色同深色模式都睇得清楚 */
+  .quiz-opts button.ok, .quiz-opts button.ng { color: #fff; font-weight: 600; }
+  .quiz-opts button.ok { background: #2d6a4f; border-color: #1b4332; }
+  .quiz-opts button.ng { background: #b3261e; border-color: #7f1d1d; }
+  .quiz-opts button.ok::before { content: "✓ "; }
+  .quiz-opts button.ng::before { content: "✗ "; }
+  .quiz-opts button.ok rt, .quiz-opts button.ng rt { color: rgba(255,255,255,.85); }
+  .quiz-opts.locked button:not(.ok):not(.ng) { opacity: .55; }
   .quiz-opts.locked button { pointer-events: none; }
   .quiz-opts.long { grid-template-columns: 1fr; }
   .quiz-q .res { font-size: .9rem; margin-top: 4px; }
