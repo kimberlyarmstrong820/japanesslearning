@@ -163,6 +163,7 @@
             background: var(--card); border: 1px solid var(--line); color: var(--ink); font-weight: 600; }
   .tabs a.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
   .passage.en { font-size: 1.12rem; line-height: 2; }
+  .passage.zh { font-size: 1.15rem; line-height: 2; }
   .cal .cell .e { color: var(--muted); font-size: .72rem; }
   @media (max-width: 480px) {
     .cal .cell { min-height: 64px; padding: 4px; font-size: .68rem; }
@@ -282,13 +283,15 @@ function speechText(text) {
 }
 // 用「。」「！」「？」分句；英文就用 . ! ?
 function sentences(text, lang = "ja") {
-  const re = lang === "en" ? /[^.!?]+[.!?]+["'’”)]?/g : /[^。！？]+[。！？]?/g;
+  const re = lang === "en" ? /[^.!?]+[.!?]+["'’”)]?/g
+    : lang === "zh" ? /[^。！？]+[。！？]*[」』”）]*/g     // 中文：句號後面嘅「」」跟埋上一句
+    : /[^。！？]+[。！？]?/g;
   return text.match(re)?.map(s => s.trim()).filter(Boolean) ?? [];
 }
 
 // ---------- 朗讀 ----------
 const synth = window.speechSynthesis;
-const voice = { ja: null, en: null };
+const voice = { ja: null, en: null, zh: null };
 let rate = 0.9;
 let shadow = false;    // 跟讀模式：每句讀完停一停，俾你跟住講
 
@@ -304,6 +307,23 @@ function pickVoice() {
   try { saved = localStorage.getItem("enVoice"); } catch (e) {}
   voice.en = en.find(v => v.name === saved)
     || en.slice().sort((a, b) => voiceScore(b) - voiceScore(a))[0] || null;
+  // 廣東話（書面語用粵語讀）：自己揀過就用返嗰把；否則揀最自然嘅香港粵語聲
+  const zh = zhVoices();
+  let savedZh = null;
+  try { savedZh = localStorage.getItem("zhVoice"); } catch (e) {}
+  voice.zh = zh.find(v => v.name === savedZh)
+    || zh.slice().sort((a, b) => zhScore(b) - zhScore(a))[0] || null;
+}
+
+// 粵語語音：iPhone／Mac 嘅 Sinji、Edge 嘅 HiuMaan／HiuGaai／WanLung（Natural）、Chrome 嘅 Google 粵語（香港）
+function zhVoices() {
+  const all = synth ? synth.getVoices() : [];
+  const norm = v => v.lang.replace("_", "-").toLowerCase();
+  return all.filter(v => norm(v) === "zh-hk" || norm(v).startsWith("yue") || /cantonese|粵語|廣東話/i.test(v.name));
+}
+function zhScore(v) {
+  return (NATURAL.test(v.name) ? 20 : 0) + (/hiumaan|hiugaai|wanlung|sinji|google/i.test(v.name) ? 10 : 0)
+    + (v.localService ? 0 : 5);
 }
 
 // 英國女聲（Edge／Windows、Chrome、Mac／iPhone 常見嘅名）
@@ -322,6 +342,13 @@ function voiceScore(v) {
   const gb = /en[-_]gb/i.test(v.lang) ? 100 : 0;
   const female = isFemale(v) ? 50 : GB_MALE.test(v.name) ? -50 : 0;
   return gb + female + (NATURAL.test(v.name) ? 20 : 0) + (v.localService ? 0 : 5);
+}
+// 廣東話頁嘅「聲音」選單
+function zhVoiceMenu() {
+  const list = zhVoices();
+  if (!list.length) return `<span class="muted">（呢部機冇粵語語音，見下面說明）</span>`;
+  return `<label>聲音 <select id="zhVoice">${list.map(v =>
+    `<option value="${esc(v.name)}" ${voice.zh && v.name === voice.zh.name ? "selected" : ""}>${esc(v.name.replace(/^Microsoft |\s*-\s*Chinese \(Traditional, Hong Kong S\.A\.R\.\)|\s*\(.*?Hong Kong.*?\)/g, ""))}</option>`).join("")}</select></label>`;
 }
 // 英文頁嘅「聲音」選單
 function voiceMenu() {
@@ -348,9 +375,9 @@ function clearWatchdog() { if (watchdog) { clearInterval(watchdog); watchdog = n
 // 讀一句；讀完（或者出錯、或者瀏覽器冇通知但其實已經靜咗）就 call done()
 let retried = false;
 function speakOne(text, done, lang = "ja") {
-  if (!voice.ja && !voice.en) pickVoice();   // 有啲瀏覽器頭一次撳先載入語音
+  if (!voice.ja && !voice.en && !voice.zh) pickVoice();   // 有啲瀏覽器頭一次撳先載入語音
   const u = new SpeechSynthesisUtterance(lang === "ja" ? speechText(text) : text);
-  u.lang = lang === "ja" ? "ja-JP" : "en-GB";
+  u.lang = { ja: "ja-JP", en: "en-GB", zh: "zh-HK" }[lang] || "ja-JP";
   if (voice[lang]) u.voice = voice[lang];
   u.rate = rate;
   current = u;
@@ -723,7 +750,7 @@ function navBar(lesson, tab = "ja") {
   const i = lessons.indexOf(lesson);
   const prev = lessons[i - 1], next = lessons[i + 1];
   // 喺英文版撳前／後一日，有英文就留喺英文版
-  const link = l => `#${l.date}${tab === "en" && l.en ? "/en" : ""}`;
+  const link = l => `#${l.date}${tab === "en" && l.en ? "/en" : tab === "zh" && l.zh ? "/zh" : ""}`;
   return `<div class="nav">
     <a href="#m-${lesson.date.slice(0, 7)}">← 月曆</a>
     <div style="display:flex;gap:8px">
@@ -746,17 +773,19 @@ function readerSection(title, passage, lang) {
           <span id="rateVal">${rate.toFixed(1)}×</span></label>
         <label><input type="checkbox" id="shadow" ${shadow ? "checked" : ""}> 跟讀模式</label>
         ${lang === "en" ? `<span id="voiceMenu">${voiceMenu()}</span>` : ""}
+        ${lang === "zh" ? `<span id="zhVoiceMenu">${zhVoiceMenu()}</span>` : ""}
       </div>
-      <div class="passage ${lang}" data-lang="${lang}" ${lang === "en" ? 'lang="en-GB"' : ""}>${sents.map((s, i) =>
+      <div class="passage ${lang}" data-lang="${lang}" ${lang === "en" ? 'lang="en-GB"' : lang === "zh" ? 'lang="zh-Hant-HK"' : ""}>${sents.map((s, i) =>
         `<span class="s" data-i="${i}" data-text="${esc(s)}">${fmt(s)}</span>`).join(lang === "en" ? " " : "")}</div>
       <p class="muted">撳任何一句就由嗰句開始讀。開咗「跟讀模式」會每句讀完停一停，等你跟住講（shadowing）。</p>`;
 }
 
 function headSection(lesson, tab) {
-  const tabs = lesson.en ? `
+  const tabs = lesson.en || lesson.zh ? `
     <div class="tabs">
       <a href="#${lesson.date}" class="${tab === "ja" ? "on" : ""}">🇯🇵 日本語</a>
-      <a href="#${lesson.date}/en" class="${tab === "en" ? "on" : ""}">🇬🇧 English</a>
+      ${lesson.en ? `<a href="#${lesson.date}/en" class="${tab === "en" ? "on" : ""}">🇬🇧 English</a>` : ""}
+      ${lesson.zh ? `<a href="#${lesson.date}/zh" class="${tab === "zh" ? "on" : ""}">🇭🇰 中文</a>` : ""}
     </div>` : "";
   return `
     <section>
@@ -807,7 +836,27 @@ function renderEnglish(lesson) {
   document.title = `${en.title}｜English`;
 }
 
+// 廣東話版：同一個故事嘅中文（書面語），用粵語語音讀
+function renderChinese(lesson) {
+  view.innerHTML = `
+    ${navBar(lesson, "zh")}
+    ${headSection(lesson, "zh")}
+    <section>
+      ${readerSection("中文版（書面語・廣東話朗讀）", lesson.zh.passage, "zh")}
+      <p class="muted">要有粵語語音先讀到：iPhone／Mac 喺「設定 → 輔助使用 → 朗讀內容 → 聲音 → 中文（香港）」下載 Sinji；Windows 用 Edge 開最好（有 HiuMaan／WanLung 自然語音）；Chrome 有 Google 粵語（香港）。</p>
+    </section>
+    ${navBar(lesson, "zh")}`;
+  wireReader();
+  document.title = `${plain(lesson.title)}｜中文`;
+}
+
 function wireVoiceMenu() {
+  const zsel = document.getElementById("zhVoice");
+  if (zsel) zsel.onchange = () => {
+    voice.zh = zhVoices().find(v => v.name === zsel.value) || voice.zh;
+    try { localStorage.setItem("zhVoice", zsel.value); } catch (e) {}
+    speak("你好，歡迎收聽。", "zh");   // 試聽
+  };
   const sel = document.getElementById("enVoice");
   if (!sel) return;
   sel.onchange = () => {
@@ -820,6 +869,8 @@ function wireVoiceMenu() {
 function refreshVoiceMenu() {
   const box = document.getElementById("voiceMenu");
   if (box) { box.innerHTML = voiceMenu(); wireVoiceMenu(); }
+  const zbox = document.getElementById("zhVoiceMenu");
+  if (zbox) { zbox.innerHTML = zhVoiceMenu(); wireVoiceMenu(); }
 }
 
 function wireVerbQuiz() {
@@ -909,6 +960,7 @@ function route() {
   const [day, tab] = h.split("/");
   if (h === "verbs") renderVerbs();
   else if (byDate[day] && tab === "en" && byDate[day].en) renderEnglish(byDate[day]);
+  else if (byDate[day] && tab === "zh" && byDate[day].zh) renderChinese(byDate[day]);
   else if (byDate[day]) renderLesson(byDate[day]);
   else if (/^m-\d{4}-\d{2}$/.test(h)) renderCalendar(h.slice(2));
   else renderCalendar(todayLondon().slice(0, 7));
@@ -936,9 +988,10 @@ document.getElementById("testVoice").onclick = () => {
   const all = synth.getVoices();
   const ja = all.filter(v => /^ja/i.test(v.lang)).length;
   const en = all.filter(v => /^en/i.test(v.lang)).length;
+  const zh = zhVoices().length;
   const inFrame = window.top !== window.self;
-  showStatus(`語音數目：全部 ${all.length}，日文 ${ja}，英文 ${en}<br>
-    日文用：${esc(voice.ja ? voice.ja.name : "（瀏覽器預設）")}；英文用：${esc(voice.en ? voice.en.name : "（瀏覽器預設）")}<br>
+  showStatus(`語音數目：全部 ${all.length}，日文 ${ja}，英文 ${en}，粵語 ${zh}<br>
+    日文用：${esc(voice.ja ? voice.ja.name : "（瀏覽器預設）")}；英文用：${esc(voice.en ? voice.en.name : "（瀏覽器預設）")}；粵語用：${esc(voice.zh ? voice.zh.name : "（冇）")}<br>
     ${all.length === 0 ? "⚠️ 呢部機／瀏覽器冇任何語音，所以冇聲。<br>" : ""}
     ${inFrame ? "⚠️ 網頁而家喺另一個 app 嘅預覽入面開，可能會被禁止出聲。試吓用 Safari／Chrome 直接開網址。<br>" : ""}
     依家讀緊「こんにちは。Hello.」——聽唔到嘅話：檢查音量、iPhone 側邊靜音掣，同埋將截圖俾我睇。`);
