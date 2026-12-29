@@ -739,7 +739,7 @@ function renderQuiz(lesson, tab = "ja") {
   const attr = q => LANG_ATTR[q.lang] || "";
   box.innerHTML = `<div class="muted">${QUIZ_NOTE[tab]}，每次撳「再做一次」都會換題目同次序。</div>` +
     qs.map((q, i) => `<div class="quiz-q" data-i="${i}">
-      <div class="qt">${i + 1}. ${q.lang === "ja" ? ruby(q.q) : esc(q.q)} ${q.qsay ? speakBtn(q.qsay.replace(/([，、,])[\s，、,]*/g, "$1").replace(/\s+/g, " "), q.qlang || q.lang) : ""}</div>
+      <div class="qt">${i + 1}. ${q.lang === "ja" ? ruby(q.q) : esc(q.q)} ${q.qsay ? speakBtn(q.qsay.replace(/([，、,])[\s，、,]*/g, "$1 ").replace(/\s+/g, " "), q.qlang || q.lang) : ""}</div>
       ${q.hint ? `<div class="hint">提示：${esc(q.hint)}</div>` : ""}
       <div class="quiz-opts${q.opts.some(o => plain(o).length > (q.lang === "en" ? 34 : 16)) ? " long" : ""}" ${q.kind === "mean" ? "" : attr(q)}>${q.opts.map(o => `<button data-o="${esc(o)}">${rich(q, o)}</button>`).join("")}</div>
       <div class="res"></div></div>`).join("") +
