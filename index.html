@@ -124,6 +124,17 @@
   .badge { display: inline-block; font-size: .75rem; padding: 1px 8px; border-radius: 10px; margin-left: 6px;
            background: var(--accent); color: var(--accent-ink); vertical-align: middle; font-weight: 600; }
   /* ---- 今日動詞 ---- */
+  .quiz-q { margin: 14px 0 0; }
+  .quiz-q .qt { font-weight: 600; }
+  .quiz-q .hint { font-size: .88rem; color: var(--muted); }
+  .quiz-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px; }
+  .quiz-opts button { text-align: left; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--card, #fff); font: inherit; cursor: pointer; line-height: 1.8; }
+  .quiz-opts button.ok { background: #d8f3dc; border-color: #2d6a4f; }
+  .quiz-opts button.ng { background: #fde2e1; border-color: #c0392b; }
+  .quiz-opts.locked button { pointer-events: none; }
+  .quiz-q .res { font-size: .9rem; margin-top: 4px; }
+  .quiz-score { margin-top: 14px; font-weight: 700; }
   .verb { width: 100%; border-collapse: collapse; margin-top: 6px; }
   .verb th, .verb td { border: 1px solid var(--line); padding: 6px 8px; text-align: center; }
   .verb th { background: var(--cal-done); font-weight: 600; font-size: .85rem; }
@@ -571,6 +582,116 @@ function verbSection(v) {
     </section>`;
 }
 
+// ---------- 🎯 小測驗：用今日動詞（同詞彙）自動出 8 條選擇題 ----------
+const FORM_LABEL = {
+  dict: "辭書形（普通・現在肯定）", masu: "ます形（禮貌・現在肯定）", nai: "ない形（普通・現在否定）",
+  masen: "ません（禮貌・現在否定）", ta: "た形（普通・過去肯定）", mashita: "ました（禮貌・過去肯定）",
+  nakatta: "なかった（普通・過去否定）", masendeshita: "ませんでした（禮貌・過去否定）",
+  te: "て形（連接／請求）", teiru: "ている（進行中／狀態）"
+};
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+function verbFormsOf(v) {
+  const all = { dict: dictForm(v), ...v.forms };
+  const seen = new Set();
+  return Object.entries(all).filter(([k, f]) => f && FORM_LABEL[k] && !seen.has(plain(f)) && seen.add(plain(f)));
+}
+
+// 揀 3 個錯嘅選項 + 1 個啱嘅，再打亂
+function options(correct, pool) {
+  const wrong = shuffle(pool.filter(x => plain(x) !== plain(correct))).slice(0, 3);
+  return shuffle([correct, ...wrong]);
+}
+
+function makeQuiz(lesson) {
+  const v = lesson.verb, qs = [];
+  if (v && v.forms) {
+    const forms = verbFormsOf(v);
+    const pool = forms.map(([, f]) => f);
+    // ① 句子填空：喺短文、文法例句、答案入面搵今日動詞，挖空俾你揀啱嘅形
+    const zhS = lesson.zh ? sentences(lesson.zh.passage, "zh") : [];
+    const jaS = sentences(lesson.passage);
+    const src = [
+      ...jaS.map((s, i) => [s, jaS.length === zhS.length ? zhS[i] : ""]),
+      ...lesson.grammar.examples.map(([ja, yue]) => [ja, yue || ""]),
+      ...lesson.questions.map(([, a]) => [a, ""])];
+    const byLen = forms.slice().sort((a, b) => b[1].length - a[1].length);
+    const used = new Set();
+    for (const [sent, hint] of shuffle(src)) {
+      const hit = byLen.find(([, f]) => sent.includes(f));
+      const ps = plain(sent);
+      if (!hit || [...used].some(u => u.includes(ps) || ps.includes(u))) continue;
+      used.add(ps);
+      qs.push({ kind: "sent", q: sent.replace(hit[1], "＿＿＿＿"), hint, answer: hit[1], opts: options(hit[1], pool), say: sent });
+      if (qs.length >= 3) break;
+    }
+    // ② 變化題：「〇〇」嘅某個形係邊個？／呢個係咩形？
+    for (const [k, f] of shuffle(forms.filter(([k]) => k !== "dict"))) {
+      if (qs.length >= 6) break;
+      if (Math.random() < 0.65) {
+        qs.push({ kind: "form", q: `「${dictForm(v)}」嘅【${FORM_LABEL[k]}】係？`, answer: f, opts: options(f, pool), say: f });
+      } else {
+        const labels = forms.filter(([k2]) => k2 !== k).map(([k2]) => FORM_LABEL[k2]);
+        qs.push({ kind: "label", q: `「${f}」係咩形？`, answer: FORM_LABEL[k], opts: options(FORM_LABEL[k], labels), say: f });
+      }
+    }
+  }
+  // ③ 詞彙意思
+  // 「植える」+「うえる」→「植（う）える」；拆唔到（例如「霜が降りる」）就原樣加讀音
+  const jaWord = ([w, r]) => {
+    if (w === r) return w;
+    let i = 0;
+    while (i < w.length && i < r.length && w.at(-1 - i) === r.at(-1 - i)) i++;
+    const head = w.slice(0, w.length - i), rh = r.slice(0, r.length - i);
+    return new RegExp(`^${KANJI}+$`).test(head) ? `${head}（${rh}）${w.slice(w.length - i)}` : `${w}（${r}）`;
+  };
+  shuffle(lesson.vocab).slice(0, 8 - qs.length).forEach(([w, r, m], i) => {
+    if (i % 2 && !(v && v.forms))   // 冇今日動詞嘅舊課：一半題目反轉，睇意思揀日文
+      qs.push({ kind: "word", q: `「${m}」日文係？`, answer: jaWord([w, r]), opts: options(jaWord([w, r]), lesson.vocab.map(jaWord)), say: r });
+    else
+      qs.push({ kind: "vocab", q: `「${jaWord([w, r])}」係咩意思？`, answer: m, opts: options(m, lesson.vocab.map(x => x[2])), say: r });
+  });
+  return qs.slice(0, 8);
+}
+
+function quizSection() {
+  return `<section id="quiz"><h2>🎯 小測驗</h2><div id="quizBody"></div></section>`;
+}
+
+function renderQuiz(lesson) {
+  const box = document.getElementById("quizBody");
+  if (!box) return;
+  const qs = makeQuiz(lesson);
+  let done = 0, score = 0;
+  const fq = t => ruby(t);
+  box.innerHTML = `<div class="muted">用今日嘅動詞同詞彙出題，每次撳「再做一次」都會換題目同次序。</div>` +
+    qs.map((q, i) => `<div class="quiz-q" data-i="${i}">
+      <div class="qt">${i + 1}. ${fq(q.q)}</div>
+      ${q.hint ? `<div class="hint">提示：${esc(q.hint)}</div>` : ""}
+      <div class="quiz-opts">${q.opts.map(o => `<button data-o="${esc(o)}">${q.kind === "label" || q.kind === "vocab" ? esc(o) : ruby(o)}</button>`).join("")}</div>
+      <div class="res"></div></div>`).join("") +
+    `<div class="quiz-score" id="quizScore"></div>
+     <button id="quizAgain" style="margin-top:10px">🔄 再做一次</button>`;
+  box.querySelectorAll(".quiz-q").forEach(div => {
+    const q = qs[div.dataset.i];
+    div.querySelectorAll(".quiz-opts button").forEach(b => b.onclick = () => {
+      const ok = b.dataset.o === q.answer;
+      div.querySelector(".quiz-opts").classList.add("locked");
+      div.querySelectorAll(".quiz-opts button").forEach(x => {
+        if (x.dataset.o === q.answer) x.classList.add("ok");
+      });
+      if (!ok) b.classList.add("ng");
+      done++; if (ok) score++;
+      const full = q.kind === "sent" ? q.say : "";
+      div.querySelector(".res").innerHTML = (ok ? "✅ 啱！" : `❌ 答案係：${q.kind === "label" || q.kind === "vocab" ? esc(q.answer) : ruby(q.answer)}`) +
+        ` ${speakBtn(full || q.say)}${full ? `<div class="muted">${ruby(full)}</div>` : ""}`;
+      if (done === qs.length) document.getElementById("quizScore").textContent =
+        `得分：${score} / ${qs.length}　${score === qs.length ? "🎉 全啱！" : score >= qs.length * 0.7 ? "👍 好叻！" : "💪 再試多次！"}`;
+    });
+  });
+  document.getElementById("quizAgain").onclick = () => renderQuiz(lesson);
+}
+
 // ---------- 動詞表（#verbs）：全部學過嘅動詞 ----------
 const VERB_FORMS = [
   ["dict", "辭書形"], ["masu", "ます"], ["nai", "ない形"], ["masen", "ません"],
@@ -959,6 +1080,7 @@ function renderLesson(lesson) {
       ${n3Ref(lesson.n3)}
     </section>
     ${verbSection(lesson.verb)}
+    ${quizSection()}
 
     <section>
       <h2>練習</h2>
@@ -983,6 +1105,7 @@ function renderLesson(lesson) {
     ${navBar(lesson)}`;
 
   wireReader();
+  renderQuiz(lesson);
   document.title = `${plain(lesson.title)}｜日本語練習`;
 }
 

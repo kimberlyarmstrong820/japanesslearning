@@ -67,3 +67,8 @@ N3 文法：喺 `data/n3.js` 加／改清單；某一課教咗邊個，就喺嗰
 日常對話練習（買嘢、酒店、車站……），喺 `#s` 列出，每個場面 `#s-YYYY-MM-DD`，另有 `/en`（英式英文）同 `/zh`（中文書面語，廣東話朗讀）。
 `window.SCENES` 最新喺最上面，每個場面：date, weekday, title, intro, vocab [[日文, 讀音, 意思]], grammar {point, explain, examples}, sokki {point, body[], answer}, lines [[講嘢嘅人, 對白]], questions [[問, 答]], exercises [[題, 答]], tip（可選）, challenge,
 en {title, intro, lines, vocab [[English, 意思]], questions}, zh {lines, vocab [[書面語, 口語]]}。
+
+## 🎯 小測驗
+
+每日頁喺「今日動詞」下面有 8 條選擇題，由當日資料自動出題（唔使另外寫內容）：
+句子填空（喺短文、文法例句搵今日動詞，挖空揀啱嘅形，有中文提示）、動詞變化題、詞彙意思題。撳「再做一次」會換題目同次序。
