@@ -164,6 +164,10 @@
   .tabs a.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
   .passage.en { font-size: 1.12rem; line-height: 2; }
   .passage.zh { font-size: 1.15rem; line-height: 2; }
+  .passage.dlg { display: flex; flex-direction: column; gap: 4px; }
+  .dlg .row { display: flex; gap: 8px; align-items: baseline; }
+  .dlg .who { flex: 0 0 auto; min-width: 3.2em; font-size: .85rem; font-weight: 700; color: var(--accent); }
+  .dlg .row.me .who { color: inherit; opacity: .7; }
   .cal .cell .e { color: var(--muted); font-size: .72rem; }
   @media (max-width: 480px) {
     .cal .cell { min-height: 64px; padding: 4px; font-size: .68rem; }
@@ -265,6 +269,7 @@
 
 <script src="data/lessons.js"></script>
 <script src="data/n3.js"></script>
+<script src="data/scenes.js" onerror="window.SCENES=[]"></script>
 <script>
 // ---------- 振假名 / 朗讀用文字 ----------
 const KANJI = "[\\u4E00-\\u9FFF\\u3400-\\u4DBF々〆ヶ]";
@@ -586,9 +591,10 @@ const learnedVerbs = (() => {
 let verbView = { group: "全部", form: "all", sort: "new" };
 
 function verbsHomeSection() {
-  if (!learnedVerbs.length) return "";
+  if (!learnedVerbs.length && !scenes.length) return "";
   return `<section class="vb-home">
       <a class="bigbtn" href="#verbs">📒 動詞表 <small>已學 ${learnedVerbs.length} 個動詞 · 現在／過去／否定／て形</small></a>
+      ${scenes.length ? `<a class="bigbtn" href="#s" style="margin-top:8px">🏮 生活場面 <small>${scenes.length} 個日常對話 · 日本語／English／中文</small></a>` : ""}
     </section>`;
 }
 
@@ -761,11 +767,8 @@ function navBar(lesson, tab = "ja") {
 }
 
 // 短文 + 朗讀掣（日文、英文共用）
-function readerSection(title, passage, lang) {
-  const sents = sentences(passage, lang);
-  const fmt = lang === "ja" ? ruby : esc;
+function readerControls(lang) {
   return `
-      <h2>${title}</h2>
       <div class="controls">
         <button class="primary" id="play">▶︎ 讀全篇</button>
         <button id="stop">■ 停</button>
@@ -774,7 +777,16 @@ function readerSection(title, passage, lang) {
         <label><input type="checkbox" id="shadow" ${shadow ? "checked" : ""}> 跟讀模式</label>
         ${lang === "en" ? `<span id="voiceMenu">${voiceMenu()}</span>` : ""}
         ${lang === "zh" ? `<span id="zhVoiceMenu">${zhVoiceMenu()}</span>` : ""}
-      </div>
+      </div>`;
+}
+const LANG_ATTR = { ja: "", en: 'lang="en-GB"', zh: 'lang="zh-Hant-HK"' };
+
+function readerSection(title, passage, lang) {
+  const sents = sentences(passage, lang);
+  const fmt = lang === "ja" ? ruby : esc;
+  return `
+      <h2>${title}</h2>
+      ${readerControls(lang)}
       <div class="passage ${lang}" data-lang="${lang}" ${lang === "en" ? 'lang="en-GB"' : lang === "zh" ? 'lang="zh-Hant-HK"' : ""}>${sents.map((s, i) =>
         `<span class="s" data-i="${i}" data-text="${esc(s)}">${fmt(s)}</span>`).join(lang === "en" ? " " : "")}</div>
       <p class="muted">撳任何一句就由嗰句開始讀。開咗「跟讀模式」會每句讀完停一停，等你跟住講（shadowing）。</p>`;
@@ -974,12 +986,119 @@ function renderLesson(lesson) {
   document.title = `${plain(lesson.title)}｜日本語練習`;
 }
 
+// ---------- 🏮 生活場面（對話練習）：#s = 列表，#s-2026-12-29 = 嗰日，/en、/zh = 英文、中文版 ----------
+const scenes = (window.SCENES || []).slice().sort((a, b) => a.date.localeCompare(b.date)); // 舊 → 新
+const sceneByDate = Object.fromEntries(scenes.map(c => [c.date, c]));
+const mdw = c => `${Number(c.date.slice(5, 7))}/${Number(c.date.slice(8))}（${esc(c.weekday)}）`;
+
+function renderSceneList() {
+  view.innerHTML = `
+    <div class="nav"><a href="#">← 月曆</a><span></span></div>
+    <section>
+      <h2>🏮 生活場面</h2>
+      <div class="muted">喺日本日常會遇到嘅對話：買嘢、問路、餐廳、酒店……每個場面都有日本語、英式英文同中文（廣東話朗讀）版，可以跟讀。</div>
+      <div class="list">${scenes.slice().reverse().map(c => `
+        <a href="#s-${c.date}"><span class="dt">${mdw(c)}</span>
+          <span>${esc(plain(c.title))}${c.en ? `<span class="en-title">${esc(c.en.title)}</span>` : ""}</span>
+          <span class="gp">${esc(c.grammar.point)}</span></a>`).join("")}
+      </div>
+    </section>`;
+  document.title = "生活場面｜日本語練習";
+}
+
+function sceneNav(c, tab) {
+  const i = scenes.indexOf(c), prev = scenes[i - 1], next = scenes[i + 1];
+  const link = x => `#s-${x.date}${tab !== "ja" && x[tab] ? "/" + tab : ""}`;
+  return `<div class="nav">
+    <a href="#s">← 生活場面</a>
+    <div style="display:flex;gap:8px">
+      ${prev ? `<a href="${link(prev)}">‹ ${Number(prev.date.slice(5, 7))}/${Number(prev.date.slice(8))}</a>` : `<span>‹</span>`}
+      ${next ? `<a href="${link(next)}">${Number(next.date.slice(5, 7))}/${Number(next.date.slice(8))} ›</a>` : `<span>›</span>`}
+    </div>
+  </div>`;
+}
+
+function sceneHead(c, tab) {
+  const t = (k, label) => `<a href="#s-${c.date}${k === "ja" ? "" : "/" + k}" class="${tab === k ? "on" : ""}">${label}</a>`;
+  return `<section>
+      <h2>🏮 ${esc(c.date)}（${esc(c.weekday)}）${ruby(c.title)}
+        ${c.en ? `<span class="en-title" lang="en-GB">${esc(c.en.title)}</span>` : ""}</h2>
+      <div>${ruby(tab === "en" && c.en?.intro ? c.en.intro : c.intro)}</div>
+      ${c.en || c.zh ? `<div class="tabs">${t("ja", "🇯🇵 日本語")}${c.en ? t("en", "🇬🇧 English") : ""}${c.zh ? t("zh", "🇭🇰 中文") : ""}</div>` : ""}
+    </section>`;
+}
+
+// 對話：每句一行，前面係講嘢嘅人；撳一句就由嗰句讀起（只讀對白，唔讀名）
+const ME = /^(客|客人|お客|簡|カン|Customer|Kan|Me|I)$/i;
+function dialogueSection(title, lines, lang) {
+  const fmt = lang === "ja" ? ruby : esc;
+  return `
+      <h2>${title}</h2>
+      ${readerControls(lang)}
+      <div class="passage dlg ${lang}" data-lang="${lang}" ${LANG_ATTR[lang]}>${lines.map(([who, text], i) =>
+        `<div class="row${ME.test(who) ? " me" : ""}"><span class="who">${esc(who)}</span><span class="s" data-i="${i}" data-text="${esc(text)}">${fmt(text)}</span></div>`).join("")}</div>
+      <p class="muted">撳任何一句就由嗰句開始讀。開「跟讀模式」可以扮客人跟住講。</p>`;
+}
+
+function renderScene(c, tab = "ja") {
+  const L = tab === "ja" ? c : c[tab];
+  const fmt = tab === "ja" ? ruby : esc;
+  const vocab = tab === "ja"
+    ? `<tr><th>日文</th><th>讀音</th><th>意思</th><th></th></tr>${c.vocab.map(([w, r, m]) =>
+        `<tr><td>${ruby(w)}</td><td>${esc(r)}</td><td>${esc(m)}</td><td>${speakBtn(r)}</td></tr>`).join("")}`
+    : `<tr><th>${tab === "en" ? "English" : "書面語"}</th><th>${tab === "en" ? "意思" : "廣東話口語"}</th><th></th></tr>${(L.vocab || []).map(([w, m]) =>
+        `<tr><td>${esc(w)}</td><td>${esc(m)}</td><td>${speakBtn(w, tab)}</td></tr>`).join("")}`;
+  const qs = (L.questions || []);
+  let body = `
+    <section>
+      ${dialogueSection(tab === "ja" ? "會話" : tab === "en" ? "Dialogue（英式英文）" : "對話（書面語・廣東話朗讀）", L.lines, tab)}
+      ${qs.length ? `<b>${tab === "en" ? "Questions" : "問題"}</b>
+      <ol ${LANG_ATTR[tab]}>${qs.map(([q]) => `<li>${fmt(q)} ${speakBtn(q, tab)}</li>`).join("")}</ol>` : ""}
+    </section>
+    ${(L.vocab || []).length ? `<section><h2>${tab === "zh" ? "詞彙（書面語 ↔ 口語）" : tab === "en" ? "Vocabulary" : "詞彙"}</h2><table ${LANG_ATTR[tab]}>${vocab}</table></section>` : ""}`;
+  if (tab === "ja") body += `
+    <section>
+      <h2>文法：${esc(c.grammar.point)}</h2>
+      ${c.grammar.explain.map(p => `<div>${ruby(p)}</div>`).join("")}
+      <ol>${c.grammar.examples.map(([jp, yue]) =>
+        `<li>${ruby(jp)} ${speakBtn(jp)}<br><span class="muted">${esc(yue || "")}</span></li>`).join("")}</ol>
+    </section>
+    ${c.sokki ? `<section>
+      <h2>速記：${esc(c.sokki.point)}</h2>
+      ${c.sokki.body.map(p => `<div>${ruby(p)}</div>`).join("")}
+      ${c.sokki.answer ? `<details><summary>速記小測答案</summary>${ruby(c.sokki.answer)}</details>` : ""}
+    </section>` : ""}
+    <section>
+      <h2>練習</h2>
+      <ol>${c.exercises.map(([q]) => `<li>${ruby(q)}</li>`).join("")}</ol>
+    </section>
+    ${c.tip ? `<section><h2>小貼士</h2><div>${ruby(c.tip)}</div></section>` : ""}
+    <section>
+      <h2>挑戰</h2>
+      <div>${ruby(c.challenge)}</div>
+    </section>`;
+  const ans = [
+    ...qs.map(([, a], i) => `<li ${LANG_ATTR[tab]}>${tab === "en" ? "Q" : "閱讀 "}${i + 1}：${fmt(a)} ${speakBtn(a, tab)}</li>`),
+    ...(tab === "ja" ? c.exercises.map(([, a], i) => `<li>練習 ${i + 1}：${ruby(a)}</li>`) : [])];
+  if (ans.length) body += `
+    <section>
+      <h2>答案</h2>
+      <details><summary>撳嚟睇答案（做完先睇！）</summary><ul>${ans.join("")}</ul></details>
+    </section>`;
+  view.innerHTML = sceneNav(c, tab) + sceneHead(c, tab) + body + sceneNav(c, tab);
+  wireReader();
+  document.title = `${plain(c.title)}｜生活場面`;
+}
+
 // ---------- 路由：#  = 月曆，#m-2026-10 = 指定月份，#2026-10-07 = 嗰日，#verbs = 動詞表 ----------
 function route() {
   stopAll();
   const h = decodeURIComponent(location.hash.slice(1));
   const [day, tab] = h.split("/");
+  const sc = /^s-(\d{4}-\d{2}-\d{2})$/.exec(day) && sceneByDate[day.slice(2)];
   if (h === "verbs") renderVerbs();
+  else if (h === "s") renderSceneList();
+  else if (sc) renderScene(sc, tab === "en" && sc.en ? "en" : tab === "zh" && sc.zh ? "zh" : "ja");
   else if (byDate[day] && tab === "en" && byDate[day].en) renderEnglish(byDate[day]);
   else if (byDate[day] && tab === "zh" && byDate[day].zh) renderChinese(byDate[day]);
   else if (byDate[day]) renderLesson(byDate[day]);

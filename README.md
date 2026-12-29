@@ -61,3 +61,9 @@
 網址加 `/zh` 開中文版，例如 `#2026-11-02/zh`。
 
 N3 文法：喺 `data/n3.js` 加／改清單；某一課教咗邊個，就喺嗰課加 `"n3": 編號`。
+
+## 🏮 生活場面（data/scenes.js）
+
+日常對話練習（買嘢、酒店、車站……），喺 `#s` 列出，每個場面 `#s-YYYY-MM-DD`，另有 `/en`（英式英文）同 `/zh`（中文書面語，廣東話朗讀）。
+`window.SCENES` 最新喺最上面，每個場面：date, weekday, title, intro, vocab [[日文, 讀音, 意思]], grammar {point, explain, examples}, sokki {point, body[], answer}, lines [[講嘢嘅人, 對白]], questions [[問, 答]], exercises [[題, 答]], tip（可選）, challenge,
+en {title, intro, lines, vocab [[English, 意思]], questions}, zh {lines, vocab [[書面語, 口語]]}。
