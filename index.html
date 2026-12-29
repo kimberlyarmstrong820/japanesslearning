@@ -133,6 +133,7 @@
   .quiz-opts button.ok { background: #d8f3dc; border-color: #2d6a4f; }
   .quiz-opts button.ng { background: #fde2e1; border-color: #c0392b; }
   .quiz-opts.locked button { pointer-events: none; }
+  .quiz-opts.long { grid-template-columns: 1fr; }
   .quiz-q .res { font-size: .9rem; margin-top: 4px; }
   .quiz-score { margin-top: 14px; font-weight: 700; }
   .verb { width: 100%; border-collapse: collapse; margin-top: 6px; }
@@ -599,7 +600,7 @@ function verbFormsOf(v) {
 
 // 揀 3 個錯嘅選項 + 1 個啱嘅，再打亂
 function options(correct, pool) {
-  const wrong = shuffle(pool.filter(x => plain(x) !== plain(correct))).slice(0, 3);
+  const wrong = shuffle([...new Map(pool.filter(x => plain(x) !== plain(correct)).map(x => [plain(x), x])).values()]).slice(0, 3);
   return shuffle([correct, ...wrong]);
 }
 
@@ -658,17 +659,89 @@ function quizSection() {
   return `<section id="quiz"><h2>🎯 小測驗</h2><div id="quizBody"></div></section>`;
 }
 
-function renderQuiz(lesson) {
+// 英文版：用 Reading 同 Phrase 例句挖空詞彙、Phrase 意思、閱讀理解、詞彙題
+function makeQuizEN(lesson) {
+  const en = lesson.en, qs = [];
+  const clean = w => w.replace(/\s*\([^)]*\)\s*/g, " ").replace(/\s+/g, " ").trim();
+  const words = en.vocab.map(([w, m]) => [clean(w), m]);
+  const pool = words.map(([w]) => w);
+  const enS = sentences(en.passage, "en");
+  const zhS = lesson.zh ? sentences(lesson.zh.passage, "zh") : [];
+  const src = [...enS.map((x, i) => [x, enS.length === zhS.length ? zhS[i] : ""]),
+    ...(en.phrase?.examples || []).map(([e, yue]) => [e, yue || ""])];
+  const byLen = words.slice().sort((a, b) => b[0].length - a[0].length);
+  const used = [];
+  for (const [sent, hint] of shuffle(src)) {
+    const hit = byLen.find(([w]) => new RegExp(`\\b${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(sent));
+    if (!hit || used.some(u => u === sent)) continue;
+    used.push(sent);
+    const re = new RegExp(`\\b${hit[0].replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
+    qs.push({ kind: "sent", lang: "en", q: `Fill in the gap：${sent.replace(re, "＿＿＿＿")}`, hint, answer: hit[0], opts: options(hit[0], pool), say: sent, full: sent });
+    if (qs.length >= 3) break;
+  }
+  const others = enS.filter(x => x.length < 120);
+  if (en.phrase?.examples?.length) {
+    const [e, yue] = shuffle(en.phrase.examples)[0];
+    qs.push({ kind: "pick", lang: "en", q: `Phrase「${en.phrase.point}」：邊句英文係「${yue}」？`, answer: e,
+      opts: options(e, [...en.phrase.examples.map(x => x[0]), ...others]), say: e });
+  }
+  if (en.questions?.length) {
+    const [q, a] = shuffle(en.questions)[0];
+    qs.push({ kind: "pick", lang: "en", q: `Reading：${q}`, answer: a, opts: options(a, [...en.questions.map(x => x[1]), ...others]), say: a });
+  }
+  shuffle(words).slice(0, 8 - qs.length).forEach(([w, m], i) => qs.push(i % 2
+    ? { kind: "word", lang: "en", q: `「${m}」英文係？`, answer: w, opts: options(w, pool), say: w }
+    : { kind: "mean", lang: "en", q: `「${w}」係咩意思？`, answer: m, opts: options(m, words.map(x => x[1])), say: w, sayAns: false }));
+  return qs.slice(0, 8);
+}
+
+// 中文版：書面語挖空、口語 → 書面語句式、詞彙（書面語 ↔ 口語）
+function makeQuizZH(lesson) {
+  const zh = lesson.zh, qs = [];
+  const words = zh.vocab || [];
+  const pool = words.map(([w]) => w);
+  const zhS = sentences(zh.passage, "zh");
+  const src = [...zhS.map(x => [x, ""]), ...(zh.phrase?.examples || []).map(([s, yue]) => [s, yue ? `口語：${yue}` : ""])];
+  const byLen = words.slice().sort((a, b) => b[0].length - a[0].length);
+  const used = [];
+  for (const [sent, hint] of shuffle(src)) {
+    const hit = byLen.find(([w]) => sent.includes(w));
+    if (!hit || used.includes(sent)) continue;
+    used.push(sent);
+    qs.push({ kind: "sent", lang: "zh", q: `填書面語：${sent.replace(hit[0], "＿＿＿＿")}`, hint, answer: hit[0], opts: options(hit[0], pool), say: sent, full: sent });
+    if (qs.length >= 3) break;
+  }
+  if (zh.phrase?.examples?.length) {
+    const [s, yue] = shuffle(zh.phrase.examples)[0];
+    qs.push({ kind: "pick", lang: "zh", q: `句式「${zh.phrase.point}」：口語「${yue}」，書面語點寫？`, answer: s,
+      opts: options(s, [...zh.phrase.examples.map(x => x[0]), ...zhS.filter(x => x.length < 60)]), say: s });
+  }
+  shuffle(words).forEach(([w, m], i) => qs.push(i % 2
+    ? { kind: "word", lang: "zh", q: `口語「${m}」，書面語係？`, answer: w, opts: options(w, pool), say: w }
+    : { kind: "mean", lang: "zh", q: `書面語「${w}」，廣東話口語係？`, answer: m, opts: options(m, words.map(x => x[1])), say: m }));
+  return qs.slice(0, 8);
+}
+
+const QUIZ_NOTE = {
+  ja: "用今日嘅動詞同詞彙出題",
+  en: "用今日嘅英文 Reading、Phrase 同詞彙出題",
+  zh: "用今日嘅中文書面語、句式同詞彙出題"
+};
+
+function renderQuiz(lesson, tab = "ja") {
   const box = document.getElementById("quizBody");
   if (!box) return;
-  const qs = makeQuiz(lesson);
+  const qs = (tab === "en" ? makeQuizEN : tab === "zh" ? makeQuizZH : makeQuiz)(lesson)
+    .filter(q => q.opts.length >= 2).map(q => ({ lang: "ja", ...q }));
   let done = 0, score = 0;
-  const fq = t => ruby(t);
-  box.innerHTML = `<div class="muted">用今日嘅動詞同詞彙出題，每次撳「再做一次」都會換題目同次序。</div>` +
+  // 日文句子／變化形用振假名；英文、中文同解釋就原樣
+  const rich = (q, t) => q.lang === "ja" && q.kind !== "label" && q.kind !== "vocab" ? ruby(t) : esc(t);
+  const attr = q => LANG_ATTR[q.lang] || "";
+  box.innerHTML = `<div class="muted">${QUIZ_NOTE[tab]}，每次撳「再做一次」都會換題目同次序。</div>` +
     qs.map((q, i) => `<div class="quiz-q" data-i="${i}">
-      <div class="qt">${i + 1}. ${fq(q.q)}</div>
+      <div class="qt">${i + 1}. ${q.lang === "ja" ? ruby(q.q) : esc(q.q)}</div>
       ${q.hint ? `<div class="hint">提示：${esc(q.hint)}</div>` : ""}
-      <div class="quiz-opts">${q.opts.map(o => `<button data-o="${esc(o)}">${q.kind === "label" || q.kind === "vocab" ? esc(o) : ruby(o)}</button>`).join("")}</div>
+      <div class="quiz-opts${q.opts.some(o => plain(o).length > (q.lang === "en" ? 34 : 16)) ? " long" : ""}" ${q.kind === "mean" ? "" : attr(q)}>${q.opts.map(o => `<button data-o="${esc(o)}">${rich(q, o)}</button>`).join("")}</div>
       <div class="res"></div></div>`).join("") +
     `<div class="quiz-score" id="quizScore"></div>
      <button id="quizAgain" style="margin-top:10px">🔄 再做一次</button>`;
@@ -682,14 +755,15 @@ function renderQuiz(lesson) {
       });
       if (!ok) b.classList.add("ng");
       done++; if (ok) score++;
-      const full = q.kind === "sent" ? q.say : "";
-      div.querySelector(".res").innerHTML = (ok ? "✅ 啱！" : `❌ 答案係：${q.kind === "label" || q.kind === "vocab" ? esc(q.answer) : ruby(q.answer)}`) +
-        ` ${speakBtn(full || q.say)}${full ? `<div class="muted">${ruby(full)}</div>` : ""}`;
+      const full = q.full || (q.kind === "sent" ? q.say : "");
+      const sayLang = q.lang === "ja" ? "ja" : q.lang;
+      div.querySelector(".res").innerHTML = (ok ? "✅ 啱！" : `❌ 答案係：${rich(q, q.answer)}`) +
+        ` ${speakBtn(full || q.say, sayLang)}${full ? `<div class="muted" ${attr(q)}>${q.lang === "ja" ? ruby(full) : esc(full)}</div>` : ""}`;
       if (done === qs.length) document.getElementById("quizScore").textContent =
         `得分：${score} / ${qs.length}　${score === qs.length ? "🎉 全啱！" : score >= qs.length * 0.7 ? "👍 好叻！" : "💪 再試多次！"}`;
     });
   });
-  document.getElementById("quizAgain").onclick = () => renderQuiz(lesson);
+  document.getElementById("quizAgain").onclick = () => renderQuiz(lesson, tab);
 }
 
 // ---------- 動詞表（#verbs）：全部學過嘅動詞 ----------
@@ -957,6 +1031,8 @@ function renderEnglish(lesson) {
         `<li lang="en-GB">${esc(e)} ${speakBtn(e, "en")}<br><span class="muted" lang="zh-Hant-HK">${esc(yue || "")}</span></li>`).join("")}</ol>
     </section>` : ""}
 
+    ${quizSection()}
+
     ${en.questions?.length ? `<section>
       <h2>答案</h2>
       <details>
@@ -966,6 +1042,7 @@ function renderEnglish(lesson) {
     </section>` : ""}
     ${navBar(lesson, "en")}`;
   wireReader();
+  renderQuiz(lesson, "en");
   document.title = `${en.title}｜English`;
 }
 
@@ -999,8 +1076,10 @@ function renderChinese(lesson) {
       <p class="muted">要有粵語語音先讀到：iPhone／Mac 喺「設定 → 輔助使用 → 朗讀內容 → 聲音 → 中文（香港）」下載 Sinji；Windows 用 Edge 開最好（有 HiuMaan／WanLung 自然語音）；Chrome 有 Google 粵語（香港）。</p>
     </section>
     ${zhExtras(lesson.zh)}
+    ${lesson.zh.vocab?.length ? quizSection() : ""}
     ${navBar(lesson, "zh")}`;
   wireReader();
+  renderQuiz(lesson, "zh");
   document.title = `${plain(lesson.title)}｜中文`;
 }
 
